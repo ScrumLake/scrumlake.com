@@ -1,0 +1,14 @@
+{% comment %}
+  Static Trustpilot rating: plain HTML and CSS, no Trustpilot script, so it always
+  shows and needs no cookie consent. Numbers come from _data/trustpilot.yml.
+{% endcomment %}
+{% assign tp = site.data.trustpilot %}
+{% assign tp_percent = tp.score | times: 20 %}
+<a class="trustpilot-badge text-muted" href="{{ tp.url }}" rel="nofollow noopener"
+    aria-label="Rated {{ tp.score }} out of 5 from {{ tp.reviews }} reviews on Trustpilot">
+    <span class="trustpilot-badge__stars" aria-hidden="true">
+        <span class="trustpilot-badge__stars-empty">★★★★★</span>
+        <span class="trustpilot-badge__stars-full" style="width: {{ tp_percent }}%">★★★★★</span>
+    </span>
+    <span class="trustpilot-badge__text"><strong>{{ tp.label }}</strong> {{ tp.score }}/5 from {{ tp.reviews }} reviews on Trustpilot</span>
+</a>
