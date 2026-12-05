@@ -40,6 +40,14 @@
 
 {% endfor %}
 
+                        <li>
+    {% if page.url contains '/thestory' %}
+                            The Scrum Lake Story
+    {% else %}
+                            <a class="text-muted" href="/thestory">The Scrum Lake Story</a>
+    {% endif %}
+                        </li>
+
                     </ul>
 
                 </div>
