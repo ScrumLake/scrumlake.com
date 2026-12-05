@@ -5,6 +5,10 @@ description: Co-creative Scrum exploration workshops using the power of metaphor
 contact_email: john@scrumlake.com
 box_office_url: https://www.tickettailor.com/events/scrumlake
 
+# Set to true when a public workshop is on sale in Ticket Tailor. While it is false, the
+# booking box is hidden and visitors are asked to get notified or enquire about a private workshop.
+public_workshops_listed: false
+
 navigation:
   - title: Scrum Lake
     url: /
@@ -20,7 +24,9 @@ legal:
     url: /legal/privacy
   - title: Terms and Conditions
     url: /legal/terms
-  - title: Copyright, Licenses and Disclaimer
+  - title: Cookie Policy
+    url: /legal/cookies
+  - title: Copyright, Licences and Disclaimer
     url: /legal/agreements
 
 plugins:

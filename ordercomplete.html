@@ -13,7 +13,7 @@ sitemap: false
         <div class="row justify-content-center">
             <div class="col-md-12 text-center">
 
-                <span class="display-1 d-block">Order Successful</span>
+                <h1 class="display-4">Order successful</h1>
 
                 <picture>
                     <source srcset="/images/ship.webp" type="image/webp">
@@ -23,7 +23,7 @@ sitemap: false
 
                 <div class="mb-4 lead">Thank you for registering for our upcoming workshop</div>
                 
-                <div class="mb-4 lead">your Payment of £<span id="tt_order_value"></span> was successful, your Order ID is <span id="tt_order_id"></span></div>
+                <div class="mb-4 lead" id="tt_order_details" hidden>Your payment of £<span id="tt_order_value"></span> was successful. Your order ID is <span id="tt_order_id"></span>.</div>
 
                 <div class="mb-4 lead">Further details and joining instructions will be provided via email before the event</div>
                 
@@ -32,9 +32,9 @@ sitemap: false
                 <div class="mb-4 lead">Thank you and we look forward to seeing you at our workshop</div>
                     
                 <div class="mb-4 lead">
-                    <a href="mailto:John@ScrumLake.com">John Albrecht</a> <a href="https://www.linkedin.com/in/johnfpalbrecht/" class="icon-link" aria-label="John Albrecht on LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="mailto:John@ScrumLake.com">John Albrecht</a> <a href="https://www.linkedin.com/in/johnfpalbrecht/" class="icon-link" aria-label="John Albrecht on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                     and
-                    <a href="mailto:Ryan@ScrumLake.com">Ryan Brook</a> <a href="https://www.linkedin.com/in/ryan-oliver-brook/" class="icon-link" aria-label="Ryan Brook on LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="mailto:Ryan@ScrumLake.com">Ryan Brook</a> <a href="https://www.linkedin.com/in/ryan-brook-pst/" class="icon-link" aria-label="Ryan Brook on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
                 </div>
                 
                 <a href="/" class="btn btn-link">Explore Scrum Lake further before our workshop</a>
@@ -45,22 +45,15 @@ sitemap: false
 </div>
 
 <script>
-
-    function GetURLParameter(sParam)
-    {
-        var sPageURL = window.location.search.substring(1);
-        var sURLVariables = sPageURL.split('&');
-        for (var i = 0; i < sURLVariables.length; i++) 
-        {
-            var sParameterName = sURLVariables[i].split('=');
-            if (sParameterName[0] == sParam) 
-            {
-                return sParameterName[1];
-            }
+    // Ticket Tailor adds the order value and ID to the URL. Show them as plain text only.
+    (function () {
+        var params = new URLSearchParams(window.location.search);
+        var value = params.get('tt_order_value');
+        var id = params.get('tt_order_id');
+        if (value && id && /^\d+(\.\d{1,2})?$/.test(value) && /^[A-Za-z0-9_-]{1,40}$/.test(id)) {
+            document.getElementById('tt_order_value').textContent = value;
+            document.getElementById('tt_order_id').textContent = id;
+            document.getElementById('tt_order_details').hidden = false;
         }
-    }
-
-    document.getElementById("tt_order_value").innerHTML = GetURLParameter('tt_order_value');
-    document.getElementById("tt_order_id").innerHTML = GetURLParameter('tt_order_id');
-
+    })();
 </script>
