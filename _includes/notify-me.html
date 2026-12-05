@@ -1,7 +1,12 @@
 <div class="card mb-4" id="notify-me">
     <div class="card-body">
-        <h3 class="h4">No date that suits you, or nothing listed?</h3>
+        {% if site.public_workshops_listed %}
+        <h3 class="h4">No date that suits you?</h3>
         <p>Public workshops are announced here and by email. Ask to be told when the next Scrum Lake dive is scheduled.</p>
+        {% else %}
+        <h3 class="h4">No public date is scheduled right now</h3>
+        <p>Public workshops are announced here and by email. Ask to be told when the next Scrum Lake dive is scheduled, or book a private workshop for your team below.</p>
+        {% endif %}
         <a class="btn btn-primary"
             href="mailto:{{ site.contact_email }}?subject=Notify%20me%20of%20the%20next%20Scrum%20Lake%20workshop">Notify me of the next workshop</a>
         <p class="mt-3 mb-0">You can also check our <a href="{{ site.box_office_url }}">Ticket Tailor box office</a>.</p>
