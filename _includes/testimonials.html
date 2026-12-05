@@ -1,0 +1,25 @@
+{% comment %}
+  Shows Trustpilot testimonials from _data/testimonials.yml.
+  Pass limit=N to show only the first N.
+{% endcomment %}
+{% assign testimonial_limit = include.limit | default: site.data.testimonials.size %}
+<div class="row">
+{% for item in site.data.testimonials limit: testimonial_limit %}
+    <div class="col-md-6 mb-4">
+        <figure class="card h-100 mb-0">
+            <div class="card-body">
+                <h3 class="h5"><a href="{{ item.review_url }}" rel="nofollow noopener">{{ item.title }}</a></h3>
+                <blockquote class="blockquote mb-0">
+                    <p class="mb-0">“{{ item.quote }}”</p>
+                </blockquote>
+            </div>
+            <figcaption class="card-footer bg-transparent text-muted small">
+                <a href="{{ item.profile_url }}" rel="nofollow noopener">{{ item.name }}</a>, {{ item.place }}. {{ item.role }}
+            </figcaption>
+        </figure>
+    </div>
+{% endfor %}
+</div>
+<p class="text-center">
+    <a href="https://www.trustpilot.com/review/scrumlake.com" rel="nofollow noopener">Read all our reviews on Trustpilot</a>
+</p>
