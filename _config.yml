@@ -9,6 +9,19 @@ box_office_url: https://www.tickettailor.com/events/scrumlake
 # booking box is hidden and visitors are asked to get notified or enquire about a private workshop.
 public_workshops_listed: false
 
+# Seller details shown in the footer and the Terms (E-Commerce Regulations, VAT).
+# PLACEHOLDERS: while registered_office or vat_number is empty, the site shows a highlighted
+# "[... to be added]" marker instead. Fill both in before this goes live.
+# vat_number: digits only, without the "GB" prefix.
+# If All Agile Limited deregisters for VAT, set vat_registered to false: the VAT lines are then
+# replaced with "All Agile Limited is not VAT registered, so no VAT is charged on our prices."
+company:
+  name: All Agile Limited
+  number: "10363647"
+  registered_office: ""
+  vat_registered: true
+  vat_number: ""
+
 navigation:
   - title: Scrum Lake
     url: /
