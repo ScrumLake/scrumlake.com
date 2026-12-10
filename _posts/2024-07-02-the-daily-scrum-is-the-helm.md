@@ -1,7 +1,7 @@
 ---
 layout: post
 author: John Albrecht
-date: 2026-12-10 07:00:00 +0000
+date: 2024-07-02 11:00:00 +0000
 title: The Daily Scrum is the helm
 description: In Scrum Lake the Daily Scrum is the helm of the ship, and the developers steer. What happens when the stand-up becomes a status report for someone else.
 source: From the Scrum Lake Deep Dive workshops, Feb to Jul 2024, and an interview about Scrum Lake.
@@ -11,6 +11,8 @@ image_height: 800
 image_alt: The Scrum Lake sailing ship with white sails and a wooden hull.
 seo_title: "The Daily Scrum is the helm, not a status report | Scrum Lake"
 share_image: /images/blog/share-ship.jpg
+redirect_from:
+  - /2026/12/10/the-daily-scrum-is-the-helm.html
 ---
 
 In Scrum Lake, the Sprint is the hull of a ship and a voyage. The Daily Scrum is the helm. It's where the course gets checked and, if the crew need to, changed.
