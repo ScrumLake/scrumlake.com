@@ -1,7 +1,7 @@
 ---
 layout: post
 author: John Albrecht
-date: 2026-12-10 10:00:00 +0000
+date: 2024-04-24 12:00:00 +0000
 title: "Stories from the lake: the retro that changes nothing"
 description: A team that will inspect but not adapt, because the organisation never backed the last change. What the lake says, and what people in the workshops suggested.
 source: From the Scrum Lake Deep Dive workshops, Feb to Jul 2024. A composite story, with no team named.
@@ -9,6 +9,8 @@ image: /images/blog/retro-shark.webp
 image_width: 800
 image_height: 521
 image_alt: A grinning grey shark, the Scrum Lake picture of an impediment.
+redirect_from:
+  - /2026/12/10/the-retro-that-changes-nothing.html
 ---
 
 A team comes out of an hour-long Sprint Retrospective. One developer asks why they keep doing this when nothing ever changes. Another says that they need to inspect their process, because the Scrum Guide says so.

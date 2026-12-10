@@ -1,7 +1,7 @@
 ---
 layout: post
 author: John Albrecht
-date: 2026-12-10 11:00:00 +0000
+date: 2021-02-06 12:00:00 +0000
 title: Values as bedrock
 description: In Scrum Lake the five Scrum Values are the bedrock everything sits on. What each one looks like, and what happens when they wear away.
 source: From the Scrum Lake Bedrock sessions in Feb 2021 (Scrum Values and Theory), the Deep Dive workshops (Nov 2023 to Jul 2024), and an interview about Scrum Lake.
@@ -9,6 +9,8 @@ image: /images/blog/values-bedrock.webp
 image_width: 800
 image_height: 245
 image_alt: The bedrock of Scrum Lake, with Courage, Commitment, Focus, Respect and Openness carved into the rock under transparency, inspection and adaptation.
+redirect_from:
+  - /2026/12/10/values-as-bedrock.html
 ---
 
 Values are not posters on a wall. In Scrum Lake they are the bedrock, the rock everything else sits on. When one wears away, you get a hole, and the useful question becomes which value, where, and what story shows it.
