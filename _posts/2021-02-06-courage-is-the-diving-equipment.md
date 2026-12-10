@@ -9,6 +9,8 @@ image: /images/blog/snorkel.webp
 image_width: 800
 image_height: 762
 image_alt: "A Scrum Lake diver in a purple wetsuit with a mask and snorkel."
+seo_title: "Courage as diving equipment: a Scrum Values metaphor | Scrum Lake"
+share_image: /images/blog/share-snorkel.jpg
 ---
 
 In Scrum Lake, courage is the diving equipment. You don't have to start with the full kit. You might begin with a snorkel, face just under the surface, and move to sturdier gear as your confidence grows.

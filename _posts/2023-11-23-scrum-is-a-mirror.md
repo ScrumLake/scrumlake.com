@@ -9,6 +9,8 @@ image: /images/blog/mirror-depth.webp
 image_width: 800
 image_height: 372
 image_alt: "Under the surface of Scrum Lake: the submarine, divers, ships, the helm, the treasure map and chest."
+seo_title: "Scrum is a mirror: how deep does your Scrum go? | Scrum Lake"
+share_image: /images/blog/share-mirror-depth.jpg
 ---
 
 Scrum doesn't fix anything. I say that often, and people tend to look a little let down. What Scrum does is show you things. It is a mirror, held up to the team and to the organisation around it.

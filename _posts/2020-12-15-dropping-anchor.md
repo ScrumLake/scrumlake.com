@@ -9,6 +9,8 @@ image: /images/blog/dropping-anchor.webp
 image_width: 376
 image_height: 484
 image_alt: "The Scrum Lake ship on the surface of the lake with its anchor dropped below."
+seo_title: "The Sprint Retrospective as dropping anchor | Scrum Lake"
+share_image: /images/blog/share-dropping-anchor.jpg
 ---
 
 In Scrum Lake the Sprint is a voyage, and the events are its stages. Sprint Planning is setting sail and raising the flag. The Sprint Review is arriving at port and unloading what you have brought. The Retrospective is dropping anchor.

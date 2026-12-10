@@ -9,6 +9,8 @@ image: /images/blog/values-bedrock.webp
 image_width: 800
 image_height: 245
 image_alt: The bedrock of Scrum Lake, with Courage, Commitment, Focus, Respect and Openness carved into the rock under transparency, inspection and adaptation.
+seo_title: "The Scrum Values as bedrock: a Scrum metaphor | Scrum Lake"
+share_image: /images/blog/share-values-bedrock.jpg
 redirect_from:
   - /2026/12/10/values-as-bedrock.html
 ---

@@ -9,6 +9,8 @@ image: /images/blog/yellow-submarine.webp
 image_width: 800
 image_height: 619
 image_alt: The Scrum Lake yellow submarine, labelled Scrum Team Submarine.
+seo_title: "Scrum accountabilities as wetsuits | Scrum Lake"
+share_image: /images/blog/share-yellow-submarine.jpg
 redirect_from:
   - /2026/12/10/wetsuits-and-one-yellow-submarine.html
 ---

@@ -28,7 +28,7 @@
 
     <div class="w-100">
       {% include notify-me.html %}
-      {% include workshop-details.html %}
+      {% unless include.hide_details %}{% include workshop-details.html %}{% endunless %}
       {% include private-workshops.html %}
     </div>
 

@@ -9,6 +9,8 @@ image: /images/blog/ship.webp
 image_width: 800
 image_height: 800
 image_alt: The Scrum Lake sailing ship with white sails and a wooden hull.
+seo_title: "The Daily Scrum is the helm, not a status report | Scrum Lake"
+share_image: /images/blog/share-ship.jpg
 redirect_from:
   - /2026/12/10/the-daily-scrum-is-the-helm.html
 ---

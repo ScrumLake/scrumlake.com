@@ -9,6 +9,8 @@ image: /images/blog/chest-lock.webp
 image_width: 800
 image_height: 612
 image_alt: "A wooden treasure chest with gold bands and a padlock."
+seo_title: "One Sprint behind and \"code complete\": the Definition of Done | Scrum Lake"
+share_image: /images/blog/share-chest-lock.jpg
 ---
 
 A team tells you its Sprint runs a Sprint behind. Development happens in one Sprint, and testing follows in the next. At the end of each Sprint the Increment is "code complete", which in practice means nobody has tried it yet. Forecasts are a finger in the air, because no one knows how long testing will take. When the goal is missed, someone says it will be done next Sprint.

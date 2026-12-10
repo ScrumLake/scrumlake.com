@@ -9,11 +9,21 @@
   <meta name="author" content="John Albrecht, All Agile Limited">
   <title>{{ page.seo_title | default: page.title }}</title>
 
+  {% assign share_image = page.share_image | default: page.image | default: "/images/scrumlakesocial.png" | absolute_url %}
+  <meta property='og:site_name' content='Scrum Lake'>
+  <meta property='og:type' content='{% if page.layout == "post" %}article{% else %}website{% endif %}'>
   <meta property='og:title' content='{{ page.seo_title | default: page.title | escape }}'>
-  <meta property='og:image' content='{{ page.image | default: "/images/scrumlakesocial.png" | absolute_url }}'>
+  <meta property='og:image' content='{{ share_image }}'>
   <meta property='og:description' content='{{ page.description | default: site.description | escape }}'>
   <meta property='og:url' content='{{ page.url | absolute_url }}'>
+  <meta name="twitter:card" content="summary_large_image">
+  {% if page.noindex %}
+  <meta name="robots" content="noindex">
+  {% else %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% endif %}
+  {% feed_meta %}
+  {% include structured-data.html %}
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
     integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
@@ -22,14 +32,14 @@
        the visitor accepts cookies: see /js/consent.js -->
   <script src="/js/consent.js"></script>
 
-  <script src="https://kit.fontawesome.com/60b6d0eb3a.js" crossorigin="anonymous"></script>
+  <script src="https://kit.fontawesome.com/60b6d0eb3a.js" crossorigin="anonymous" defer></script>
 
 
   <link rel="stylesheet" href="/css/bubbles.css">
   <link rel="stylesheet" href="/css/dialog.css">
   <link rel="stylesheet" href="/css/site.css">
 
-  <script src="https://cdn.jsdelivr.net/npm/cookie-bar/cookiebar-latest.min.js?thirdparty=1&tracking=1&always=1&noGeoIp=1&showNoConsent=1&privacyPage=%2Flegal%2Fcookies&showPolicyLink=1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cookie-bar@1.10.3/cookiebar-latest.min.js?noConfirm=1&thirdparty=1&tracking=1&always=1&noGeoIp=1&showNoConsent=1&privacyPage=%2Flegal%2Fcookies&showPolicyLink=1"></script>
 
 
 

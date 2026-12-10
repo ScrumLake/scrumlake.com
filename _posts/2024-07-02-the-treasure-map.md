@@ -9,6 +9,8 @@ image: /images/blog/treasure-map.webp
 image_width: 800
 image_height: 506
 image_alt: A rolled treasure map of a lake with an island and a red X marking the spot.
+seo_title: "Sprint Goal and Sprint Backlog as a treasure map | Scrum Lake"
+share_image: /images/blog/share-treasure-map.jpg
 redirect_from:
   - /2026/12/10/the-treasure-map.html
 ---

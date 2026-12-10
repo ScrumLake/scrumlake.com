@@ -1,4 +1,5 @@
 ---
+permalink: /expect
 layout: default
 title: What to Expect
 description: "How a two-hour Scrum Lake workshop works: a shared Miro canvas, real stories from Scrum practitioners, and a route through the lake that the group chooses."
@@ -13,6 +14,8 @@ seo_title: "What to expect at a Scrum Lake workshop"
     <span class="text-muted"> Scrum Lake Workshop
     </span>
   </h2>
+
+  {% include workshop-details.html %}
 
   <div>
 
@@ -32,12 +35,13 @@ seo_title: "What to expect at a Scrum Lake workshop"
 <h3>Why a Lake?</h3>
 <p>Scrum Lake is a metaphor for the Scrum framework. Our lake is a&nbsp;container for other metaphors such as a 
   submarine and&nbsp;explorers (Scrum Team and Accountabilities), a ship (events), items that represent 
-  work or value (artifacts and&nbsp;commitments to), Bedrock (The Values of&nbsp;Commitment, Courage, Focus, 
+  work or value (artifacts and their commitments), Bedrock (The Values of&nbsp;Commitment, Courage, Focus, 
   Openness and Respect)&nbsp;and the Sedimentary layers (Scrum Theory and Empiricism)&nbsp;plus many more to 
   visualise and help folks to connect more deeply.&nbsp; Our metaphors and images are&nbsp;all carefully 
   crafted to promote discussion of tough concepts. Importantly, these are the metaphors we have designed. 
   Don't like them? Come up with your own and share it with the participants. Metaphors are powerful if 
-  they are emotional and personal. Buy into ours, or craft your own!<br></p>
+  they are emotional and personal. Buy into ours, or craft your own!</p>
+<p>John tells the story behind the lake in <a href="{% post_url 2020-11-29-why-a-lake %}">Why a lake?</a> on our blog.</p>
 
 <h3>What are Scrum Lake workshops all about?</h3>
 <p>Using a pre-prepared canvas, you and your fellow explorers will dive into Scrum Lake. In a typical two hour event, you will co-create the journey through the lake as a team, supported by experienced Scrum Masters (Dive Masters) at all times.</p>
@@ -71,6 +75,6 @@ seo_title: "What to expect at a Scrum Lake workshop"
 
   <hr>
 
-  {% include book.html %}
+  {% include book.html hide_details=true %}
 
 </div>

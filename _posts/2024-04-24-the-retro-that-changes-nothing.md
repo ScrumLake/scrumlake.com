@@ -9,6 +9,8 @@ image: /images/blog/retro-shark.webp
 image_width: 800
 image_height: 521
 image_alt: A grinning grey shark, the Scrum Lake picture of an impediment.
+seo_title: "The Sprint Retrospective that changes nothing | Scrum Lake"
+share_image: /images/blog/share-retro-shark.jpg
 redirect_from:
   - /2026/12/10/the-retro-that-changes-nothing.html
 ---
