@@ -193,3 +193,41 @@ body {
   overflow: hidden;
   color: #00b67a;
 }
+
+/* Blog: post cards on /blog and the post page. */
+.blog-card-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  padding: 1rem;
+  background: #eaf4fb;
+  border-top-left-radius: calc(0.25rem - 1px);
+  border-top-right-radius: calc(0.25rem - 1px);
+}
+
+.blog-card-image img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+main .blog-card .card-title a {
+  text-decoration: none;
+  color: #212529;
+}
+
+main .blog-card:hover .card-title a,
+main .blog-card .card-title a:focus {
+  text-decoration: underline;
+  color: #0058c0;
+}
+
+.blog-post-image {
+  display: block;
+  max-height: 320px;
+  width: auto;
+  margin: 0 auto;
+}
