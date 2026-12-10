@@ -8,12 +8,13 @@ seo_title: "Terms and conditions | Scrum Lake"
 <div class="container">
 
     <h1 class="text-center">{{page.title}}</h1>
-    <h2 class="text-center">Last updated 5th December 2026</h2>
+    <h2 class="text-center">Last updated 6th December 2026</h2>
 
     <br />
     <h2>1. Definitions</h2>
     “We”, “Scrum Lake” or “us”: Refers to ScrumLake.com, a partnership between Shawbrook Solutions Ltd (Companies
     House: 11937434) and All Agile Limited (Companies House: 10363647).
+    <br />Bookings and payments are handled by {% include company-details.html %}
     <br />“You”: Any (legal) entity or person that has reached an agreement with us.
     <br />“Agreement”: Arrangement in written or digital recording, based on which you can participate in a
     selected workshop or course offering.
@@ -51,9 +52,16 @@ seo_title: "Terms and conditions | Scrum Lake"
     your request to re-schedule a course.
     <br />
     <h2>5. Prices</h2>
-    5.1. All prices are excluding VAT and administrative fees for the handling of registrations, unless
-    specified.
-    <br />5.2. Prices are based on the circumstances applicable at the time of the registration. If the
+{% if site.company.vat_registered %}
+    5.1. Prices include UK VAT at 20% where it applies. If you are booking as a business outside the UK, VAT
+    may not be charged and you will account for any VAT due in your own country under the reverse charge.
+    Please give your company name, address and VAT or tax number when booking so we can invoice you
+    correctly. We reserve the right to charge VAT if valid business details are not provided.
+{% else %}
+    5.1. {{ site.company.name }} is not VAT registered, so no VAT is charged on our prices.
+{% endif %}
+    <br />5.2. Prices exclude administrative fees for the handling of registrations, unless specified.
+    <br />5.3. Prices are based on the circumstances applicable at the time of the registration. If the
     circumstances change after your registration, we retain the right to adjust the prices accordingly.
     <br />
     <h2>6. Liability and indemnity</h2>

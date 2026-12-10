@@ -231,3 +231,11 @@ main .blog-card .card-title a:focus {
   width: auto;
   margin: 0 auto;
 }
+
+/* Highlights details still to be filled in (see site.company in _config.yml). */
+mark.placeholder {
+  background-color: #fff3cd;
+  color: #856404;
+  font-weight: bold;
+  padding: 0 .2em;
+}
