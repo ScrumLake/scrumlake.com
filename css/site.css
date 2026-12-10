@@ -306,3 +306,11 @@ main .blog-card .card-title a:focus {
 .cookie-settings:focus {
   text-decoration: underline;
 }
+
+/* Highlights details still to be filled in (see site.company in _config.yml). */
+mark.placeholder {
+  background-color: #fff3cd;
+  color: #856404;
+  font-weight: bold;
+  padding: 0 .2em;
+}

@@ -1,0 +1,9 @@
+{%- comment -%}Seller details from site.company in _config.yml. Empty values show a highlighted placeholder.{%- endcomment -%}
+{%- assign c = site.company -%}
+{{ c.name }}, registered in England and Wales, company number
+{% if c.number != "" %}{{ c.number }}{% else %}<mark class="placeholder">[company number to be added]</mark>{% endif %},
+registered office
+{% if c.registered_office != "" %}{{ c.registered_office }}{% else %}<mark class="placeholder">[registered office address to be added]</mark>{% endif %}.
+{% if c.vat_registered %}VAT number
+{% if c.vat_number != "" %}GB&nbsp;{{ c.vat_number }}{% else %}<mark class="placeholder">GB [VAT number to be added]</mark>{% endif %}.
+{% else %}{{ c.name }} is not VAT registered, so no VAT is charged on our prices.{% endif %}
