@@ -16,6 +16,8 @@ navigation:
     url: /expect
   - title: Your Facilitators
     url: /facilitators
+  - title: Blog
+    url: /blog
   - title: Book a Workshop 
     url: /book
 
