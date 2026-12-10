@@ -1,7 +1,7 @@
 ---
 layout: post
 author: John Albrecht
-date: 2026-12-10 14:00:00 +0000
+date: 2023-11-23 12:00:00 +0000
 title: "Scrum is a mirror: how deep does your Scrum go?"
 description: "Scrum doesn't fix anything. It shows you things. A mirror gives you the surface, and depth is what makes the reflection mean something."
 source: "From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024, and an interview about Scrum Lake."

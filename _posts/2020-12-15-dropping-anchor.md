@@ -1,7 +1,7 @@
 ---
 layout: post
 author: John Albrecht
-date: 2026-12-10 15:00:00 +0000
+date: 2020-12-15 12:00:00 +0000
 title: "Dropping anchor"
 description: "The Retrospective is where the ship drops anchor. If the anchor isn't working, change the anchor. Don't throw it away."
 source: "From the Scrum Lake Events session in Dec 2020 and an interview about Scrum Lake."

@@ -1,7 +1,7 @@
 ---
 layout: post
 author: John Albrecht
-date: 2026-12-10 16:00:00 +0000
+date: 2020-11-29 10:00:00 +0000
 title: "The scroll and the hippos"
 description: "The Product Backlog is a living scroll and stakeholders are hippos. When the water is clear, the hippos have no need to wade in."
 source: "From the first Scrum Lake sessions in Nov 2020 and an interview about Scrum Lake."
