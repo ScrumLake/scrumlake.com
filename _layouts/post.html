@@ -22,12 +22,18 @@ layout: default
 
       {{ content }}
 
+      {% assign next_story = page.previous | default: site.posts.first %}
+      {% if next_story and next_story.url != page.url %}
+      <p class="next-story mt-5 mb-0"><span class="text-muted small d-block">Next story</span>
+        <a href="{{ next_story.url }}" class="h5">{{ next_story.title }}</a></p>
+      {% endif %}
+
       <hr class="my-5">
 
       {% include notify-me.html %}
       {% include private-workshops.html %}
 
-      <p class="mb-5"><a href="/blog">Back to all stories</a></p>
+      <p class="mb-5"><a href="/blog">Back to all stories</a> · <a href="/feed.xml">Follow by RSS</a></p>
 
     </article>
   </div>

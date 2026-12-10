@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Scrum Lake
-description: "Interactive two-hour virtual Scrum workshops where Scrum Masters, coaches and Product Owners explore Scrum together through metaphor. Public dates and private team sessions."
+description: "Two-hour online Scrum workshops where Scrum Masters, coaches and Product Owners explore Scrum together through metaphor. Public and private sessions."
 seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
 ---
 
@@ -32,12 +32,25 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
         
         <div class="col-md-7">
 
-            <h2 class="featurette-heading">Co-Creative<span class="text-muted"> Scrum Workshops</span></h2>
+            <h2 class="featurette-heading">Co-Creative<span class="text-muted"> online Scrum workshops through metaphor</span></h2>
             <p class="lead">
                 Scrum Lake is a virtual workshop for Scrum enthusiasts of all levels.  Whether you’re a seasoned 
                 Scrum Master, Product Owner, Agile Coach, or a curious stakeholder, Scrum Lake offers a 
                 unique space to share stories, learn techniques, and explore Scrum theory, practice, and reality.
             </p>
+
+            <p class="hero-facts"><strong>Two hours, online</strong>, on a video call with a shared Miro canvas, led by experienced Scrum Masters.</p>
+
+            <p class="hero-actions">
+                {% if site.public_workshops_listed %}
+                <a class="btn btn-primary btn-lg mb-2" href="/book">See dates and book</a>
+                {% else %}
+                <a class="btn btn-primary btn-lg mb-2" href="mailto:{{ site.contact_email }}?subject=Notify%20me%20of%20the%20next%20Scrum%20Lake%20workshop">Get told about the next date</a>
+                {% endif %}
+                <a class="btn btn-outline-primary btn-lg mb-2" href="/expect">What to expect</a>
+            </p>
+
+            <div class="mb-4">{% include trustpilot-badge.html %}</div>
                         
             <picture>
                 <source srcset="/images/attendees.webp" type="image/webp">
@@ -57,6 +70,8 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
                     <source srcset="/images/scrumlakecanvas.webp" type="image/webp">
                     <img src="/images/scrumlakecanvas.png" width="1200" height="1230" class="img-fluid" alt="Scrum Lake co-creative canvas. Plays the introduction video." fetchpriority="high">
                 </picture>
+                <span class="video-launch__play" aria-hidden="true"></span>
+                <span class="video-launch__caption" aria-hidden="true">Watch the 1-minute introduction</span>
             </button>
 
         </div>
@@ -95,6 +110,18 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
 
     {% include testimonials.html limit=2 %}
 
+    <hr class="featurette-divider">
+
+    <h2 class="featurette-heading">Latest<span class="text-muted"> stories from the lake</span></h2>
+
+    <div class="row">
+    {% for post in site.posts limit:3 %}
+        {% include blog-card.html post=post %}
+    {% endfor %}
+    </div>
+
+    <p class="mb-5"><a href="/blog">Read all stories on the blog</a></p>
+
     {% include private-workshops.html %}
 
     <hr class="featurette-divider">
@@ -114,7 +141,7 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
             </p>
 
             <p>
-                <a class="w-100 btn btn-lg btn-outline-primary" href="/book" role="button">Come join with us on our next adventure...</a>
+                <a class="w-100 btn btn-lg btn-outline-primary" href="/book">{% if site.public_workshops_listed %}Join us on our next adventure{% else %}Book a private workshop or get told about the next date{% endif %}</a>
             </p>
 
         </div>

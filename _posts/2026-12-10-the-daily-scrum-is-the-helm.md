@@ -9,6 +9,8 @@ image: /images/blog/ship.webp
 image_width: 800
 image_height: 800
 image_alt: The Scrum Lake sailing ship with white sails and a wooden hull.
+seo_title: "The Daily Scrum is the helm, not a status report | Scrum Lake"
+share_image: /images/blog/share-ship.jpg
 ---
 
 In Scrum Lake, the Sprint is the hull of a ship and a voyage. The Daily Scrum is the helm. It's where the course gets checked and, if the crew need to, changed.

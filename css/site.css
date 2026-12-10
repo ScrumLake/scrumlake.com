@@ -143,6 +143,13 @@ body {
     padding-left: 0.25rem;
     padding-right: 0.25rem;
   }
+
+  footer .list-unstyled .cookie-settings {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0.4rem 0.25rem;
+  }
 }
 
 /* Floated lake illustration. Constrained so a 1600px image does not
@@ -230,4 +237,72 @@ main .blog-card .card-title a:focus {
   max-height: 320px;
   width: auto;
   margin: 0 auto;
+}
+
+/* Play button and caption over the intro video picture on the home page. */
+.video-launch {
+  position: relative;
+}
+
+.video-launch__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 84px;
+  height: 84px;
+  margin: -42px 0 0 -42px;
+  border-radius: 50%;
+  background: rgba(0, 88, 192, 0.9);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.video-launch__play::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -16px 0 0 -9px;
+  border-style: solid;
+  border-width: 16px 0 16px 28px;
+  border-color: transparent transparent transparent #fff;
+}
+
+.video-launch:hover .video-launch__play,
+.video-launch:focus .video-launch__play {
+  transform: scale(1.08);
+  background: #004a99;
+}
+
+.video-launch__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.6rem 1rem;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.hero-actions .btn {
+  margin-right: 0.5rem;
+}
+
+/* Footer logo: keep it modest on phones. */
+.footer-logo {
+  max-width: 220px;
+}
+
+.cookie-settings {
+  font-size: inherit;
+  text-decoration: none;
+  vertical-align: baseline;
+}
+
+.cookie-settings:hover,
+.cookie-settings:focus {
+  text-decoration: underline;
 }

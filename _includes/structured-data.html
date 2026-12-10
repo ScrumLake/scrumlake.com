@@ -1,0 +1,60 @@
+{% comment %}
+  Structured data (JSON-LD) for search engines: the organisation on the home page,
+  BlogPosting on blog posts, and an Event when next_workshop.start is filled in _config.yml.
+{% endcomment %}
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Scrum Lake",
+  "url": "{{ site.url }}/",
+  "logo": "{{ '/images/scrumlaketitle.png' | absolute_url }}",
+  "description": {{ page.description | default: site.description | jsonify }},
+  "email": "{{ site.contact_email }}",
+  "sameAs": [
+    "https://www.linkedin.com/company/scrumlake/",
+    "{{ site.data.trustpilot.url }}",
+    "{{ site.box_office_url }}"
+  ]
+}
+</script>
+{% endif %}
+{% if page.layout == "post" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "image": "{{ page.share_image | default: page.image | absolute_url }}",
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "author": { "@type": "Person", "name": {{ page.author | default: "John Albrecht" | jsonify }}, "url": "{{ '/facilitators' | absolute_url }}" },
+  "publisher": { "@type": "Organization", "name": "Scrum Lake", "logo": { "@type": "ImageObject", "url": "{{ '/images/scrumlaketitle.png' | absolute_url }}" } },
+  "mainEntityOfPage": "{{ page.url | absolute_url }}"
+}
+</script>
+{% endif %}
+{% if site.public_workshops_listed and site.next_workshop.start %}
+{% if page.url == "/" or page.url == "/book" or page.url == "/expect" %}
+{% assign w = site.next_workshop %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": {{ w.name | default: "Scrum Lake workshop" | jsonify }},
+  "description": "A two-hour online Scrum workshop where Scrum practitioners explore Scrum together through metaphor, on a video call with a shared Miro canvas.",
+  "startDate": "{{ w.start | date_to_xmlschema }}",
+  {% if w.end %}"endDate": "{{ w.end | date_to_xmlschema }}",{% endif %}
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+  "location": { "@type": "VirtualLocation", "url": "{{ w.url | default: site.box_office_url }}" },
+  "image": "{{ '/images/scrumlakesocial.png' | absolute_url }}",
+  "organizer": { "@type": "Organization", "name": "Scrum Lake", "url": "{{ site.url }}/" },
+  {% if w.price %}"offers": { "@type": "Offer", "price": "{{ w.price }}", "priceCurrency": "{{ w.currency | default: 'GBP' }}", "url": "{{ w.url | default: site.box_office_url }}", "availability": "https://schema.org/InStock" },{% endif %}
+  "url": "{{ w.url | default: site.box_office_url }}"
+}
+</script>
+{% endif %}
+{% endif %}

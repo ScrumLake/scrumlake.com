@@ -1,4 +1,5 @@
 ---
+permalink: /book
 layout: default
 title: Book a Workshop
 description: "Book the next public Scrum Lake workshop, ask to be notified of the next date, or arrange a private Scrum Lake workshop for your team or community of practice."
@@ -12,10 +13,15 @@ seo_title: "Book a Scrum Lake workshop or a private session"
 
   <h1 class="display-4">{{page.title}}</h1>
 
+  {% if site.public_workshops_listed %}
   <h2 class="featurette-heading">Dive into the next
-    <span class="text-muted"> Scrum Lake Workshop
-    </span>
+    <span class="text-muted"> Scrum Lake Workshop</span>
   </h2>
+  {% else %}
+  <h2 class="featurette-heading">Join a public workshop
+    <span class="text-muted"> or book one for your team</span>
+  </h2>
+  {% endif %}
 
   <p>
     Reflect, Collaborate and Grow with a diverse and highly engaged group of Scrum practitioners from all across the world.

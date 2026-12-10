@@ -1,0 +1,16 @@
+{% assign post = include.post %}
+<div class="col-md-6 col-lg-4 mb-4">
+  <article class="card h-100 blog-card">
+    {% if post.image %}
+    <a href="{{ post.url }}" class="blog-card-image" tabindex="-1" aria-hidden="true">
+      <img src="{{ post.image }}" alt="" loading="lazy" width="{{ post.image_width }}" height="{{ post.image_height }}">
+    </a>
+    {% endif %}
+    <div class="card-body d-flex flex-column">
+      <p class="small text-muted mb-2">{{ post.date | date: "%-d %B %Y" }}{% if post.author %} · {{ post.author }}{% endif %}</p>
+      <h3 class="h5 card-title"><a href="{{ post.url }}" class="stretched-link">{{ post.title }}</a></h3>
+      <p class="card-text">{{ post.description }}</p>
+      <p class="mt-auto mb-0 small font-weight-bold">Read the story</p>
+    </div>
+  </article>
+</div>

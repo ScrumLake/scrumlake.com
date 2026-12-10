@@ -1,3 +1,4 @@
+title: Scrum Lake
 url: https://scrumlake.com
 description: Co-creative Scrum exploration workshops using the power of metaphor. Share stories, learn techniques, and dive deeper into Scrum.
 
@@ -8,6 +9,19 @@ box_office_url: https://www.tickettailor.com/events/scrumlake
 # Set to true when a public workshop is on sale in Ticket Tailor. While it is false, the
 # booking box is hidden and visitors are asked to get notified or enquire about a private workshop.
 public_workshops_listed: false
+
+# Optional: when a public date is on sale, fill these in too, so search engines can show the
+# workshop as an event (Google event listings). Leave start empty when nothing is listed.
+next_workshop:
+  name: Scrum Lake workshop
+  start:        # e.g. 2027-01-20T17:00:00+00:00 (UK time with offset)
+  end:          # e.g. 2027-01-20T19:00:00+00:00
+  price:        # e.g. 25.00 (leave empty to leave price out)
+  currency: GBP
+  url: https://www.tickettailor.com/events/scrumlake
+
+# Blog post addresses without ".html", to match the rest of the site.
+permalink: /:year/:month/:day/:title
 
 navigation:
   - title: Scrum Lake
@@ -34,3 +48,7 @@ legal:
 plugins:
   - jekyll-redirect-from
   - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  path: /feed.xml

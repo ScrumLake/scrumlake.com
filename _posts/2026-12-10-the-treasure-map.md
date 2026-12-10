@@ -9,6 +9,8 @@ image: /images/blog/treasure-map.webp
 image_width: 800
 image_height: 506
 image_alt: A rolled treasure map of a lake with an island and a red X marking the spot.
+seo_title: "Sprint Goal and Sprint Backlog as a treasure map | Scrum Lake"
+share_image: /images/blog/share-treasure-map.jpg
 ---
 
 In Scrum Lake, the Sprint Backlog is a treasure map. The Sprint Goal is the X that marks the spot. The Definition of Done is the lock on the treasure chest, and the Increment is the treasure inside.
