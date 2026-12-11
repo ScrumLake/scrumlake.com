@@ -12,22 +12,6 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
 
     {% include bubbles.html %}
 
-    <div id="videoModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="videoModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content rounded-0">
-                <div class="modal-header">
-                    <p class="h5 modal-title" id="videoModalLabel">Introduction to Scrum Lake</p>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                      <span aria-hidden="true">&times;</span>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <video id="videoscrumlake" controls preload="none" playsinline></video>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <div class="row featurette">
         
         <div class="col-md-7">
@@ -39,7 +23,7 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
                 unique space to share stories, learn techniques, and explore Scrum theory, practice, and reality.
             </p>
 
-            <p class="hero-facts"><strong>Two hours, online</strong>, on a video call with a shared Miro canvas, led by experienced Scrum Masters.</p>
+            <p class="hero-facts"><strong>Two hours, online</strong>, on a video call with a shared Miro or Mural canvas, led by experienced Scrum Masters.</p>
 
             <p class="hero-actions">
                 {% if site.public_workshops_listed %}
@@ -65,14 +49,10 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
         </div>
         <div class="col-md-5">
 
-            <button type="button" class="video-launch" data-toggle="modal" data-target="#videoModal" aria-label="Play the introduction to Scrum Lake video">
-                <picture>
-                    <source srcset="/images/scrumlakecanvas.webp" type="image/webp">
-                    <img src="/images/scrumlakecanvas.png" width="1200" height="1230" class="img-fluid" alt="Scrum Lake co-creative canvas. Plays the introduction video." fetchpriority="high">
-                </picture>
-                <span class="video-launch__play" aria-hidden="true"></span>
-                <span class="video-launch__caption" aria-hidden="true">Watch the 1-minute introduction</span>
-            </button>
+            <picture>
+                <source srcset="/images/scrumlakecanvas.webp" type="image/webp">
+                <img src="/images/scrumlakecanvas.png" width="1200" height="1230" class="img-fluid" alt="Scrum Lake co-creative canvas" fetchpriority="high">
+            </picture>
 
         </div>
     </div>
