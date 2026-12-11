@@ -243,3 +243,103 @@ mark.placeholder {
   font-weight: bold;
   padding: 0 .2em;
 }
+
+/* Explore the lake (/lake): a clickable cross-section of the lake. */
+.lake-figure {
+  margin: 0 0 2.5rem;
+}
+
+.lake-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+.lake-depths line {
+  stroke: rgba(255, 255, 255, 0.55);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 6;
+}
+
+.lake-depths text {
+  fill: #0b3550;
+  font-size: 15px;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.lake-depths text.lake-depth-dark {
+  fill: #ffffff;
+}
+
+.lake-pill {
+  fill: #ffffff;
+  stroke: #0058c0;
+  stroke-width: 2;
+}
+
+.lake-label {
+  fill: #0b2440;
+  font-size: 17px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.lake-bubble {
+  fill: rgba(255, 255, 255, 0.75);
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.lake-hotspot {
+  cursor: pointer;
+}
+
+.lake-hotspot:hover .lake-pill,
+.lake-hotspot:focus .lake-pill,
+.lake-hotspot[aria-current="true"] .lake-pill {
+  fill: #0058c0;
+}
+
+.lake-hotspot:hover .lake-label,
+.lake-hotspot:focus .lake-label,
+.lake-hotspot[aria-current="true"] .lake-label {
+  fill: #ffffff;
+}
+
+.lake-hotspot:focus {
+  outline: none;
+}
+
+.lake-hotspot:focus-visible .lake-pill {
+  stroke: #000000;
+  stroke-width: 4;
+}
+
+.lake-zone {
+  padding-top: 1rem;
+  scroll-margin-top: 1rem;
+}
+
+.lake-zone.is-active .lake-part {
+  border-color: #0058c0;
+  box-shadow: 0 0 0 2px rgba(0, 88, 192, 0.35);
+}
+
+.lake-part dt {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+}
+
+.lake-part dd {
+  margin-bottom: 0.75rem;
+}
+
+main a.lake-hotspot:not(.btn):not(.icon-link),
+.lake-label {
+  text-decoration: none;
+}

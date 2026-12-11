@@ -4,6 +4,11 @@
 <head>
 
   <meta charset="utf-8">
+  <!-- Baseline Content Security Policy: blocks plugins (object/embed), stops <base> tag hijacking and
+       upgrades any http:// asset to https://. Scripts and frames are not restricted yet, so the
+       cookie bar, Ticket Tailor, Google Analytics, Hotjar, Mailchimp and Trustpilot keep working. -->
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="description" content="{{ page.description | default: 'Co-creative Scrum exploration workshops using the power of metaphor. Share stories, learn techniques, and dive deeper into Scrum.' | escape }}">
   <meta name="author" content="John Albrecht, All Agile Limited">
