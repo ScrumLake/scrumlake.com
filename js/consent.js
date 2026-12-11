@@ -53,6 +53,7 @@
   // "Cookie settings" in the footer: forget the visitor's choice and show the cookie bar again.
   document.addEventListener('click', function (e) {
     if (!e.target || e.target.id !== 'cookie-settings') { return; }
+    e.preventDefault();
     var host = window.location.hostname;
     document.cookie.split(';').forEach(function (c) {
       var name = c.replace(/^\s+/, '').split('=')[0];

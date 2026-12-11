@@ -4,48 +4,58 @@ layout: default
 title: Explore the lake
 description: "Click a part of the Scrum Lake picture to see what the Scrum Guide says, the lake picture we use for it and why it fits, with a link to the story."
 seo_title: "Explore Scrum Lake: the Scrum Guide as a lake you can click"
-share_image: /images/lake/ScrumLakeCanvas-v2.png
+share_image: /images/lake/WideScreenLake.png
 ---
 {% assign m = site.data.lake_model %}
 {% assign iw = m.image_width %}{% assign ih = m.image_height %}
+{% assign P = m.parts %}
 
 <div class="container-fluid lake-page">
 
   <div class="row">
     <div class="col-12">
       <h1 class="display-4 mt-3">{{ page.title }}</h1>
-      <p class="lead">Scrum Lake pictures Scrum as a lake. Pick any outlined part of the picture to see what the Scrum Guide says about it, the lake picture we use and why it fits. Each part links to the story that explains it.</p>
+      <p class="lead">Scrum Lake pictures Scrum as a lake. Pick a part below, or any outlined part of the picture, to see what the Scrum Guide says about it, the lake picture we use and why it fits. Each part links to the story that explains it.</p>
     </div>
   </div>
+
+  <section class="row lake-framework mb-3" aria-labelledby="framework-title">
+    <h2 class="sr-only" id="framework-title">The Scrum framework: three accountabilities, five events and three artefacts</h2>
+    {% for g in m.groups %}
+    <div class="col-md-4 mb-3">
+      <div class="card h-100 lake-group">
+        <div class="card-body">
+          <h3 class="h5 mb-1">{% if g.heading_part %}<a href="#{{ g.heading_part }}" class="lake-link" data-part="{{ g.heading_part }}">{{ g.name }}</a>{% else %}{{ g.name }}{% endif %}</h3>
+          <p class="small text-muted mb-2">{% if g.container %}{% assign c = P | where: "id", g.container | first %}<a href="#{{ c.id }}" class="lake-link" data-part="{{ c.id }}">{{ c.name }}</a>: {% endif %}{{ g.note }}</p>
+          <ol class="lake-group-list mb-0">
+            {% for id in g.items %}{% assign it = P | where: "id", id | first %}
+            <li><a href="#{{ it.id }}" class="lake-link" data-part="{{ it.id }}">{{ it.name }}</a>{% assign com = P | where: "commitment_of", it.id | first %}{% if com %} <span class="text-muted">with</span> <a href="#{{ com.id }}" class="lake-link" data-part="{{ com.id }}">{{ com.name }}</a>{% endif %}</li>
+            {% endfor %}
+          </ol>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </section>
 
   <div class="row">
 
     <div class="col-lg-8 mb-3">
       <figure class="lake-figure mb-0" id="lake-figure">
-        <svg class="lake-svg" viewBox="{{ m.crop | join: ' ' }}" role="group" aria-labelledby="lake-title lake-desc" xmlns="http://www.w3.org/2000/svg">
+        <svg class="lake-svg" viewBox="0 0 {{ iw }} {{ ih }}" role="group" aria-labelledby="lake-title lake-desc" xmlns="http://www.w3.org/2000/svg">
           <title id="lake-title">The Scrum Lake picture</title>
-          <desc id="lake-desc">John Albrecht's drawing of Scrum Lake as a cross-section, from the surface down to the bedrock. A ship sails on the surface. Down the side the water is marked Surface Level Scrum, Shallow Scrum, Deeper Scrum and The Depths. In the body of the lake a yellow submarine carries the Scrum Team, with frames below it for the Scrum Master, the Product Owner and the Developers. In the middle, the Sprint is drawn as a boat with its four events below it. On the right, a cave holds the scroll, the treasure map and the treasure chest, with the seal, the X and the lock beneath them. Three pillars stand on the bedrock, which holds the five Scrum values and a band asking how trust is affected. Each part is a link to its description.</desc>
+          <desc id="lake-desc">John Albrecht's drawing of Scrum Lake as a cross-section. Across the top are the words Accountabilities, Events and Artefacts, with Commitments to under Artefacts, and the Scrum Lake logo in the top right corner. On the left a yellow submarine and three divers swim in the water. In the middle a large ship sits on the surface with its anchor below, and two smaller ships circle a ship's wheel. On the right are a scroll with a wax seal, a treasure map marked with an X, a shoal of fish labelled Rules, and a treasure chest with a padlock. Under the lake bed are layers of sediment labelled Transparency, Empiricism and Lean Thinking, Inspection and Adaptation. The bedrock below holds the five values, each with a drawing: a flag carrying the Scrum Lake logo for Commitment, diving tanks and a snorkel for Courage, a pickaxe for Focus, a globe for Respect and a cave for Openness. The words come to life and building trust curve along the sides. Each drawn part is a link to its description.</desc>
           <image href="{{ m.image }}" x="0" y="0" width="{{ iw }}" height="{{ ih }}"/>
           <svg x="0" y="0" width="{{ iw }}" height="{{ ih }}" viewBox="0 0 100 100" preserveAspectRatio="none" class="lake-spots">
-            {% for layer in m.layers %}{% if layer.box %}
-            <a href="#{{ layer.id }}" class="lake-spot lake-spot-layer" data-part="{{ layer.id }}">
-              <title>{{ layer.name }} (our depth level)</title>
-              <rect x="{{ layer.box[0] }}" y="{{ layer.box[1] }}" width="{{ layer.box[2] }}" height="{{ layer.box[3] }}" vector-effect="non-scaling-stroke"/>
+            {% for part in P %}{% if part.boxes %}
+            <a href="#{{ part.id }}" class="lake-spot" data-part="{{ part.id }}">
+              <title>{{ part.name }}: {{ part.picture }}{% if part.ours %} (ours, not the Guide's){% endif %}</title>
+              {% for bx in part.boxes %}<rect x="{{ bx[0] }}" y="{{ bx[1] }}" width="{{ bx[2] }}" height="{{ bx[3] }}" vector-effect="non-scaling-stroke"/>{% endfor %}
             </a>
             {% endif %}{% endfor %}
-            {% for part in m.parts %}
-            <a href="#{{ part.id }}" class="lake-spot{% if part.marker %} lake-spot-marker{% endif %}" data-part="{{ part.id }}">
-              <title>{{ part.name }}: {{ part.picture }}{% if part.ours %} (ours, not the Guide's){% endif %}</title>
-              <rect x="{{ part.box[0] }}" y="{{ part.box[1] }}" width="{{ part.box[2] }}" height="{{ part.box[3] }}" vector-effect="non-scaling-stroke"/>
-            </a>
-            {% endfor %}
           </svg>
-          {% for part in m.parts %}{% if part.marker %}
-          {% assign mx = part.box[0] | times: iw | divided_by: 100.0 | plus: 4 %}{% assign my = part.box[1] | plus: part.box[3] | times: ih | divided_by: 100.0 | minus: 14 %}
-          <text x="{{ mx }}" y="{{ my }}" class="lake-marker-label" aria-hidden="true">{{ part.marker }}</text>
-          {% endif %}{% endfor %}
         </svg>
-        <figcaption class="small text-muted mt-2">The lake drawing is John Albrecht's, from the Scrum Lake workshops. The depth levels, the oxygen and the hippos are our own pictures, not the Scrum Guide's. The picture has no hippos yet, so their spot on the bank is marked.</figcaption>
+        <figcaption class="small text-muted mt-2">The lake drawing is John Albrecht's, from the Scrum Lake workshops. The depth levels, the oxygen and the fish are our own pictures, not the Scrum Guide's.</figcaption>
       </figure>
     </div>
 
@@ -67,34 +77,39 @@ share_image: /images/lake/ScrumLakeCanvas-v2.png
   <div class="row justify-content-center">
     <div class="col-lg-10 lake-list">
 
-      <h2 class="featurette-heading mt-4">The lake from top to bottom</h2>
-      <p>Every part of the picture, layer by layer.</p>
-
-      {% for layer in m.layers %}
-      <section class="lake-layer" id="{{ layer.id }}" aria-labelledby="{{ layer.id }}-title">
-        <div class="lake-layer-intro">
-          <h3 class="h4" id="{{ layer.id }}-title">{{ layer.name }} <span class="badge badge-warning lake-tag">Ours</span></h3>
-          <p>{{ layer.summary }}</p>
-          {% if layer.post %}{% assign lp = site.posts | where: "slug", layer.post | first %}{% if lp %}<p class="small">Read more: <a href="{{ lp.url }}">{{ lp.title }}</a></p>{% endif %}{% endif %}
+      <section class="lake-section" id="framework" aria-labelledby="framework-list-title">
+        <h2 class="featurette-heading mt-4" id="framework-list-title">The Scrum framework</h2>
+        {% for g in m.groups %}
+        <h3 class="h4 mt-3">{{ g.name }}</h3>
+        <div class="row">
+          {% assign gparts = P | where: "group", g.id %}
+          {% for part in gparts %}{% include lake-part.html part=part %}{% endfor %}
         </div>
+        {% endfor %}
+      </section>
 
-        {% assign layer_parts = m.parts | where: "layer", layer.id %}
-        {% if layer.groups %}
-          {% for group in layer.groups %}
-          <h4 class="h5 mt-3">{{ group.name }}</h4>
-          <div class="row">
-            {% assign gparts = layer_parts | where: "group", group.id %}
-            {% for part in gparts %}{% include lake-part.html part=part layer=layer %}{% endfor %}
-          </div>
+      <section class="lake-section" id="depth-levels" aria-labelledby="depth-levels-title">
+        <h2 class="featurette-heading mt-4" id="depth-levels-title">How deep does your Scrum go? <span class="badge badge-warning lake-tag">Ours</span></h2>
+        <p>The depth levels are our own picture, not the Guide's.{% assign mp = site.posts | where: "slug", "scrum-is-a-mirror" | first %}{% if mp %} Read more in <a href="{{ mp.url }}">{{ mp.title }}</a>.{% endif %}</p>
+        <dl class="lake-depths">
+          {% for d in m.depths %}
+          <div class="lake-depth" id="{{ d.id }}"><dt>{{ d.name }}</dt><dd>{{ d.summary }}</dd></div>
           {% endfor %}
-        {% elsif layer_parts.size > 0 %}
-          <div class="row">
-            {% for part in layer_parts %}{% include lake-part.html part=part layer=layer %}{% endfor %}
-          </div>
-        {% endif %}
-        <p class="small"><a href="#lake-figure">Back to the picture</a></p>
+        </dl>
+      </section>
+
+      {% for s in m.sections %}
+      <section class="lake-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title">
+        <h2 class="featurette-heading mt-4" id="{{ s.id }}-title">{{ s.name }}</h2>
+        <p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if sp %} Read more in <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>
+        <div class="row">
+          {% assign sparts = P | where: "section", s.id %}
+          {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
+        </div>
       </section>
       {% endfor %}
+
+      <p class="small"><a href="#lake-figure">Back to the picture</a></p>
 
       <p class="small text-muted">The lines on what the Scrum Guide says are our own short paraphrase of <a href="https://scrumguides.org/scrum-guide.html">The 2020 Scrum Guide</a> by Ken Schwaber and Jeff Sutherland, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 
@@ -113,13 +128,14 @@ share_image: /images/lake/ScrumLakeCanvas-v2.png
     var figure = document.getElementById('lake-figure');
     var intro = body.innerHTML;
     var spots = document.querySelectorAll('.lake-spot');
+    var links = document.querySelectorAll('.lake-link');
     var narrow = window.matchMedia('(max-width: 991.98px)');
     var current = null;
 
     function entryFor(id) {
       var el = id && document.getElementById(id);
       if (!el || !el.closest('.lake-list')) { return null; }
-      return el.classList.contains('lake-layer') ? el.querySelector('.lake-layer-intro') : el;
+      return el.classList.contains('lake-part') ? el : null;
     }
 
     function mark(id) {
@@ -128,6 +144,7 @@ share_image: /images/lake/ScrumLakeCanvas-v2.png
         s.classList.toggle('is-selected', on);
         if (on) { s.setAttribute('aria-current', 'true'); } else { s.removeAttribute('aria-current'); }
       });
+      links.forEach(function (l) { l.classList.toggle('is-selected', l.getAttribute('data-part') === id); });
     }
 
     function select(id, opts) {
@@ -152,6 +169,9 @@ share_image: /images/lake/ScrumLakeCanvas-v2.png
       current = id;
       mark(id);
       if (opts && opts.updateUrl) { history.replaceState(null, '', '#' + id); }
+      if (opts && opts.toPicture && !narrow.matches) {
+        figure.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
       if (narrow.matches && opts && opts.reveal) {
         panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
         h.focus({ preventScroll: true });
@@ -175,6 +195,13 @@ share_image: /images/lake/ScrumLakeCanvas-v2.png
       s.addEventListener('click', function (e) {
         e.preventDefault();
         select(s.getAttribute('data-part'), { updateUrl: true, reveal: true });
+      });
+    });
+    links.forEach(function (l) {
+      l.addEventListener('click', function (e) {
+        if (!entryFor(l.getAttribute('data-part'))) { return; }
+        e.preventDefault();
+        select(l.getAttribute('data-part'), { updateUrl: true, reveal: true, toPicture: true });
       });
     });
     closeBtn.addEventListener('click', clear);
