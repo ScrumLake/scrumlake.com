@@ -11,12 +11,17 @@ image_height: 762
 image_alt: "A Scrum Lake diver in a purple wetsuit with a mask and snorkel."
 seo_title: "Courage as diving equipment: a Scrum Values metaphor | Scrum Lake"
 share_image: /images/blog/share-snorkel.jpg
+next_in_text: true
 ---
+
+The Scrum Guide says Scrum Team members have the courage to do the right thing and to work on tough problems.
 
 In Scrum Lake, courage is the diving equipment. You don't have to start with the full kit. You might begin with a snorkel, face just under the surface, and move to sturdier gear as your confidence grows.
 
 The kit only works with trust. Courage and trust loop around each other. You need some trust to be brave, and watching someone else be vulnerable builds more of it. On its own, courage is just jumping off cliffs. That's fine for a day out and poor for a team.
 
-So what does a snorkel look like in practice? Saying "I don't know" in the Daily Scrum. Asking the question you suspect everyone else already has the answer to. Telling the Product Owner, quietly and early, that a goal doesn't look reachable. These are small things. They are also the first to go missing when courage thins.
+So what does a snorkel look like in practice? Saying I don't know in the Daily Scrum. Telling the Product Owner, quietly and early, that a goal doesn't look reachable. These are small things. They are also the first to go missing when courage thins.
 
-**Nobody starts with a full set of gear. What is your snorkel this Sprint?**
+Nobody starts with a full set of gear. **What is your snorkel this Sprint?**
+
+*Next: [The scroll and the hippos]({% post_url 2020-11-29-the-scroll-and-the-hippos %}).*
