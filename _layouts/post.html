@@ -10,7 +10,7 @@ layout: default
 
       <h1 class="display-4">{{ page.title }}</h1>
 
-      <p class="text-muted">{{ page.date | date: "%-d %B %Y" }}{% if page.author %} · {{ page.author }}{% endif %}</p>
+      <p class="text-muted">{% if page.show_day %}{{ page.date | date: "%-d %B %Y" }}{% else %}{{ page.date | date: "%B %Y" }}{% endif %}{% if page.author %} · {{ page.author }}{% endif %}</p>
 
       {% if page.image %}
       <img src="{{ page.image }}" alt="{{ page.image_alt | escape }}" class="img-fluid blog-post-image mb-4" width="{{ page.image_width }}" height="{{ page.image_height }}">
@@ -23,7 +23,7 @@ layout: default
       {{ content }}
 
       {% assign next_story = page.previous | default: site.posts.first %}
-      {% if next_story and next_story.url != page.url %}
+      {% if next_story and next_story.url != page.url and page.next_in_text != true %}
       <p class="next-story mt-5 mb-0"><span class="text-muted small d-block">Next story</span>
         <a href="{{ next_story.url }}" class="h5">{{ next_story.title }}</a></p>
       {% endif %}

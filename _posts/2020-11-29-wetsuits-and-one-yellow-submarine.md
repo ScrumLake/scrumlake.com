@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2020-11-29 11:00:00 +0000
 title: Wetsuits and one yellow submarine
 description: In Scrum Lake the Scrum Team is a yellow submarine and the accountabilities are wetsuits. You wear an accountability; you are not the suit.
-source: From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024, and an interview about Scrum Lake.
+source: "From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024, and an interview about Scrum Lake."
 image: /images/blog/yellow-submarine.webp
 image_width: 800
 image_height: 619
@@ -13,16 +13,23 @@ seo_title: "Scrum accountabilities as wetsuits | Scrum Lake"
 share_image: /images/blog/share-yellow-submarine.jpg
 redirect_from:
   - /2026/12/10/wetsuits-and-one-yellow-submarine.html
+next_in_text: true
 ---
 
-In Scrum Lake, the Scrum Team is a yellow submarine. One boat, one crew, exploring together.
+The Scrum Guide describes the Scrum Team as one small unit. It has one Scrum Master, one Product Owner and Developers, typically ten or fewer people. Inside the team there are no sub-teams and no hierarchy.
 
-The accountabilities are wetsuits, the diving suits people wear inside it. That picture matters because of the verb. You wear an accountability. You are not the suit. The same person can change suits, and a suit can be shared out differently as the team learns.
+In Scrum Lake, that team is a yellow submarine. One boat, one crew, exploring together.
 
-When the accountabilities get muddled, the water turns rough. In the workshops, one story comes up in different forms. A technical lead who knows the roadmap well pre-plans the Sprint. The Product Owner signs it off, and the Sprint Goal turns out to be every item added together. Nobody did anything wrong. The lead is trying to help. But who is deciding, and who is accountable for the goal?
+The Guide gives the team three accountabilities: the Developers, the Product Owner and the Scrum Master. In the lake they are wetsuits, the diving suits people wear inside the submarine. That picture matters because of the verb. You wear an accountability. You are not the suit. The same person can change suits, and a suit can be shared out differently as the team learns.
 
-When I ask people why roles get blurred like this, the answers are very human. Perhaps they were new to Scrum. Perhaps nobody saw the point of all the roles. Perhaps people wanted control, or were happy as they were. None of those are bad people. They are people in a small boat with big egos, which is a hard thing to steer.
+When the accountabilities get muddled, the water turns rough. One story comes up in different forms in the workshops. A technical lead who knows the roadmap well pre-plans the Sprint. The Product Owner signs it off, and the Sprint Goal turns out to be every item added together. Nobody did anything wrong. The lead is trying to help.
+
+But the Guide says the Developers plan the Sprint, and that nobody else tells them how to turn the work into an Increment. A lead who plans for them has quietly added a rung to a team that has none. The Developers' suit has been taken off the crew and put on one person. And where is the Scrum Master suit? Its job is to serve: to coach the team, to help the Product Owner and to work on the organisation around them. In this story nobody is wearing it.
+
+When I ask people why accountabilities get blurred like this, the answers are very human. Perhaps they were new to Scrum. Perhaps nobody saw the point of them. Perhaps people wanted control, or were happy as they were. None of those are bad people. They are people in a small boat with big egos, which is a hard thing to steer.
 
 A useful first step is to describe the suits out loud. Who is wearing which one this Sprint? Who plans, who orders the backlog, who steers the Daily Scrum? A team that can answer without looking at a job title is already more transparent.
 
 **Who is wearing which suit on your team, and does everyone agree?**
+
+*Next: what the crew is sailing towards, [The treasure map]({% post_url 2024-07-02-the-treasure-map %}).*
