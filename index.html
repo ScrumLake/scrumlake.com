@@ -29,7 +29,7 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
                 {% if site.public_workshops_listed %}
                 <a class="btn btn-primary btn-lg mb-2" href="/book">See dates and book</a>
                 {% else %}
-                <a class="btn btn-primary btn-lg mb-2" href="mailto:{{ site.contact_email }}?subject=Notify%20me%20of%20the%20next%20Scrum%20Lake%20workshop">Get told about the next date</a>
+                {% if site.mailchimp_form_action %}<a class="btn btn-primary btn-lg mb-2" href="/book#notify-me">Get told about the next date</a>{% else %}<a class="btn btn-primary btn-lg mb-2" href="mailto:{{ site.contact_email }}?subject=Notify%20me%20of%20the%20next%20Scrum%20Lake%20workshop">Get told about the next date</a>{% endif %}
                 {% endif %}
                 <a class="btn btn-outline-primary btn-lg mb-2" href="/expect">What to expect</a>
             </p>
