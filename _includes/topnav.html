@@ -2,7 +2,7 @@
     <div class="container">
 
         <a class="navbar-brand" href="/">
-            <img src="/images/scrumlakewidetitle.png" alt="Scrum Lake" width="170" height="30">
+            <img src="/images/scrumlakewidetitle.png" alt="Scrum Lake home" width="170" height="30">
         </a>
 
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
@@ -18,11 +18,11 @@
 
     {% if item.url == '/' and page.url == '/' %}
                 <li class="nav-item active parent">
-                    <a class="nav-link" href="{{ item.url }}">{{ item.title }}<span class="sr-only">(current)</span></a>
+                    <a class="nav-link" href="{{ item.url }}" aria-current="page">{{ item.title }}</a>
                 </li>
     {% elsif item.url != '/' and (page.url contains item.url) %}     
                 <li class="nav-item active">
-                    <a class="nav-link" href="{{ item.url }}">{{ item.title }}<span class="sr-only">(current)</span></a>
+                    <a class="nav-link" href="{{ item.url }}" aria-current="page">{{ item.title }}</a>
                 </li>
     {% else %}
                 <li class="nav-item">

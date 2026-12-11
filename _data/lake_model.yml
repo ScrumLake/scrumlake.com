@@ -1,288 +1,313 @@
 # The Scrum Lake metaphor model, used by /lake (the clickable lake).
-# Words: copied from the model table in the Claude Doc "Scrum Lake: refined model (v2)"
-# (section "The refined model"). Change them there first, then here.
-# box: the hotspot on images/lake/ScrumLakeCanvas-v2.png as [left, top, width, height],
-#   in percent of the picture's width (left, width) and height (top, height).
-# ours: true marks our own pictures, not the Scrum Guide's (hippos, oxygen, the depth levels).
+# Words: copied from the model table in the Claude Doc "Scrum Lake: refined model (v2)".
+#   Change them there first, then here.
+# image: the lake picture. To swap the picture, change image, image_png, image_width and
+#   image_height, then move the boxes.
+# boxes: hotspots on the picture as [left, top, width, height], in percent of the picture's
+#   width (left, width) and height (top, height). A part with no boxes has no hotspot.
+# ours: true marks our own pictures, not the Scrum Guide's (the depth levels, oxygen, the fish).
 # posts: post slugs from _posts (without the date). The first one is the main post.
-image: /images/lake/ScrumLakeCanvas-v2.png
-image_width: 2963
-image_height: 1714
-crop: [870, 425, 1389, 1289]
-layers:
-- {id: on-the-bank, name: On the bank, ours: true, summary: 'Stakeholders stand on the bank of the lake, then jump in.'}
-- id: surface-level-scrum
-  name: Surface Level Scrum
-  ours: true
-  box: [35.25, 28.38, 3.08, 5.47]
-  post: scrum-is-a-mirror
-  summary: The events happen and the words are right. From the surface it can look like a very good likeness.
-- id: shallow-scrum
-  name: Shallow Scrum
-  ours: true
-  box: [35.08, 42.79, 3.17, 3.75]
-  post: scrum-is-a-mirror
-  summary: Just under the surface. Look for as long as you like and nothing moves, because nothing below can respond.
-- id: deeper-scrum
-  name: Deeper Scrum
-  ours: true
-  box: [35.42, 51.28, 3.0, 3.6]
-  post: scrum-is-a-mirror
-  summary: The practices that have settled in over time. The Scrum Team sails the Sprint here, with its artefacts in the cave.
-  groups:
-  - {id: team, name: The Scrum Team in the submarine}
-  - {id: sprint, name: 'The Sprint as a boat, and its events'}
-  - {id: artefacts, name: The artefacts in the cave}
-- id: the-depths
-  name: The Depths
-  ours: true
-  box: [36.25, 65.83, 4.58, 2.45]
-  post: values-as-bedrock
-  summary: A breakdown per value, worked through just above the bedrock.
-- {id: sediment, name: Sediment, ours: true, post: scrum-is-a-mirror, summary: 'The theory of empiricism and lean thinking, settled on the bedrock over time. Its pillars stand on the bedrock.'}
-- {id: bedrock, name: Bedrock, ours: true, post: values-as-bedrock, summary: The values. What everything else in the lake rests on.}
-- {id: oxygen, name: Oxygen through the water, ours: true, post: values-as-bedrock, summary: Trust runs through all of the water. It is not a sixth value.}
+image: /images/lake/WideScreenLake.webp
+image_png: /images/lake/WideScreenLake.png
+image_width: 3840
+image_height: 2160
+groups:
+- id: accountabilities
+  name: Three accountabilities
+  note: the team that wears them
+  container: scrum-team
+  heading_part: accountability
+  items: [developers, product-owner, scrum-master]
+- id: events
+  name: Five events
+  note: the Sprint holds the other four
+  container: sprint
+  items: [sprint-planning, daily-scrum, sprint-review, sprint-retrospective]
+- id: artefacts
+  name: Three artefacts
+  note: each with its commitment
+  items: [product-backlog, sprint-backlog, increment]
+depths:
+- {id: surface-level-scrum, name: Surface Level Scrum, summary: The events happen and the words are right. From the surface it can look like a very good likeness.}
+- {id: shallow-scrum, name: Shallow Scrum, summary: 'Just under the surface. Look for as long as you like and nothing moves, because nothing below can respond.'}
+- {id: deeper-scrum, name: Deeper Scrum, summary: The practices that have settled in over time. This is where the framework above lives.}
+- {id: the-depths, name: The Depths, summary: 'A breakdown per value, worked through just above the bedrock.'}
+- {id: bedrock, name: Bedrock, summary: The values. What everything else in the lake rests on.}
+sections:
+- {id: theory, name: 'The theory: sediment', summary: Settled on the bedrock over time., post: scrum-is-a-mirror}
+- {id: values, name: 'The values: bedrock, with trust as the oxygen', summary: The values sit on the bedrock. Trust runs through all of the water., post: values-as-bedrock}
+- {id: rules, name: The fish, summary: They swim through the whole lake., post: scrum-is-a-mirror}
 parts:
 - id: scrum-team
   name: Scrum Team
-  layer: deeper-scrum
-  group: team
+  section: framework
+  group: accountabilities
   picture: Yellow submarine
   guide: One small team, typically ten or fewer, cross-functional and self-managing. No sub-teams, no hierarchy.
   fits: One boat, one crew, working under the surface together.
   posts: [wetsuits-and-one-yellow-submarine]
-  box: [40.17, 49.27, 4.5, 5.91]
+  boxes:
+  - [10.6, 17.07, 14.3, 19.2]
 - id: accountability
   name: Accountability
-  layer: deeper-scrum
-  group: team
+  section: framework
+  group: accountabilities
   picture: Wetsuit
   guide: 'The Guide names three accountabilities: Developers, Product Owner, Scrum Master.'
   fits: You wear it. You are not the suit.
   posts: [wetsuits-and-one-yellow-submarine]
-  box: [39.83, 35.29, 4.75, 3.03]
+  boxes:
+  - [17.6, 7.64, 15.3, 4.8]
 - id: developers
   name: Developers
-  layer: deeper-scrum
-  group: team
+  section: framework
+  group: accountabilities
   picture: The crew's suit
   guide: Own the plan for the Sprint, hold to the Definition of Done, adapt the plan daily, hold each other accountable.
   fits: The crew steers and does the work.
   posts: [wetsuits-and-one-yellow-submarine]
-  box: [44.92, 57.77, 4.17, 6.48]
+  boxes:
+  - [4.8, 46.22, 7.7, 10.67]
 - id: product-owner
   name: Product Owner
-  layer: deeper-scrum
-  group: team
+  section: framework
+  group: accountabilities
   picture: The suit with the scroll and seal
   guide: One person, not a committee. Maximises value and manages the Product Backlog. Others change the Backlog by convincing them.
   fits: The keeper of the scroll.
   posts: [wetsuits-and-one-yellow-submarine, the-scroll-and-the-hippos]
-  box: [40.5, 57.77, 4.17, 6.48]
+  boxes:
+  - [19.05, 42.93, 7.05, 13.96]
 - id: scrum-master
   name: Scrum Master
-  layer: deeper-scrum
-  group: team
+  section: framework
+  group: accountabilities
   picture: The suit that serves
   guide: Accountable for Scrum being understood and for the team's effectiveness. Serves the team, the Product Owner and the organisation.
-  fits: Your three Service frames on the board match these three.
   posts: [wetsuits-and-one-yellow-submarine]
-  box: [36.17, 57.77, 4.17, 6.48]
+  boxes:
+  - [10.8, 37.6, 7.2, 11.02]
 - id: sprint
   name: Sprint
-  layer: deeper-scrum
-  group: sprint
+  section: framework
+  group: events
   picture: Hull, with the voyage inside
   guide: A container of one month or less for all events. A new Sprint starts straight after the last.
   fits: The hull holds the events. The voyage is the time passing.
   posts: [dropping-anchor]
-  box: [51.08, 46.82, 7.58, 9.94]
+  boxes:
+  - [46.9, 0.53, 10.2, 22.58]
+  - [40.65, 7.64, 6.85, 4.8]
 - id: sprint-planning
   name: Sprint Planning
-  layer: deeper-scrum
-  group: sprint
+  section: framework
+  group: events
   picture: 'Setting sail: the ship leaves port with sails raised'
   guide: 'Three topics: why this Sprint is valuable, what can be done, how the work gets done. The whole team crafts the Sprint Goal.'
   fits: You choose a destination and a route together before you leave.
   posts: [dropping-anchor, the-treasure-map]
-  box: [51.17, 57.19, 3.58, 3.67]
+  boxes:
+  - [30.9, 26.31, 8.7, 20.09]
 - id: daily-scrum
   name: Daily Scrum
-  layer: deeper-scrum
-  group: sprint
+  section: framework
+  group: events
   picture: The helm
   guide: 15 minutes, same time and place, for the Developers. Inspects progress to the Sprint Goal and adapts the plan.
   fits: Whoever is at the wheel can turn it. It belongs to the people on the journey.
   posts: [the-daily-scrum-is-the-helm]
-  box: [55.04, 57.19, 3.58, 3.67]
+  boxes:
+  - [45.8, 40.53, 7.4, 16.36]
 - id: sprint-review
   name: Sprint Review
-  layer: deeper-scrum
-  group: sprint
+  section: framework
+  group: events
   picture: Arriving at port, unloading
   guide: A working session with stakeholders. Inspects the outcome and what to do next. The Backlog may change.
   fits: You bring what you have to the people who care and hear what it is worth.
   posts: [dropping-anchor]
-  box: [51.17, 61.15, 3.58, 3.53]
+  boxes:
+  - [58.3, 27.38, 8.4, 18.84]
 - id: sprint-retrospective
   name: Sprint Retrospective
-  layer: deeper-scrum
-  group: sprint
+  section: framework
+  group: events
   picture: Dropping anchor
   guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. Best improvements can go into the next Sprint Backlog.
   fits: A short stop in the harbour to look at the ship and the crew. If the anchor is not working, change the anchor.
   posts: [dropping-anchor, the-retro-that-changes-nothing]
-  box: [55.04, 61.15, 3.58, 3.53]
+  boxes:
+  - [44.8, 23.29, 5.9, 11.38]
 - id: product-backlog
   name: Product Backlog
-  layer: deeper-scrum
+  section: framework
   group: artefacts
   picture: The scroll
   guide: An emergent, ordered list of what is needed to improve the product. The single source of work.
   fits: Rewritten as you learn. Never finished.
   posts: [the-scroll-and-the-hippos]
-  box: [62.67, 51.14, 2.0, 3.89]
+  boxes:
+  - [82.15, 15.38, 9.35, 15.73]
 - id: product-goal
   name: Product Goal
-  layer: deeper-scrum
+  section: framework
   group: artefacts
+  commitment_of: product-backlog
   picture: The seal on the scroll
   guide: The long-term objective. It sits in the Product Backlog. One at a time.
   fits: The seal says what the scroll is for.
   posts: [the-scroll-and-the-hippos]
-  box: [62.92, 55.1, 1.58, 1.66]
+  boxes:
+  - [85.5, 31.11, 6.35, 5.96]
 - id: sprint-backlog
   name: Sprint Backlog
-  layer: deeper-scrum
+  section: framework
   group: artefacts
   picture: The treasure map
   guide: Sprint Goal (why), chosen items (what), plan (how). A plan by and for the Developers.
   fits: The map is theirs and it can be redrawn.
   posts: [the-treasure-map]
-  box: [64.75, 51.43, 2.38, 3.6]
+  boxes:
+  - [70.15, 24.89, 10.2, 11.56]
 - id: sprint-goal
   name: Sprint Goal
-  layer: deeper-scrum
+  section: framework
   group: artefacts
+  commitment_of: sprint-backlog
   picture: X marks the spot
   guide: One objective, crafted in Planning. Flexible in the exact work.
   fits: The X stays fixed while the route changes.
   posts: [the-treasure-map]
-  box: [65.25, 55.1, 1.5, 1.66]
+  boxes:
+  - [76.5, 36.44, 2.85, 4.62]
 - id: increment
   name: Increment
-  layer: deeper-scrum
+  section: framework
   group: artefacts
   picture: The treasure
   guide: A usable step toward the Product Goal. Born the moment an item meets the Definition of Done. Several can arrive in one Sprint.
   fits: The chest fills during the voyage, item by item.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete]
-  box: [67.25, 51.57, 2.42, 3.31]
+  boxes:
+  - [79.3, 49.16, 9.55, 10.76]
 - id: definition-of-done
   name: Definition of Done
-  layer: deeper-scrum
+  section: framework
   group: artefacts
+  commitment_of: increment
   picture: The lock
   guide: The formal state an Increment must reach. Anything not Done returns to the Product Backlog.
   fits: A weak lock cannot be trusted to hold anything.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete]
-  box: [67.67, 54.96, 1.67, 1.8]
+  boxes:
+  - [89.6, 50.22, 2.6, 5.16]
 - id: transparency
   name: Transparency
-  layer: sediment
+  section: theory
   picture: Clear water
   guide: The work and the process are visible to those doing it and those receiving it.
-  fits: Clear water lets you see. Glass everywhere is dangerous (your own note, not the Guide).
+  fits: Clear water lets you see. Glass everywhere is dangerous.
   posts: [scrum-is-a-mirror]
-  box: [48.92, 85.28, 1.33, 4.9]
-- id: inspection
-  name: Inspection
-  layer: sediment
-  picture: Looking down through the water
-  guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
-  fits: You can only study what you can see.
-  posts: [scrum-is-a-mirror]
-  box: [52.21, 85.28, 1.33, 4.9]
-- id: adaptation
-  name: Adaptation
-  layer: sediment
-  picture: Turning the wheel
-  guide: Adjust as soon as you learn. Inspection without adaptation is pointless.
-  fits: Seeing a rock is no use unless you steer.
-  posts: [scrum-is-a-mirror, the-daily-scrum-is-the-helm]
-  box: [55.42, 85.28, 1.33, 4.9]
+  boxes:
+  - [43.1, 59.2, 13.5, 5.16]
 - id: empiricism-and-lean
   name: Empiricism and lean
-  layer: sediment
+  section: theory
   picture: Sediment
   guide: Knowledge comes from experience. Lean cuts waste.
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
   posts: [scrum-is-a-mirror]
-  box: [43.92, 97.38, 9.0, 2.02]
+  boxes:
+  - [36.65, 66.04, 29.95, 5.24]
+- id: inspection
+  name: Inspection
+  section: theory
+  picture: Looking down through the water
+  guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
+  fits: You can only study what you can see.
+  posts: [scrum-is-a-mirror]
+  boxes:
+  - [29.9, 73.42, 10.45, 5.33]
+  - [19.15, 66.04, 8.2, 9.51]
+- id: adaptation
+  name: Adaptation
+  section: theory
+  picture: Turning the wheel
+  guide: Adjust as soon as you learn. Inspection without adaptation is pointless.
+  fits: Seeing a rock is no use unless you steer.
+  posts: [scrum-is-a-mirror, the-daily-scrum-is-the-helm]
+  boxes:
+  - [60.4, 72.89, 10.7, 5.33]
 - id: five-values
   name: The five values
-  layer: bedrock
+  section: values
   picture: Bedrock
   guide: Commitment, Focus, Openness, Respect, Courage.
   fits: What everything rests on. A worn value is a hole.
   posts: [values-as-bedrock]
-  box: [42.17, 84.85, 3.83, 2.16]
 - id: commitment
   name: Commitment
-  layer: bedrock
+  section: values
   picture: A flag planted together
   guide: The team commits to its goals and to supporting each other.
   fits: Planted together, not handed down. The flag means the value only.
   posts: [values-as-bedrock]
-  box: [36.67, 87.3, 6.25, 6.63]
-- id: courage
-  name: Courage
-  layer: bedrock
-  picture: Diving kit, starting with a snorkel
-  guide: Doing the right thing and working on tough problems.
-  fits: Nobody starts with a full set of gear.
-  posts: [courage-is-the-diving-equipment]
-  box: [43.08, 87.3, 6.33, 6.63]
+  boxes:
+  - [8.15, 61.16, 13.95, 18.58]
 - id: focus
   name: Focus
-  layer: bedrock
+  section: values
   picture: A pickaxe
   guide: Primary focus is the Sprint's work and the team's goals.
   fits: Sharpened to a point. Focus means saying no.
   posts: [values-as-bedrock]
-  box: [49.58, 87.3, 6.42, 6.63]
+  boxes:
+  - [45.9, 81.78, 9.45, 15.29]
 - id: openness
   name: Openness
-  layer: bedrock
+  section: values
   picture: Leaving the cave
   guide: Open about the work and the challenges, including with stakeholders.
   fits: A cave is low transparency. Shadows on the wall are agile theatre.
   posts: [values-as-bedrock]
-  box: [56.17, 87.3, 6.33, 6.63]
+  boxes:
+  - [81.4, 60.27, 10.8, 19.91]
 - id: respect
   name: Respect
-  layer: bedrock
+  section: values
   picture: The world around you
   guide: People are respected as capable, independent people.
   fits: You see others as capable, and are seen that way.
   posts: [values-as-bedrock]
-  box: [62.67, 87.3, 7.17, 6.63]
+  boxes:
+  - [63.4, 78.49, 17.6, 15.73]
+- id: courage
+  name: Courage
+  section: values
+  picture: Diving kit, starting with a snorkel
+  guide: Doing the right thing and working on tough problems.
+  fits: Nobody starts with a full set of gear.
+  posts: [courage-is-the-diving-equipment]
+  boxes:
+  - [19.65, 80.27, 14.95, 15.91]
 - id: trust
   name: Trust
-  layer: oxygen
+  section: values
   ours: true
   picture: Oxygen
   guide: The Guide says living the values makes the pillars come alive, building trust.
   fits: Without it the team gasps. Not a sixth value.
   posts: [values-as-bedrock]
-  box: [37.0, 94.07, 32.67, 2.02]
-- id: stakeholders
-  name: Stakeholders
-  layer: on-the-bank
+  boxes:
+  - [88.9, 82.49, 10.45, 9.24]
+  - [1.15, 86.49, 8.7, 6.84]
+- id: rules-of-scrum
+  name: Rules of Scrum
+  section: rules
   ours: true
-  picture: Hippos
-  guide: Not a picture the Guide uses.
-  fits: A pun on HiPPO. They stand on the bank, then jump in. Our own addition.
-  posts: [the-scroll-and-the-hippos]
-  box: [30.5, 26.79, 4.0, 5.76]
-  marker: Hippos
+  picture: The fish
+  guide: The Guide says the rules guide the relationships and interactions, and that leaving parts out covers up problems.
+  fits: They swim across the whole of Scrum.
+  posts: [scrum-is-a-mirror]
+  boxes:
+  - [68.5, 42.67, 8.85, 11.02]

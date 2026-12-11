@@ -249,7 +249,7 @@ mark.placeholder {
   display: block;
   width: 100%;
   height: auto;
-  background: #f2f2f2;
+  background: #dbeefa;
   border-radius: 0.5rem;
   box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.12);
 }
@@ -287,18 +287,6 @@ mark.placeholder {
   stroke-dasharray: none;
 }
 
-.lake-spot-marker rect {
-  stroke: #6b4f8a;
-  stroke-width: 2;
-}
-
-.lake-marker-label {
-  font-size: 30px;
-  font-weight: 700;
-  fill: #4b3566;
-  pointer-events: none;
-}
-
 .lake-panel {
   border-color: #0b4f78;
 }
@@ -330,10 +318,35 @@ mark.placeholder {
   vertical-align: middle;
 }
 
-.lake-layer {
-  padding-top: 1.5rem;
+.lake-section {
+  padding-top: 1rem;
   border-top: 1px solid #dee2e6;
   scroll-margin-top: 1rem;
+}
+
+.lake-group {
+  border-color: #0b4f78;
+}
+
+.lake-group-list {
+  padding-left: 1.25rem;
+}
+
+.lake-group-list li {
+  margin-bottom: 0.25rem;
+}
+
+.lake-link.is-selected {
+  font-weight: 700;
+  color: #c2410c;
+}
+
+.lake-depths dt {
+  margin-top: 0.5rem;
+}
+
+.lake-depths dd {
+  margin-bottom: 0.25rem;
 }
 
 .lake-part {
