@@ -1,0 +1,193 @@
+---
+permalink: /lake
+layout: default
+title: Explore the lake
+description: "Click a part of the Scrum Lake picture to see what the Scrum Guide says, the lake picture we use for it and why it fits, with a link to the story."
+seo_title: "Explore Scrum Lake: the Scrum Guide as a lake you can click"
+share_image: /images/lake/ScrumLakeCanvas-v2.png
+---
+{% assign m = site.data.lake_model %}
+{% assign iw = m.image_width %}{% assign ih = m.image_height %}
+
+<div class="container-fluid lake-page">
+
+  <div class="row">
+    <div class="col-12">
+      <h1 class="display-4 mt-3">{{ page.title }}</h1>
+      <p class="lead">Scrum Lake pictures Scrum as a lake. Pick any outlined part of the picture to see what the Scrum Guide says about it, the lake picture we use and why it fits. Each part links to the story that explains it.</p>
+    </div>
+  </div>
+
+  <div class="row">
+
+    <div class="col-lg-8 mb-3">
+      <figure class="lake-figure mb-0" id="lake-figure">
+        <svg class="lake-svg" viewBox="{{ m.crop | join: ' ' }}" role="group" aria-labelledby="lake-title lake-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="lake-title">The Scrum Lake picture</title>
+          <desc id="lake-desc">John Albrecht's drawing of Scrum Lake as a cross-section, from the surface down to the bedrock. A ship sails on the surface. Down the side the water is marked Surface Level Scrum, Shallow Scrum, Deeper Scrum and The Depths. In the body of the lake a yellow submarine carries the Scrum Team, with frames below it for the Scrum Master, the Product Owner and the Developers. In the middle, the Sprint is drawn as a boat with its four events below it. On the right, a cave holds the scroll, the treasure map and the treasure chest, with the seal, the X and the lock beneath them. Three pillars stand on the bedrock, which holds the five Scrum values and a band asking how trust is affected. Each part is a link to its description.</desc>
+          <image href="{{ m.image }}" x="0" y="0" width="{{ iw }}" height="{{ ih }}"/>
+          <svg x="0" y="0" width="{{ iw }}" height="{{ ih }}" viewBox="0 0 100 100" preserveAspectRatio="none" class="lake-spots">
+            {% for layer in m.layers %}{% if layer.box %}
+            <a href="#{{ layer.id }}" class="lake-spot lake-spot-layer" data-part="{{ layer.id }}">
+              <title>{{ layer.name }} (our depth level)</title>
+              <rect x="{{ layer.box[0] }}" y="{{ layer.box[1] }}" width="{{ layer.box[2] }}" height="{{ layer.box[3] }}" vector-effect="non-scaling-stroke"/>
+            </a>
+            {% endif %}{% endfor %}
+            {% for part in m.parts %}
+            <a href="#{{ part.id }}" class="lake-spot{% if part.marker %} lake-spot-marker{% endif %}" data-part="{{ part.id }}">
+              <title>{{ part.name }}: {{ part.picture }}{% if part.ours %} (ours, not the Guide's){% endif %}</title>
+              <rect x="{{ part.box[0] }}" y="{{ part.box[1] }}" width="{{ part.box[2] }}" height="{{ part.box[3] }}" vector-effect="non-scaling-stroke"/>
+            </a>
+            {% endfor %}
+          </svg>
+          {% for part in m.parts %}{% if part.marker %}
+          {% assign mx = part.box[0] | times: iw | divided_by: 100.0 | plus: 4 %}{% assign my = part.box[1] | plus: part.box[3] | times: ih | divided_by: 100.0 | minus: 14 %}
+          <text x="{{ mx }}" y="{{ my }}" class="lake-marker-label" aria-hidden="true">{{ part.marker }}</text>
+          {% endif %}{% endfor %}
+        </svg>
+        <figcaption class="small text-muted mt-2">The lake drawing is John Albrecht's, from the Scrum Lake workshops. The depth levels, the oxygen and the hippos are our own pictures, not the Scrum Guide's. The picture has no hippos yet, so their spot on the bank is marked.</figcaption>
+      </figure>
+    </div>
+
+    <div class="col-lg-4 mb-4">
+      <aside class="lake-panel card" id="lake-panel" aria-labelledby="lake-panel-title">
+        <div class="card-body">
+          <button type="button" class="btn btn-outline-secondary btn-sm float-right d-lg-none lake-close" id="lake-close" hidden>Back to the picture</button>
+          <div id="lake-panel-body" aria-live="polite">
+            <h2 class="h4" id="lake-panel-title" tabindex="-1">Pick a part of the lake</h2>
+            <p>Click, tap or tab to any outlined part of the picture. Its details open here without leaving the picture.</p>
+            <p class="mb-0 small text-muted">Each part is tagged <span class="badge badge-primary">Guide</span> when it comes from the Scrum Guide or <span class="badge badge-warning">Ours</span> when it is our own picture.</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </div>
+
+  <div class="row justify-content-center">
+    <div class="col-lg-10 lake-list">
+
+      <h2 class="featurette-heading mt-4">The lake from top to bottom</h2>
+      <p>Every part of the picture, layer by layer.</p>
+
+      {% for layer in m.layers %}
+      <section class="lake-layer" id="{{ layer.id }}" aria-labelledby="{{ layer.id }}-title">
+        <div class="lake-layer-intro">
+          <h3 class="h4" id="{{ layer.id }}-title">{{ layer.name }} <span class="badge badge-warning lake-tag">Ours</span></h3>
+          <p>{{ layer.summary }}</p>
+          {% if layer.post %}{% assign lp = site.posts | where: "slug", layer.post | first %}{% if lp %}<p class="small">Read more: <a href="{{ lp.url }}">{{ lp.title }}</a></p>{% endif %}{% endif %}
+        </div>
+
+        {% assign layer_parts = m.parts | where: "layer", layer.id %}
+        {% if layer.groups %}
+          {% for group in layer.groups %}
+          <h4 class="h5 mt-3">{{ group.name }}</h4>
+          <div class="row">
+            {% assign gparts = layer_parts | where: "group", group.id %}
+            {% for part in gparts %}{% include lake-part.html part=part layer=layer %}{% endfor %}
+          </div>
+          {% endfor %}
+        {% elsif layer_parts.size > 0 %}
+          <div class="row">
+            {% for part in layer_parts %}{% include lake-part.html part=part layer=layer %}{% endfor %}
+          </div>
+        {% endif %}
+        <p class="small"><a href="#lake-figure">Back to the picture</a></p>
+      </section>
+      {% endfor %}
+
+      <p class="small text-muted">The lines on what the Scrum Guide says are our own short paraphrase of <a href="https://scrumguides.org/scrum-guide.html">The 2020 Scrum Guide</a> by Ken Schwaber and Jeff Sutherland, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+
+    </div>
+  </div>
+
+</div>
+
+<script>
+  // The clickable lake. Without JavaScript every hotspot is a plain link to its
+  // entry in the list below the picture. With it, the entry opens in the panel.
+  (function () {
+    var panel = document.getElementById('lake-panel');
+    var body = document.getElementById('lake-panel-body');
+    var closeBtn = document.getElementById('lake-close');
+    var figure = document.getElementById('lake-figure');
+    var intro = body.innerHTML;
+    var spots = document.querySelectorAll('.lake-spot');
+    var narrow = window.matchMedia('(max-width: 991.98px)');
+    var current = null;
+
+    function entryFor(id) {
+      var el = id && document.getElementById(id);
+      if (!el || !el.closest('.lake-list')) { return null; }
+      return el.classList.contains('lake-layer') ? el.querySelector('.lake-layer-intro') : el;
+    }
+
+    function mark(id) {
+      spots.forEach(function (s) {
+        var on = s.getAttribute('data-part') === id;
+        s.classList.toggle('is-selected', on);
+        if (on) { s.setAttribute('aria-current', 'true'); } else { s.removeAttribute('aria-current'); }
+      });
+    }
+
+    function select(id, opts) {
+      var entry = entryFor(id);
+      if (!entry) { return false; }
+      var copy = entry.cloneNode(true);
+      copy.removeAttribute('id');
+      copy.querySelectorAll('[id]').forEach(function (n) { n.removeAttribute('id'); });
+      copy.querySelectorAll('.lake-back').forEach(function (n) { n.remove(); });
+      var heading = copy.querySelector('h3, h4');
+      var h = document.createElement('h2');
+      h.className = 'h4';
+      h.id = 'lake-panel-title';
+      h.tabIndex = -1;
+      h.innerHTML = heading ? heading.innerHTML : id;
+      if (heading) { heading.replaceWith(h); } else { copy.prepend(h); }
+      copy.classList.remove('col-md-6', 'mb-4');
+      body.innerHTML = '';
+      var src = copy.querySelector('.card-body') || copy;
+      while (src.firstChild) { body.appendChild(src.firstChild); }
+      closeBtn.hidden = false;
+      current = id;
+      mark(id);
+      if (opts && opts.updateUrl) { history.replaceState(null, '', '#' + id); }
+      if (narrow.matches && opts && opts.reveal) {
+        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        h.focus({ preventScroll: true });
+      }
+      return true;
+    }
+
+    function clear() {
+      var was = current;
+      body.innerHTML = intro;
+      closeBtn.hidden = true;
+      current = null;
+      mark(null);
+      history.replaceState(null, '', location.pathname);
+      figure.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      var spot = was && document.querySelector('.lake-spot[data-part="' + was + '"]');
+      if (spot) { spot.focus({ preventScroll: true }); }
+    }
+
+    spots.forEach(function (s) {
+      s.addEventListener('click', function (e) {
+        e.preventDefault();
+        select(s.getAttribute('data-part'), { updateUrl: true, reveal: true });
+      });
+    });
+    closeBtn.addEventListener('click', clear);
+    window.addEventListener('hashchange', function () {
+      select(location.hash.slice(1), { reveal: true });
+    });
+
+    // A shared link such as /lake#sprint-goal opens that part on the picture.
+    var start = decodeURIComponent(location.hash.slice(1));
+    if (start && select(start, {})) {
+      window.requestAnimationFrame(function () {
+        (narrow.matches ? panel : figure).scrollIntoView({ block: 'start' });
+      });
+    }
+  })();
+</script>

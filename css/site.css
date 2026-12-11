@@ -243,3 +243,99 @@ mark.placeholder {
   font-weight: bold;
   padding: 0 .2em;
 }
+
+/* Explore the lake (/lake): John's lake picture with clickable parts. */
+.lake-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #f2f2f2;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.12);
+}
+
+.lake-spot rect {
+  fill: rgba(255, 255, 255, 0);
+  stroke: rgba(11, 79, 120, 0.45);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+  cursor: pointer;
+  transition: fill 0.15s, stroke 0.15s;
+}
+
+.lake-spot:hover rect,
+.lake-spot:focus rect {
+  fill: rgba(255, 213, 0, 0.25);
+  stroke: #0b4f78;
+  stroke-width: 3;
+  stroke-dasharray: none;
+}
+
+.lake-spot:focus {
+  outline: none;
+}
+
+.lake-spot:focus-visible rect {
+  stroke: #000000;
+  stroke-width: 4;
+}
+
+.lake-spot.is-selected rect {
+  fill: rgba(217, 72, 15, 0.12);
+  stroke: #c2410c;
+  stroke-width: 4;
+  stroke-dasharray: none;
+}
+
+.lake-spot-marker rect {
+  stroke: #6b4f8a;
+  stroke-width: 2;
+}
+
+.lake-marker-label {
+  font-size: 30px;
+  font-weight: 700;
+  fill: #4b3566;
+  pointer-events: none;
+}
+
+.lake-panel {
+  border-color: #0b4f78;
+}
+
+@media (min-width: 992px) {
+  .lake-panel {
+    position: sticky;
+    top: 1rem;
+    max-height: calc(100vh - 2rem);
+    overflow-y: auto;
+  }
+}
+
+.lake-panel dt,
+.lake-part dt {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+}
+
+.lake-panel dd,
+.lake-part dd {
+  margin-bottom: 0.75rem;
+}
+
+.lake-tag {
+  font-size: 0.7rem;
+  vertical-align: middle;
+}
+
+.lake-layer {
+  padding-top: 1.5rem;
+  border-top: 1px solid #dee2e6;
+  scroll-margin-top: 1rem;
+}
+
+.lake-part {
+  scroll-margin-top: 1rem;
+}
