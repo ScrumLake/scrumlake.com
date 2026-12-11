@@ -7,8 +7,30 @@
         <h3 class="h4">No public date is scheduled right now</h3>
         <p>Public workshops are announced here and by email. Ask to be told when the next Scrum Lake dive is scheduled, or book a private workshop for your team below.</p>
         {% endif %}
+        {% if site.mailchimp_form_action %}
+        {% assign mc_action = site.mailchimp_form_action | replace: "&amp;", "&" %}
+        {% assign mc_u = mc_action | split: "u=" | last | split: "&" | first %}
+        {% assign mc_id = mc_action | split: "id=" | last | split: "&" | first %}
+        <form class="notify-form" action="{{ mc_action | escape }}" method="post" target="_blank" rel="noopener">
+            <label for="notify-email-{{ include.id | default: 'main' }}" class="font-weight-bold">Your email address</label>
+            <div class="form-row">
+                <div class="col-sm-7 mb-2">
+                    <input type="email" name="EMAIL" id="notify-email-{{ include.id | default: 'main' }}" class="form-control" required autocomplete="email" placeholder="you@example.com">
+                </div>
+                <div class="col-sm-5 mb-2">
+                    <button type="submit" class="btn btn-primary btn-block">Notify me of the next workshop</button>
+                </div>
+            </div>
+            {% comment %} Mailchimp's anti-spam field: real people leave it empty. {% endcomment %}
+            <div style="position: absolute; left: -5000px;" aria-hidden="true">
+                <input type="text" name="b_{{ mc_u }}_{{ mc_id }}" tabindex="-1" value="">
+            </div>
+            <p class="small text-muted mb-0">We'll only email you about Scrum Lake workshops and stories. Unsubscribe at any time. See our <a href="/legal/privacy">privacy policy</a>.</p>
+        </form>
+        {% else %}
         <a class="btn btn-primary"
             href="mailto:{{ site.contact_email }}?subject=Notify%20me%20of%20the%20next%20Scrum%20Lake%20workshop">Notify me of the next workshop</a>
+        {% endif %}
         <p class="mt-3 mb-0">You can also check our <a href="{{ site.box_office_url }}">Ticket Tailor box office</a>.</p>
     </div>
 </div>

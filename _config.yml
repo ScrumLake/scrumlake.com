@@ -6,6 +6,12 @@ description: Co-creative Scrum exploration workshops using the power of metaphor
 contact_email: john@scrumlake.com
 box_office_url: https://www.tickettailor.com/events/scrumlake
 
+# Mailchimp signup form for "Notify me of the next workshop". Paste the form's action URL from
+# Mailchimp: Audience > Signup forms > Embedded form, the action="..." value, which looks like
+# https://XXXX.us21.list-manage.com/subscribe/post?u=...&id=...  While it is empty, the button
+# opens an email to contact_email instead.
+mailchimp_form_action:
+
 # Set to true when a public workshop is on sale in Ticket Tailor. While it is false, the
 # booking box is hidden and visitors are asked to get notified or enquire about a private workshop.
 public_workshops_listed: false
