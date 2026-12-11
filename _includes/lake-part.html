@@ -1,0 +1,21 @@
+{% assign part = include.part %}
+<div class="col-md-6 mb-4">
+  <article class="card h-100 lake-part" id="{{ part.id }}" aria-labelledby="{{ part.id }}-title">
+    <div class="card-body">
+      <h3 class="h5 card-title" id="{{ part.id }}-title">{{ part.name }} {% if part.ours %}<span class="badge badge-warning lake-tag">Ours</span>{% else %}<span class="badge badge-primary lake-tag">Guide</span>{% endif %}</h3>
+      <p class="small text-muted mb-2">{{ include.layer.name }}</p>
+      <dl class="mb-0">
+        <dt>The lake picture</dt>
+        <dd>{{ part.picture }}</dd>
+        <dt>What the Scrum Guide says</dt>
+        <dd>{{ part.guide }}</dd>
+        <dt>Why it fits</dt>
+        <dd>{{ part.fits }}</dd>
+        {% if part.posts %}
+        <dt>Read the story</dt>
+        <dd class="mb-0">{% for slug in part.posts %}{% assign found = site.posts | where: "slug", slug | first %}{% if found %}<a href="{{ found.url }}">{{ found.title }}</a>{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</dd>
+        {% endif %}
+      </dl>
+    </div>
+  </article>
+</div>
