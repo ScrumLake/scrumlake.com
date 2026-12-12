@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2020-11-29 11:00:00 +0000
 title: Wetsuits and one yellow submarine
 description: In Scrum Lake the Scrum Team is a yellow submarine and the accountabilities are wetsuits. You wear an accountability; you are not the suit.
-source: "From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024, and an interview about Scrum Lake."
+source: "From the Scrum Lake sessions in Nov 2020, the Deep Dive workshops (Nov 2023 to Jul 2024) and an interview about Scrum Lake."
 image: /images/blog/yellow-submarine.webp
 image_width: 800
 image_height: 619
@@ -20,7 +20,7 @@ The Scrum Guide describes the Scrum Team as one small unit. It has one Scrum Mas
 
 In Scrum Lake, that team is a yellow submarine. One boat, one crew, exploring together.
 
-The Guide gives the team three accountabilities: the Developers, the Product Owner and the Scrum Master. In the lake they are wetsuits, the diving suits people wear inside the submarine. That picture matters because of the verb. You wear an accountability. You are not the suit. The same person can change suits, and a suit can be shared out differently as the team learns.
+The Guide gives the team three accountabilities: the Developers, the Product Owner and the Scrum Master. In the lake they are wetsuits, the diving suits people wear inside the submarine. That picture matters because of the verb. You wear an accountability. You are not the suit. People can swap suits as the team learns. The Guide still says one Product Owner and one Scrum Master, so each of those suits has a single wearer at any time.
 
 When the accountabilities get muddled, the water turns rough. One story comes up in different forms in the workshops. A technical lead who knows the roadmap well pre-plans the Sprint. The Product Owner signs it off, and the Sprint Goal turns out to be every item added together. Nobody did anything wrong. The lead is trying to help.
 
