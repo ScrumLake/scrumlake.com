@@ -42,6 +42,12 @@ company:
   vat_registered: true
   vat_number: "407821993"
 
+# Second partner in the Scrum Lake partnership, shown in the footer.
+partner:
+  name: Shawbrook Solutions Limited
+  number: "11937434"
+  registered_office: "15 New Dawn View, Gloucester, England, GL1 5PJ"
+
 navigation:
   - title: What to Expect
     url: /expect
