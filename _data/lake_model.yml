@@ -41,6 +41,7 @@ sections:
 - {id: theory, name: 'The theory: sediment', summary: Settled on the bedrock over time., post: scrum-is-a-mirror}
 - {id: values, name: 'The values: bedrock, with trust as the oxygen', summary: The values sit on the bedrock. Trust runs through all of the water., post: values-as-bedrock}
 - {id: rules, name: The fish, summary: They swim through the whole lake., post: scrum-is-a-mirror}
+- {id: impediments-section, name: 'Impediments: the shark', summary: What gets in the way of the team's progress., post: ''}
 parts:
 - id: scrum-team
   name: Scrum Team
@@ -199,6 +200,7 @@ parts:
     original: "5 events/Sprint_Retrospective.png"
   guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. Best improvements can go into the next Sprint Backlog.
   fits: A short stop in the harbour to look at the ship and the crew. If the anchor is not working, change the anchor.
+  ours_note: A team without an anchor drifts. If your anchor is not working, change its size or kind, don't drop it. You can't force a team to change its anchor, only create the conditions, like a gardener.
   posts: [dropping-anchor, the-retro-that-changes-nothing]
   boxes:
   - [44.8, 23.29, 5.9, 11.38]
@@ -248,6 +250,7 @@ parts:
     original: "Drawings/Artifacts2.png"
   guide: Sprint Goal (why), chosen items (what), plan (how). A plan by and for the Developers.
   fits: The map is theirs and it can be redrawn.
+  ours_note: Items pulled from the scroll onto the treasure map are islands of different shapes and types.
   posts: [the-treasure-map]
   boxes:
   - [70.15, 24.89, 10.2, 11.56]
@@ -289,7 +292,7 @@ parts:
   section: framework
   group: artefacts
   commitment_of: increment
-  picture: The lock
+  picture: The lock and the key
   icon:
     src: /images/lake/parts/definition-of-done.webp
     width: 115
@@ -297,7 +300,7 @@ parts:
     alt: "A yellow padlock, the Definition of Done"
     original: "Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)"
   guide: The formal state an Increment must reach. Anything not Done returns to the Product Backlog.
-  fits: A weak lock cannot be trusted to hold anything.
+  fits: The lock and the key together are the Definition of Done, the standard and what meets it. A weak lock cannot be trusted to hold anything.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete]
   boxes:
   - [89.6, 50.22, 2.6, 5.16]
@@ -312,7 +315,7 @@ parts:
     alt: "A soft grey scribble standing for glass, transparency"
     original: "Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)"
   guide: The work and the process are visible to those doing it and those receiving it.
-  fits: You can see through it. Clear water lets you look all the way down.
+  fits: Transparency is glass. It is either clear or it isn't.
   posts: [scrum-is-a-mirror]
   boxes:
   - [43.1, 59.2, 13.5, 5.16]
@@ -320,7 +323,7 @@ parts:
   name: Empiricism and lean
   section: theory
   picture: Sediment
-  guide: Knowledge comes from experience. Lean cuts waste.
+  guide: Scrum is founded on empiricism and lean thinking. Empiricism rests on three pillars, transparency, inspection and adaptation. Lean thinking is the other side, and it cuts waste.
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
   posts: [scrum-is-a-mirror]
   boxes:
@@ -380,8 +383,9 @@ parts:
     height: 160
     alt: "A Scrum Lake flag on a pole, commitment"
     original: "5 values/Commitment.png"
-  guide: The team commits to its goals and to supporting each other.
+  guide: The team commits to its goals and to supporting each other. Each artefact also has a commitment. The Product Backlog has the Product Goal, the Sprint Backlog has the Sprint Goal and the Increment has the Definition of Done.
   fits: Planted together, not handed down. The flag means the value only.
+  ours_note: The flag is too big to plant alone, so you commit to the Scrum Team and to the three goals together. The seal, the X and the lock are the three artefact commitments.
   posts: [values-as-bedrock]
   boxes:
   - [8.15, 61.16, 13.95, 18.58]
@@ -410,8 +414,9 @@ parts:
     height: 132
     alt: "The mouth of a cave opening onto the lake, openness"
     original: "5 values/Openness.png"
-  guide: Open about the work and the challenges, including with stakeholders.
+  guide: Openness is one of the five Scrum values. The Scrum Team and its stakeholders are open about the work and the challenges.
   fits: A cave is low transparency. Shadows on the wall are agile theatre.
+  ours_note: The cave has teeth. It is a boundary, so know your own edge as well as being willing to leave the cave and be open to people who disagree.
   posts: [values-as-bedrock]
   boxes:
   - [81.4, 60.27, 10.8, 19.91]
@@ -440,8 +445,9 @@ parts:
     height: 160
     alt: "Diving tanks and a snorkel, courage"
     original: "5 values/Courage.png"
-  guide: Doing the right thing and working on tough problems.
+  guide: Courage is one of the five Scrum values. The Scrum Team has the courage to do the right thing and to work on tough problems.
   fits: Nobody starts with a full set of gear.
+  ours_note: Start with a snorkel and move to sturdier gear as confidence grows. Courage grows with community, so you dive deeper with people who support you.
   posts: [courage-is-the-diving-equipment]
   boxes:
   - [19.65, 80.27, 14.95, 15.91]
@@ -461,6 +467,23 @@ parts:
   boxes:
   - [88.9, 82.49, 10.45, 9.24]
   - [1.15, 86.49, 8.7, 6.84]
+- id: growth
+  name: Growth
+  section: values
+  picture: The plants on the lakebed
+  icon:
+    src: /images/lake/parts/growth.webp
+    width: 93
+    height: 160
+    alt: "Green water plants growing from the lakebed, growth"
+    original: "other/grows.png"
+  guide: The Guide says that when the values are lived, the pillars of transparency, inspection and adaptation come to life.
+  fits: The plants on the lakebed are how the picture shows it.
+  posts: [values-as-bedrock]
+  boxes:
+  - [16.67, 52.78, 1.82, 5.32]
+  - [39.84, 52.55, 1.82, 5.32]
+  - [60.03, 52.78, 1.95, 5.32]
 - id: rules-of-scrum
   name: Rules of Scrum
   section: rules
@@ -476,3 +499,9 @@ parts:
   posts: [scrum-is-a-mirror]
   boxes:
   - [68.5, 42.67, 8.85, 11.02]
+- id: impediments
+  name: Impediments
+  section: impediments-section
+  picture: The shark
+  guide: The Scrum Master is accountable for "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
+  ours_note: The Scrum Master creates the conditions where impediments surface and are dealt with, at any point in the Sprint. The Daily Scrum is the regular time the Developers identify them. An impediment is resolved, or the team steers clear of it.
