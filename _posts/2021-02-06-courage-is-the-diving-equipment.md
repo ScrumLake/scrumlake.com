@@ -5,12 +5,12 @@ date: 2021-02-06 11:00:00 +0000
 title: "Courage is the diving equipment"
 description: "In Scrum Lake courage is the diving equipment. You can start with a snorkel, and the kit only works with trust."
 source: "From the Scrum Lake Bedrock sessions in Feb 2021 and an interview about Scrum Lake."
-image: /images/blog/snorkel.webp
-image_width: 800
-image_height: 762
-image_alt: "A Scrum Lake diver in a purple wetsuit with a mask and snorkel."
+image: /images/blog/courage-kit.webp
+image_width: 670
+image_height: 800
+image_alt: "Diving tanks and a snorkel, the Scrum Lake picture of courage."
 seo_title: "Courage as diving equipment: a Scrum Values metaphor | Scrum Lake"
-share_image: /images/blog/share-snorkel.jpg
+share_image: /images/blog/share-courage-kit.jpg
 next_in_text: true
 ---
 
