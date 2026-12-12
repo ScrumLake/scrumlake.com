@@ -7,6 +7,9 @@
 #   width (left, width) and height (top, height). A part with no boxes has no hotspot.
 # ours: true marks our own pictures, not the Scrum Guide's (the depth levels, oxygen, the fish).
 # posts: post slugs from _posts (without the date). The first one is the main post.
+# icon: the small picture on the part's card and panel, a 160 px WebP copy of John's own
+#   drawing. original names the Drive file it came from (folder/file). To swap a picture,
+#   replace the WebP and set width and height to the new size. No icon = no picture.
 image: /images/lake/WideScreenLake.webp
 image_png: /images/lake/WideScreenLake.png
 image_width: 3840
@@ -43,6 +46,12 @@ parts:
   section: framework
   group: accountabilities
   picture: Yellow submarine
+  icon:
+    src: /images/lake/parts/scrum-team.webp
+    width: 160
+    height: 121
+    alt: "The yellow submarine, the Scrum Team"
+    original: "Scrum Team 3 Accountabilities/Scrum_Team.png"
   guide: One small team, typically ten or fewer, cross-functional and self-managing. No sub-teams, no hierarchy.
   fits: One boat, one crew, working under the surface together.
   posts: [wetsuits-and-one-yellow-submarine]
@@ -63,6 +72,12 @@ parts:
   section: framework
   group: accountabilities
   picture: The crew's suit
+  icon:
+    src: /images/lake/parts/developers.webp
+    width: 160
+    height: 123
+    alt: "A diver in a red wetsuit, one of the Developers"
+    original: "Scrum Team 3 Accountabilities/Developer.png"
   guide: Own the plan for the Sprint, hold to the Definition of Done, adapt the plan daily, hold each other accountable.
   fits: The crew steers and does the work.
   posts: [wetsuits-and-one-yellow-submarine]
@@ -73,6 +88,12 @@ parts:
   section: framework
   group: accountabilities
   picture: The suit with the scroll and seal
+  icon:
+    src: /images/lake/parts/product-owner.webp
+    width: 146
+    height: 160
+    alt: "A diver in a green wetsuit, the Product Owner"
+    original: "Scrum Team 3 Accountabilities/Product_Owner.png"
   guide: One person, not a committee. Maximises value and manages the Product Backlog. Others change the Backlog by convincing them.
   fits: The keeper of the scroll.
   posts: [wetsuits-and-one-yellow-submarine, the-scroll-and-the-hippos]
@@ -83,6 +104,12 @@ parts:
   section: framework
   group: accountabilities
   picture: The suit that serves
+  icon:
+    src: /images/lake/parts/scrum-master.webp
+    width: 160
+    height: 133
+    alt: "A diver in a purple wetsuit, the Scrum Master"
+    original: "Scrum Team 3 Accountabilities/Scrum_Master.png"
   guide: Accountable for Scrum being understood and for the team's effectiveness. Serves the team, the Product Owner and the organisation.
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
@@ -92,6 +119,12 @@ parts:
   section: framework
   group: events
   picture: Hull, with the voyage inside
+  icon:
+    src: /images/lake/parts/sprint.webp
+    width: 124
+    height: 160
+    alt: "The ship under full sail, the Sprint"
+    original: "5 events/Sprint.png"
   guide: A container of one month or less for all events. A new Sprint starts straight after the last.
   fits: The hull holds the events. The voyage is the time passing.
   posts: [dropping-anchor]
@@ -103,6 +136,12 @@ parts:
   section: framework
   group: events
   picture: 'Setting sail: the ship leaves port with sails raised'
+  icon:
+    src: /images/lake/parts/sprint-planning.webp
+    width: 135
+    height: 160
+    alt: "The ship raising its sails to leave port, Sprint Planning"
+    original: "5 events/Sprint_Planning.png"
   guide: 'Three topics: why this Sprint is valuable, what can be done, how the work gets done. The whole team crafts the Sprint Goal.'
   fits: You choose a destination and a route together before you leave.
   posts: [dropping-anchor, the-treasure-map]
@@ -113,6 +152,12 @@ parts:
   section: framework
   group: events
   picture: The helm
+  icon:
+    src: /images/lake/parts/daily-scrum.webp
+    width: 130
+    height: 160
+    alt: "The helm of the ship, the Daily Scrum"
+    original: "5 events/Daily_Scrum.png"
   guide: 15 minutes, same time and place, for the Developers. Inspects progress to the Sprint Goal and adapts the plan.
   fits: Whoever is at the wheel can turn it. It belongs to the people on the journey.
   posts: [the-daily-scrum-is-the-helm]
@@ -123,6 +168,12 @@ parts:
   section: framework
   group: events
   picture: Arriving at port, unloading
+  icon:
+    src: /images/lake/parts/sprint-review.webp
+    width: 142
+    height: 160
+    alt: "The ship arriving back at port, the Sprint Review"
+    original: "5 events/Sprint_Review.png"
   guide: A working session with stakeholders. Inspects the outcome and what to do next. The Backlog may change.
   fits: You bring what you have to the people who care and hear what it is worth.
   posts: [dropping-anchor]
@@ -133,6 +184,12 @@ parts:
   section: framework
   group: events
   picture: Dropping anchor
+  icon:
+    src: /images/lake/parts/sprint-retrospective.webp
+    width: 108
+    height: 160
+    alt: "An anchor dropping on its rope, the Sprint Retrospective"
+    original: "5 events/Sprint_Retrospective.png"
   guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. Best improvements can go into the next Sprint Backlog.
   fits: A short stop in the harbour to look at the ship and the crew. If the anchor is not working, change the anchor.
   posts: [dropping-anchor, the-retro-that-changes-nothing]
@@ -143,6 +200,12 @@ parts:
   section: framework
   group: artefacts
   picture: The scroll
+  icon:
+    src: /images/lake/parts/product-backlog.webp
+    width: 160
+    height: 156
+    alt: "A written scroll with a wax seal, the Product Backlog"
+    original: "Drawings/Scroll.png"
   guide: An emergent, ordered list of what is needed to improve the product. The single source of work.
   fits: Rewritten as you learn. Never finished.
   posts: [the-scroll-and-the-hippos]
@@ -154,6 +217,12 @@ parts:
   group: artefacts
   commitment_of: product-backlog
   picture: The seal on the scroll
+  icon:
+    src: /images/lake/parts/product-goal.webp
+    width: 160
+    height: 93
+    alt: "A wax seal and signature, the Product Goal"
+    original: "Drawings/Product Goal.png"
   guide: The long-term objective. It sits in the Product Backlog. One at a time.
   fits: The seal says what the scroll is for.
   posts: [the-scroll-and-the-hippos]
@@ -164,6 +233,12 @@ parts:
   section: framework
   group: artefacts
   picture: The treasure map
+  icon:
+    src: /images/lake/parts/sprint-backlog.webp
+    width: 160
+    height: 104
+    alt: "A treasure map with an X on the island, the Sprint Backlog"
+    original: "Drawings/Artifacts2.png"
   guide: Sprint Goal (why), chosen items (what), plan (how). A plan by and for the Developers.
   fits: The map is theirs and it can be redrawn.
   posts: [the-treasure-map]
@@ -185,6 +260,12 @@ parts:
   section: framework
   group: artefacts
   picture: The treasure
+  icon:
+    src: /images/lake/parts/increment.webp
+    width: 160
+    height: 111
+    alt: "A locked treasure chest, the Increment"
+    original: "Drawings/ChestImage.png"
   guide: A usable step toward the Product Goal. Born the moment an item meets the Definition of Done. Several can arrive in one Sprint.
   fits: The chest fills during the voyage, item by item.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete]
@@ -214,6 +295,12 @@ parts:
   name: Empiricism and lean
   section: theory
   picture: Sediment
+  icon:
+    src: /images/lake/parts/empiricism-and-lean.webp
+    width: 160
+    height: 26
+    alt: "A layer of grey sediment with stones, empiricism and lean"
+    original: "edges and arrows/SedimentSediment.png"
   guide: Knowledge comes from experience. Lean cuts waste.
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
   posts: [scrum-is-a-mirror]
@@ -223,6 +310,12 @@ parts:
   name: Inspection
   section: theory
   picture: Looking down through the water
+  icon:
+    src: /images/lake/parts/inspection.webp
+    width: 160
+    height: 104
+    alt: "A diving mask for looking down through the water, inspection"
+    original: "Drawings/Mask.png"
   guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
   fits: You can only study what you can see.
   posts: [scrum-is-a-mirror]
@@ -233,6 +326,12 @@ parts:
   name: Adaptation
   section: theory
   picture: Turning the wheel
+  icon:
+    src: /images/lake/parts/adaptation.webp
+    width: 130
+    height: 160
+    alt: "The ship's wheel, adaptation"
+    original: "Drawings/ShipWheel.png"
   guide: Adjust as soon as you learn. Inspection without adaptation is pointless.
   fits: Seeing a rock is no use unless you steer.
   posts: [scrum-is-a-mirror, the-daily-scrum-is-the-helm]
@@ -242,6 +341,12 @@ parts:
   name: The five values
   section: values
   picture: Bedrock
+  icon:
+    src: /images/lake/parts/five-values.webp
+    width: 160
+    height: 25
+    alt: "A layer of dark bedrock with stones, the five values"
+    original: "edges and arrows/BedrockBedrock.png"
   guide: Commitment, Focus, Openness, Respect, Courage.
   fits: What everything rests on. A worn value is a hole.
   posts: [values-as-bedrock]
@@ -249,6 +354,12 @@ parts:
   name: Commitment
   section: values
   picture: A flag planted together
+  icon:
+    src: /images/lake/parts/commitment.webp
+    width: 104
+    height: 160
+    alt: "A Scrum Lake flag on a pole, commitment"
+    original: "5 values/Commitment.png"
   guide: The team commits to its goals and to supporting each other.
   fits: Planted together, not handed down. The flag means the value only.
   posts: [values-as-bedrock]
@@ -258,6 +369,12 @@ parts:
   name: Focus
   section: values
   picture: A pickaxe
+  icon:
+    src: /images/lake/parts/focus.webp
+    width: 160
+    height: 159
+    alt: "A pickaxe, focus"
+    original: "5 values/Focus.png"
   guide: Primary focus is the Sprint's work and the team's goals.
   fits: Sharpened to a point. Focus means saying no.
   posts: [values-as-bedrock]
@@ -267,6 +384,12 @@ parts:
   name: Openness
   section: values
   picture: Leaving the cave
+  icon:
+    src: /images/lake/parts/openness.webp
+    width: 160
+    height: 132
+    alt: "The mouth of a cave opening onto the lake, openness"
+    original: "5 values/Openness.png"
   guide: Open about the work and the challenges, including with stakeholders.
   fits: A cave is low transparency. Shadows on the wall are agile theatre.
   posts: [values-as-bedrock]
@@ -276,6 +399,12 @@ parts:
   name: Respect
   section: values
   picture: The world around you
+  icon:
+    src: /images/lake/parts/respect.webp
+    width: 154
+    height: 160
+    alt: "The world, respect"
+    original: "5 values/Respect.png"
   guide: People are respected as capable, independent people.
   fits: You see others as capable, and are seen that way.
   posts: [values-as-bedrock]
@@ -285,6 +414,12 @@ parts:
   name: Courage
   section: values
   picture: Diving kit, starting with a snorkel
+  icon:
+    src: /images/lake/parts/courage.webp
+    width: 136
+    height: 160
+    alt: "Diving tanks and a snorkel, courage"
+    original: "5 values/Courage.png"
   guide: Doing the right thing and working on tough problems.
   fits: Nobody starts with a full set of gear.
   posts: [courage-is-the-diving-equipment]
@@ -295,6 +430,12 @@ parts:
   section: values
   ours: true
   picture: Oxygen
+  icon:
+    src: /images/lake/parts/trust.webp
+    width: 160
+    height: 141
+    alt: "Rising oxygen bubbles, trust"
+    original: "other/Trust.png"
   guide: The Guide says living the values makes the pillars come alive, building trust.
   fits: Without it the team gasps. Not a sixth value.
   posts: [values-as-bedrock]
@@ -306,6 +447,12 @@ parts:
   section: rules
   ours: true
   picture: The fish
+  icon:
+    src: /images/lake/parts/rules-of-scrum.webp
+    width: 160
+    height: 95
+    alt: "A small orange fish, the rules of Scrum"
+    original: "other/Rule.png"
   guide: The Guide says the rules guide the relationships and interactions, and that leaving parts out covers up problems.
   fits: They swim across the whole of Scrum.
   posts: [scrum-is-a-mirror]

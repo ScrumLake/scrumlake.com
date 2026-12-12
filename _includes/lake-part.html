@@ -2,6 +2,7 @@
 <div class="col-md-6 mb-4">
   <article class="card h-100 lake-part" id="{{ part.id }}" aria-labelledby="{{ part.id }}-title">
     <div class="card-body">
+      {% if part.icon %}<img class="lake-icon" src="{{ part.icon.src }}" width="{{ part.icon.width }}" height="{{ part.icon.height }}" alt="{{ part.icon.alt }}" loading="lazy" decoding="async">{% endif %}
       <h3 class="h5 card-title" id="{{ part.id }}-title">{{ part.name }} {% if part.ours %}<span class="badge badge-warning lake-tag">Ours</span>{% else %}<span class="badge badge-primary lake-tag">Guide</span>{% endif %}</h3>
       {% if part.commitment_of %}{% assign of = site.data.lake_model.parts | where: "id", part.commitment_of | first %}<p class="small text-muted mb-2">The commitment for the {{ of.name }}</p>{% endif %}
       <dl class="mb-0">
