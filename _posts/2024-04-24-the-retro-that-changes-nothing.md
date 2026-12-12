@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2024-04-24 12:00:00 +0000
 title: "Stories from the lake: the retro that changes nothing"
 description: A team that will inspect but not adapt, because the organisation never backed the last change. What the lake says, and what people in the workshops suggested.
-source: "From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024. A composite story, with no team named."
+source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/retro-anchor.webp
 image_width: 416
 image_height: 398
@@ -30,4 +30,4 @@ I also like two questions from the workshops. Were all voices heard equally? And
 
 **When did your last retro change something, and who noticed?**
 
-*Next: what happens before the voyage, [The treasure map]({% post_url 2024-07-02-the-treasure-map %}). The anchor itself has its own post, [Dropping anchor]({% post_url 2020-12-15-dropping-anchor %}).*
+*Next: what happens before the voyage, [The treasure map]({% post_url 2024-07-02-the-treasure-map %}). The anchor itself has its own post, [Dropping anchor]({% post_url 2021-07-28-dropping-anchor %}).*

@@ -1,10 +1,10 @@
 ---
 layout: post
 author: John Albrecht
-date: 2020-11-29 11:00:00 +0000
+date: 2021-10-26 11:00:00 +0000
 title: Wetsuits and one yellow submarine
 description: In Scrum Lake the Scrum Team is a yellow submarine and the accountabilities are wetsuits. You wear an accountability; you are not the suit.
-source: "From the Scrum Lake sessions in Nov 2020, the Deep Dive workshops (Nov 2023 to Jul 2024) and an interview about Scrum Lake."
+source: "From the Scrum Lake workshops, run since 2020. This one comes from the Accountabilities session of 26 October 2021."
 image: /images/blog/yellow-submarine.webp
 image_width: 800
 image_height: 619
@@ -13,6 +13,7 @@ seo_title: "Scrum accountabilities as wetsuits | Scrum Lake"
 share_image: /images/blog/share-yellow-submarine.jpg
 redirect_from:
   - /2026/12/10/wetsuits-and-one-yellow-submarine.html
+  - /2020/11/29/wetsuits-and-one-yellow-submarine
 next_in_text: true
 ---
 

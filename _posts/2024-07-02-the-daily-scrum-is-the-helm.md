@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2024-07-02 11:00:00 +0000
 title: The Daily Scrum is the helm
 description: In Scrum Lake the Daily Scrum is the helm of the ship, and the developers steer. What happens when the stand-up becomes a status report for someone else.
-source: "From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024, and an interview about Scrum Lake."
+source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/ship.webp
 image_width: 800
 image_height: 800

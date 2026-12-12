@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2024-07-02 12:00:00 +0000
 title: The treasure map
 description: The Sprint Backlog is a treasure map, the Sprint Goal is the X, and the Definition of Done is the lock on the chest. What happens when the crew don't believe in the X.
-source: "From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024, and an interview about Scrum Lake."
+source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/treasure-map.webp
 image_width: 800
 image_height: 506
