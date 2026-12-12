@@ -22,7 +22,7 @@ Now the stakeholders. The Guide gives them no picture, so this one is ours, an e
 
 What the hippo does next depends on the water. In a clear lake, a hippo that jumps in can see the scroll and the goal, and can join in without churning anything up. In a muddy pond nobody can see anything, so the loudest opinion steers and the water gets muddier.
 
-The Guide gives anyone who wants to change the scroll one route: convince the Product Owner. The Sprint Review is the planned place for it. The team shows what it has made, the hippos say what has changed for them, and the scroll may be adjusted.
+The Guide gives anyone who wants to change the scroll one route: convince the Product Owner. The Sprint Review is a natural place to do it. The Scrum Team presents the results of its work to key stakeholders, and only what is Done can be shown. Then everyone talks about what has changed and what to do next, and the scroll may be adjusted.
 
 Hippos are not the problem. Murky water is. **How readable is your Product Backlog to someone who has never been in the room?**
 

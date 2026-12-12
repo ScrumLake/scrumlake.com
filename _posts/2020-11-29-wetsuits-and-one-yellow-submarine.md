@@ -24,7 +24,7 @@ The Guide gives the team three accountabilities: the Developers, the Product Own
 
 When the accountabilities get muddled, the water turns rough. One story comes up in different forms in the workshops. A technical lead who knows the roadmap well pre-plans the Sprint. The Product Owner signs it off, and the Sprint Goal turns out to be every item added together. Nobody did anything wrong. The lead is trying to help.
 
-But the Guide says the Developers plan the Sprint, and that nobody else tells them how to turn the work into an Increment. A lead who plans for them has quietly added a rung to a team that has none. The Developers' suit has been taken off the crew and put on one person. And where is the Scrum Master suit? Its job is to serve: to coach the team, to help the Product Owner and to work on the organisation around them. In this story nobody is wearing it.
+But the Guide says the Developers create the plan for the Sprint, and that they are self-managing: they decide who does what, when and how. A lead who plans for them has quietly added a rung to a team that has none. The Developers' suit has been taken off the crew and put on one person. And where is the Scrum Master suit? Its job is to serve: to coach the team, to help the Product Owner and to work on the organisation around them. In this story nobody is wearing it.
 
 When I ask people why accountabilities get blurred like this, the answers are very human. Perhaps they were new to Scrum. Perhaps nobody saw the point of them. Perhaps people wanted control, or were happy as they were. None of those are bad people. They are people in a small boat with big egos, which is a hard thing to steer.
 

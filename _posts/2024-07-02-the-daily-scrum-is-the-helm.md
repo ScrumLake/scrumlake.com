@@ -16,7 +16,7 @@ redirect_from:
 next_in_text: true
 ---
 
-The Scrum Guide describes the Daily Scrum as a 15-minute event for the Developers, held at the same time and place every working day. Its purpose is to inspect progress toward the Sprint Goal and adapt the plan for the next day. The Product Owner and Scrum Master join in only if they are working on Sprint Backlog items.
+The Scrum Guide describes the Daily Scrum as a 15-minute event for the Developers, held at the same time and place every working day. Its purpose is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary. It also produces a plan for the next day of work. The Product Owner and Scrum Master join in only if they are working on Sprint Backlog items.
 
 In Scrum Lake, the Sprint is the hull of the ship, and the voyage is the time passing inside it. The Daily Scrum is the helm. It's where the course gets checked and, if the crew need to, changed.
 
