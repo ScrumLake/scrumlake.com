@@ -199,7 +199,7 @@ parts:
     alt: "An anchor dropping on its rope, the Sprint Retrospective"
     original: "5 events/Sprint_Retrospective.png"
   guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. Best improvements can go into the next Sprint Backlog.
-  fits: A short stop in the harbour to look at the ship and the crew. If the anchor is not working, change the anchor.
+  fits: A pause to look at the ship and the crew. If the anchor is not working, change the anchor.
   ours_note: A team without an anchor drifts. If your anchor is not working, change its size or kind, don't drop it. You can't force a team to change its anchor, only create the conditions, like a gardener.
   posts: [dropping-anchor, the-retro-that-changes-nothing]
   boxes:

@@ -17,7 +17,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
     <div class="col-12">
       <h1 class="display-4 mt-3">{{ page.title }}</h1>
       <p class="lead">Scrum Lake pictures Scrum as a lake. Pick a part below, or any outlined part of the picture, to see what the Scrum Guide says about it, the lake picture we use and why it fits. Each part links to the story that explains it.</p>
-      <p class="text-muted">There are two Scrum Lake workshops. <strong>Deep Dive</strong> is the main one, where we explore this lake together. <strong>Lakeside</strong> is a hands-on Scrum simulation.</p>
+      <p class="text-muted">This is the picture we explore together in a Deep Dive. Want to try it with your team? <a class="btn btn-sm btn-primary ml-1" href="/book">See how to join</a></p>
     </div>
   </div>
 
@@ -40,7 +40,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
     {% endfor %}
   </section>
 
-  <div class="row">
+  <div class="row lake-picture-row">
 
     <div class="col-lg-8 mb-3">
       <figure class="lake-figure mb-0" id="lake-figure">
@@ -76,17 +76,20 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
 
   </div>
 
-  <div class="row justify-content-center">
+  <div class="row justify-content-center lake-list-row">
     <div class="col-lg-10 lake-list">
 
       <section class="lake-section" id="framework" aria-labelledby="framework-list-title">
         <h2 class="featurette-heading mt-4" id="framework-list-title">The Scrum framework</h2>
         {% for g in m.groups %}
         <h3 class="h4 mt-3">{{ g.name }}</h3>
-        <div class="row">
-          {% assign gparts = P | where: "group", g.id %}
-          {% for part in gparts %}{% include lake-part.html part=part %}{% endfor %}
-        </div>
+        {% assign gparts = P | where: "group", g.id %}
+        <details class="lake-more">
+          <summary>Show the {{ gparts.size }} parts</summary>
+          <div class="row mt-3">
+            {% for part in gparts %}{% include lake-part.html part=part %}{% endfor %}
+          </div>
+        </details>
         {% endfor %}
       </section>
 
@@ -104,16 +107,19 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
       <section class="lake-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title">
         <h2 class="featurette-heading mt-4" id="{{ s.id }}-title">{{ s.name }}</h2>
         <p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if sp %} Read more in <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>
-        <div class="row">
-          {% assign sparts = P | where: "section", s.id %}
-          {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
-        </div>
+        {% assign sparts = P | where: "section", s.id %}
+        <details class="lake-more">
+          <summary>Show the {{ sparts.size }} parts</summary>
+          <div class="row mt-3">
+            {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
+          </div>
+        </details>
       </section>
       {% endfor %}
 
       <p class="small"><a href="#lake-figure">Back to the picture</a></p>
 
-      <p class="small text-muted">The lines on what the Scrum Guide says are our own short paraphrase of <a href="https://scrumguides.org/scrum-guide.html">The 2020 Scrum Guide</a> by Ken Schwaber and Jeff Sutherland, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+      <p class="small text-muted">The lines on what the Scrum Guide says are our own short paraphrase of <a href="https://scrumguides.org/scrum-guide.html">The 2020 Scrum Guide</a> by Ken Schwaber and Jeff Sutherland, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The Guide's own words, one line at a time, are in the <a href="/slicedscrumguide">Sliced Scrum Guide</a>.</p>
 
     </div>
   </div>

@@ -2,10 +2,10 @@
     <div class="card-body">
         {% if site.public_workshops_listed %}
         <h2 class="h4">No date that suits you?</h2>
-        <p>Public workshops are announced here and by email. Ask to be told when the next Scrum Lake dive is scheduled.</p>
+        <p>Public workshops run when there is enough interest. Past tickets were £36 including VAT. Ask to be told about the next one.</p>
         {% else %}
-        <h2 class="h4">No public date is scheduled right now</h2>
-        <p>Public workshops are announced here and by email. Ask to be told when the next Scrum Lake dive is scheduled, or book a private workshop for your team below.</p>
+        <h2 class="h4">Join a public workshop</h2>
+        <p>Public workshops run when there is enough interest. Past tickets were £36 including VAT. Ask to be told about the next one.</p>
         {% endif %}
         {% if site.mailchimp_form_action %}
         {% assign mc_action = site.mailchimp_form_action | replace: "&amp;", "&" %}

@@ -23,7 +23,7 @@ In lake terms the water has gone muddy. The Definition of Done is a lock that op
 
 Nobody here is lazy. Often the team was put together by skill, with the testers down the corridor, and the structure set the rhythm. That is a team missing a skill it needs inside the boat. The Sprint just followed the structure.
 
-What helps? Make Done mean something a user could use. Then start small. Take one item all the way through in a single Sprint, however awkward, and write down what got in the way. That list is the real backlog. And when an item isn't Done at the end, say so. It returns to the Product Backlog for future consideration. The Product Owner decides where it sits in the order, and it doesn't roll into next Sprint by itself.
+What helps? Make Done mean something a user could use. Then start small. Take one item all the way through in a single Sprint, however awkward, and write down what got in the way. That list is the real backlog. And when an item isn't Done at the end, say so. The Product Owner decides where it sits in the order, and it doesn't roll into next Sprint by itself.
 
 **What would it take for one item on your board to be properly done by Friday?**
 

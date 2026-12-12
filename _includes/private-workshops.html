@@ -1,10 +1,15 @@
-<div class="jumbotron py-4 my-4" style="background-color: #e3f2fd;">
-    <h2 class="h3">Book a private Scrum Lake workshop for your team</h2>
+<div class="jumbotron py-4 my-4" style="background-color: #e3f2fd;" id="private">
+    <h2 class="h3">Bring Scrum Lake to your team</h2>
     <p class="mb-3">
-        We run private, remote Scrum Lake workshops for organisations. They suit communities of practice, groups
-        of Scrum Masters and coaches, developers and leaders. Tell us about your group and we'll suggest a date
-        and format.
+        Two hours, online, for up to 18 people, led by John and Ryan. Tell us who is coming and what is bothering you,
+        and we will reply within a week with dates and a price.
     </p>
     <a class="btn btn-primary btn-lg"
-        href="mailto:{{ site.contact_email }}?subject=Private%20Scrum%20Lake%20workshop%20enquiry">Enquire about a private workshop</a>
+        href="mailto:{{ site.contact_email }}?subject=Private%20Scrum%20Lake%20workshop&amp;body=Hello%2C%0D%0A%0D%0AHow%20many%20people%20are%20coming%3A%0D%0AAbout%20when%3A%0D%0AWhat%20you%20would%20like%20to%20explore%3A%0D%0A">Enquire about a private workshop</a>
+    {% if include.quote %}{% assign q = site.data.testimonials | first %}
+    <figure class="mt-4 mb-0">
+        <blockquote class="blockquote mb-1"><p class="mb-0 h6 font-weight-normal">“{{ q.quote }}”</p></blockquote>
+        <figcaption class="small text-muted">{{ q.name }}{% if q.place %}, {{ q.place }}{% endif %}, {{ q.date }}. <a href="{{ q.review_url }}" rel="nofollow noopener">Read the review</a></figcaption>
+    </figure>
+    {% endif %}
 </div>

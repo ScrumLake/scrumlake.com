@@ -3,8 +3,9 @@
   Pass limit=N to show only the first N.
 {% endcomment %}
 {% assign testimonial_limit = include.limit | default: site.data.testimonials.size %}
+{% assign testimonial_offset = include.offset | default: 0 %}
 <div class="row">
-{% for item in site.data.testimonials limit: testimonial_limit %}
+{% for item in site.data.testimonials limit: testimonial_limit offset: testimonial_offset %}
     <div class="col-md-6 mb-4">
         <figure class="card h-100 mb-0">
             <div class="card-body">
@@ -14,7 +15,7 @@
                 </blockquote>
             </div>
             <figcaption class="card-footer bg-transparent text-muted small">
-                <a href="{{ item.profile_url }}" rel="nofollow noopener">{{ item.name }}</a>, {{ item.place }}. {{ item.role }}
+                {% if item.profile_url %}<a href="{{ item.profile_url }}" rel="nofollow noopener">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}{% if item.place %}, {{ item.place }}{% endif %}.{% if item.role %} {{ item.role }}{% endif %}{% if item.date %} Review dated {{ item.date }}.{% endif %}
             </figcaption>
         </figure>
     </div>
