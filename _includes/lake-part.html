@@ -14,6 +14,10 @@
         <dt>Why it fits</dt>
         <dd>{{ part.fits }}</dd>
         {% endif %}
+        {% if part.ours_note %}
+        <dt>Our picture{% unless part.section == "values" %} <span class="badge badge-warning lake-tag">Ours</span>{% endunless %}</dt>
+        <dd>{{ part.ours_note }}</dd>
+        {% endif %}
         {% if part.posts %}
         <dt>Read the story</dt>
         <dd class="mb-0">{% for slug in part.posts %}{% assign found = site.posts | where: "slug", slug | first %}{% if found %}<a href="{{ found.url }}">{{ found.title }}</a>{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</dd>
