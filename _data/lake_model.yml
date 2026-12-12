@@ -5,7 +5,8 @@
 #   image_height, then move the boxes.
 # boxes: hotspots on the picture as [left, top, width, height], in percent of the picture's
 #   width (left, width) and height (top, height). A part with no boxes has no hotspot.
-# ours: true marks our own pictures, not the Scrum Guide's (the depth levels, oxygen, the fish).
+# ours: true marks a part whose idea is not in the Scrum Guide. Today only the depth levels
+#   (in depths) are ours; the fish and the oxygen picture Guide ideas.
 # posts: post slugs from _posts (without the date). The first one is the main post.
 # icon: the small picture on the part's card and panel, a 160 px WebP copy of John's own
 #   drawing. original names the Drive file it came from (folder/file). To swap a picture,
@@ -62,6 +63,12 @@ parts:
   section: framework
   group: accountabilities
   picture: Wetsuit
+  icon:
+    src: /images/lake/parts/accountability.webp
+    width: 140
+    height: 160
+    alt: "The three divers of One Scrum Team, the three accountabilities"
+    original: "Three Accountabilities.png (id 1fnTF4ccirnLNaHJuaYMeAbAK_odnkBEf)"
   guide: 'The Guide names three accountabilities: Developers, Product Owner, Scrum Master.'
   fits: You wear it. You are not the suit.
   posts: [wetsuits-and-one-yellow-submarine]
@@ -158,7 +165,7 @@ parts:
     height: 160
     alt: "The helm of the ship, the Daily Scrum"
     original: "5 events/Daily_Scrum.png"
-  guide: 15 minutes, same time and place, for the Developers. Inspects progress to the Sprint Goal and adapts the plan.
+  guide: 15 minutes, same time and place, for the Developers. Inspects progress toward the Sprint Goal and adapts the Sprint Backlog.
   fits: Whoever is at the wheel can turn it. It belongs to the people on the journey.
   posts: [the-daily-scrum-is-the-helm]
   boxes:
@@ -174,8 +181,8 @@ parts:
     height: 160
     alt: "The ship arriving back at port, the Sprint Review"
     original: "5 events/Sprint_Review.png"
-  guide: A working session with stakeholders. Inspects the outcome and what to do next. The Backlog may change.
-  fits: You bring what you have to the people who care and hear what it is worth.
+  guide: A working session with stakeholders. Only work that meets the Definition of Done can be shown. Inspects the outcome and what to do next. The Backlog may change.
+  fits: You bring what is Done to the people who care and hear what it is worth.
   posts: [dropping-anchor]
   boxes:
   - [58.3, 27.38, 8.4, 18.84]
@@ -250,6 +257,12 @@ parts:
   group: artefacts
   commitment_of: sprint-backlog
   picture: X marks the spot
+  icon:
+    src: /images/lake/parts/sprint-goal.webp
+    width: 148
+    height: 160
+    alt: "A red X that marks the spot, the Sprint Goal"
+    original: "Sprint_Goal.png (id 1ECTb31TdkLQgDazT4Wo3_WAqll7l1REr)"
   guide: One objective, crafted in Planning. Flexible in the exact work.
   fits: The X stays fixed while the route changes.
   posts: [the-treasure-map]
@@ -277,6 +290,12 @@ parts:
   group: artefacts
   commitment_of: increment
   picture: The lock
+  icon:
+    src: /images/lake/parts/definition-of-done.webp
+    width: 115
+    height: 160
+    alt: "A yellow padlock, the Definition of Done"
+    original: "Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)"
   guide: The formal state an Increment must reach. Anything not Done returns to the Product Backlog.
   fits: A weak lock cannot be trusted to hold anything.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete]
@@ -285,9 +304,15 @@ parts:
 - id: transparency
   name: Transparency
   section: theory
-  picture: Clear water
+  picture: Glass
+  icon:
+    src: /images/lake/parts/transparency.webp
+    width: 160
+    height: 84
+    alt: "A soft grey scribble standing for glass, transparency"
+    original: "Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)"
   guide: The work and the process are visible to those doing it and those receiving it.
-  fits: Clear water lets you see. Glass everywhere is dangerous.
+  fits: You can see through it. Clear water lets you look all the way down.
   posts: [scrum-is-a-mirror]
   boxes:
   - [43.1, 59.2, 13.5, 5.16]
@@ -295,12 +320,6 @@ parts:
   name: Empiricism and lean
   section: theory
   picture: Sediment
-  icon:
-    src: /images/lake/parts/empiricism-and-lean.webp
-    width: 160
-    height: 26
-    alt: "A layer of grey sediment with stones, empiricism and lean"
-    original: "edges and arrows/SedimentSediment.png"
   guide: Knowledge comes from experience. Lean cuts waste.
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
   posts: [scrum-is-a-mirror]
@@ -309,7 +328,7 @@ parts:
 - id: inspection
   name: Inspection
   section: theory
-  picture: Looking down through the water
+  picture: Embodied goggles
   icon:
     src: /images/lake/parts/inspection.webp
     width: 160
@@ -317,7 +336,7 @@ parts:
     alt: "A diving mask for looking down through the water, inspection"
     original: "Drawings/Mask.png"
   guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
-  fits: You can only study what you can see.
+  fits: Goggles only help if the values are worn, not just carried.
   posts: [scrum-is-a-mirror]
   boxes:
   - [29.9, 73.42, 10.45, 5.33]
@@ -325,15 +344,15 @@ parts:
 - id: adaptation
   name: Adaptation
   section: theory
-  picture: Turning the wheel
+  picture: "Timely action: the diver's hand and watch"
   icon:
     src: /images/lake/parts/adaptation.webp
-    width: 130
+    width: 138
     height: 160
-    alt: "The ship's wheel, adaptation"
-    original: "Drawings/ShipWheel.png"
+    alt: "A diver's hand wearing a diving watch, adaptation"
+    original: "Adaption.png (id 1ZMXlJvmhFdS8nD3y9rT5VvfuZEH6ftSz)"
   guide: Adjust as soon as you learn. Inspection without adaptation is pointless.
-  fits: Seeing a rock is no use unless you steer.
+  fits: Seeing the problem is no use unless you act on it in time.
   posts: [scrum-is-a-mirror, the-daily-scrum-is-the-helm]
   boxes:
   - [60.4, 72.89, 10.7, 5.33]
@@ -343,10 +362,11 @@ parts:
   picture: Bedrock
   icon:
     src: /images/lake/parts/five-values.webp
-    width: 160
-    height: 25
-    alt: "A layer of dark bedrock with stones, the five values"
-    original: "edges and arrows/BedrockBedrock.png"
+    width: 320
+    height: 98
+    wide: true
+    alt: "The bedrock of the lake with the five values carved into it, the five values"
+    original: "repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)"
   guide: Commitment, Focus, Openness, Respect, Courage.
   fits: What everything rests on. A worn value is a hole.
   posts: [values-as-bedrock]
@@ -428,7 +448,6 @@ parts:
 - id: trust
   name: Trust
   section: values
-  ours: true
   picture: Oxygen
   icon:
     src: /images/lake/parts/trust.webp
@@ -445,7 +464,6 @@ parts:
 - id: rules-of-scrum
   name: Rules of Scrum
   section: rules
-  ours: true
   picture: The fish
   icon:
     src: /images/lake/parts/rules-of-scrum.webp

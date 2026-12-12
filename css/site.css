@@ -328,6 +328,16 @@ mark.placeholder {
   max-height: 128px;
 }
 
+.lake-icon.lake-icon-wide,
+.lake-panel .lake-icon.lake-icon-wide {
+  float: none;
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  max-height: none;
+  margin: 0 0 0.75rem 0;
+}
+
 @media (max-width: 575.98px) {
   .lake-panel .lake-icon {
     max-width: 96px;
