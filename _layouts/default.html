@@ -9,7 +9,7 @@
   <meta name="author" content="John Albrecht, All Agile Limited">
   <title>{{ page.seo_title | default: page.title }}</title>
 
-  {% assign share_image = page.share_image | default: page.image | default: "/images/scrumlakesocial.png" | absolute_url %}
+  {% assign share_image = page.share_image | default: page.image | default: "/images/share-default.jpg" | absolute_url %}
   <meta property='og:site_name' content='Scrum Lake'>
   <meta property='og:type' content='{% if page.layout == "post" %}article{% else %}website{% endif %}'>
   <meta property='og:title' content='{{ page.seo_title | default: page.title | escape }}'>
@@ -50,6 +50,8 @@
 </head>
 
 <body>
+
+  <a class="sr-only sr-only-focusable skip-link" href="#main">Skip to the main content</a>
 
   {% include topnav.html %}
 

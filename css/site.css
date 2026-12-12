@@ -398,3 +398,34 @@ mark.placeholder {
 #cookie-bar #cookie-bar-button-no:focus {
   background: #e3f2fd !important;
 }
+
+/* Contrast: the solid blue button, the blue badge and inline code were under 4.5:1. */
+.btn-primary,
+.badge-primary {
+  background-color: #0058c0;
+  border-color: #0058c0;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active {
+  background-color: #004a99;
+  border-color: #004a99;
+}
+.btn-primary:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0, 88, 192, 0.45);
+}
+code {
+  color: #a8246a;
+}
+
+/* Skip link: hidden until a keyboard user tabs to it. */
+.skip-link:focus {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #0058c0;
+  border: 2px solid #0058c0;
+}

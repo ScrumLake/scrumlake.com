@@ -4,7 +4,7 @@ layout: default
 title: Explore the lake
 description: "Click a part of the Scrum Lake picture to see what the Scrum Guide says, the lake picture we use for it and why it fits, with a link to the story."
 seo_title: "Explore Scrum Lake: the Scrum Guide as a lake you can click"
-share_image: /images/lake/WideScreenLake.png
+share_image: /images/share-lake.jpg
 ---
 {% assign m = site.data.lake_model %}
 {% assign iw = m.image_width %}{% assign ih = m.image_height %}
@@ -206,6 +206,9 @@ share_image: /images/lake/WideScreenLake.png
       });
     });
     closeBtn.addEventListener('click', clear);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && current) { clear(); }
+    });
     window.addEventListener('hashchange', function () {
       select(location.hash.slice(1), { reveal: true });
     });
