@@ -44,7 +44,7 @@
   "@context": "https://schema.org",
   "@type": "Event",
   "name": {{ w.name | default: "Scrum Lake workshop" | jsonify }},
-  "description": "A two-hour online Scrum workshop where Scrum practitioners explore Scrum together through metaphor, on a video call with a shared Miro or Mural canvas.",
+  "description": "A two-hour online Scrum workshop where Scrum practitioners explore Scrum together through metaphor, on a video call with an online canvas.",
   "startDate": "{{ w.start | date_to_xmlschema }}",
   {% if w.end %}"endDate": "{{ w.end | date_to_xmlschema }}",{% endif %}
   "eventStatus": "https://schema.org/EventScheduled",
