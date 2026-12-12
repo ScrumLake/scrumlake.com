@@ -384,3 +384,17 @@ mark.placeholder {
 .lake-part {
   scroll-margin-top: 1rem;
 }
+
+/* Cookie bar: Allow and Disallow look the same, so neither is pushed. */
+#cookie-bar #cookie-bar-button,
+#cookie-bar #cookie-bar-button-no {
+  background: #fff !important;
+  color: #212529 !important;
+  border: 1px solid #fff !important;
+}
+#cookie-bar #cookie-bar-button:hover,
+#cookie-bar #cookie-bar-button-no:hover,
+#cookie-bar #cookie-bar-button:focus,
+#cookie-bar #cookie-bar-button-no:focus {
+  background: #e3f2fd !important;
+}

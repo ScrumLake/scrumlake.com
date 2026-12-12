@@ -50,6 +50,29 @@
     }
   });
 
+  // Friendlier cookie bar. The bar builds its own text, so once it appears we swap in our wording,
+  // and make "Details" a plain link to the cookie policy. The Privacy policy link is set in the layout.
+  function tidyBar() {
+    var bar = document.getElementById('cookie-bar');
+    var details = document.getElementById('cookie-bar-prompt-button');
+    if (!bar || !details || bar.getAttribute('data-tidy')) { return !!bar && !!bar.getAttribute('data-tidy'); }
+    bar.setAttribute('data-tidy', '1');
+    var msg = bar.querySelector('p');
+    if (msg && msg.firstChild && msg.firstChild.nodeType === 3) {
+      msg.firstChild.nodeValue = 'A few cookies help us see which parts of the lake get visited. They only switch on if you say yes. ';
+    }
+    var link = details.cloneNode(false);
+    link.id = 'cookie-bar-details-link';
+    link.href = '/legal/cookies';
+    link.textContent = 'Details';
+    details.parentNode.replaceChild(link, details);
+    return true;
+  }
+  if (!tidyBar() && window.MutationObserver) {
+    var watcher = new MutationObserver(function () { if (tidyBar()) { watcher.disconnect(); } });
+    watcher.observe(document.documentElement, { childList: true, subtree: true });
+  }
+
   // "Cookie settings" in the footer: forget the visitor's choice and show the cookie bar again.
   document.addEventListener('click', function (e) {
     if (!e.target || e.target.id !== 'cookie-settings') { return; }
