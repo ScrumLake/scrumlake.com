@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2024-07-02 10:00:00 +0000
 title: "Stories from the lake: one Sprint behind and code complete"
 description: "Development in one Sprint, testing in the next, and an Increment that is code complete. What the muddy water says, and where to start."
-source: "From the Scrum Lake Deep Dive workshops, Nov 2023 to Jul 2024. A composite story, with no team named."
+source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/chest-lock.webp
 image_width: 800
 image_height: 612

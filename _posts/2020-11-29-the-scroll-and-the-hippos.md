@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2020-11-29 10:00:00 +0000
 title: "The scroll and the hippos"
 description: "The Product Backlog is a living scroll and stakeholders are hippos. When the water is clear, the hippos have no need to wade in."
-source: "From the first Scrum Lake sessions in Nov 2020 and an interview about Scrum Lake."
+source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/scroll.webp
 image_width: 761
 image_height: 742
@@ -26,4 +26,4 @@ The Guide gives anyone who wants to change the scroll one route: convince the Pr
 
 Hippos are not the problem. Murky water is. **How readable is your Product Backlog to someone who has never been in the room?**
 
-*Next: the ship that carries the work, [Dropping anchor]({% post_url 2020-12-15-dropping-anchor %}).*
+*Next: the ship that carries the work, [Dropping anchor]({% post_url 2021-07-28-dropping-anchor %}).*

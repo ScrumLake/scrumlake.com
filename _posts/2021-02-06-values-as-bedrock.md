@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2021-02-06 12:00:00 +0000
 title: Values as bedrock
 description: In Scrum Lake the five Scrum Values are the bedrock everything sits on. What each one looks like, and what happens when they wear away.
-source: "From the Scrum Lake Bedrock sessions in Feb 2021 (Scrum Values and Theory), the Deep Dive workshops (Nov 2023 to Jul 2024) and an interview about Scrum Lake."
+source: "From the Scrum Lake workshops, run since 2020. This one comes from the Bedrock session of 6 February 2021."
 image: /images/blog/values-bedrock.webp
 image_width: 800
 image_height: 245
@@ -36,4 +36,4 @@ You don't need a workshop to try this. Pick one value for your next Sprint and w
 
 **Which of the five is thinnest on your team this month?**
 
-*Next: the people in the boat, [Wetsuits and one yellow submarine]({% post_url 2020-11-29-wetsuits-and-one-yellow-submarine %}).*
+*Next: the people in the boat, [Wetsuits and one yellow submarine]({% post_url 2021-10-26-wetsuits-and-one-yellow-submarine %}).*

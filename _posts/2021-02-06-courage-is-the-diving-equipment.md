@@ -4,7 +4,7 @@ author: John Albrecht
 date: 2021-02-06 11:00:00 +0000
 title: "Courage is the diving equipment"
 description: "In Scrum Lake courage is the diving equipment. You can start with a snorkel, and the kit only works with trust."
-source: "From the Scrum Lake Bedrock sessions in Feb 2021 and an interview about Scrum Lake."
+source: "From the Scrum Lake workshops, run since 2020. This one comes from the Bedrock session of 6 February 2021."
 image: /images/blog/courage-kit.webp
 image_width: 670
 image_height: 800
