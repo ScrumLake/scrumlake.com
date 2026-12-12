@@ -57,6 +57,8 @@
     var details = document.getElementById('cookie-bar-prompt-button');
     if (!bar || !details || bar.getAttribute('data-tidy')) { return !!bar && !!bar.getAttribute('data-tidy'); }
     bar.setAttribute('data-tidy', '1');
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Cookies');
     var msg = bar.querySelector('p');
     if (msg && msg.firstChild && msg.firstChild.nodeType === 3) {
       msg.firstChild.nodeValue = 'A few cookies help us see which parts of the lake get visited. They only switch on if you say yes. ';
