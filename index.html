@@ -7,25 +7,22 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
 
 <div class="container marketing">
 
-
     <h1 class="display-4">{{page.title}}</h1>
 
     {% include bubbles.html %}
 
     <div class="row featurette">
-        
+
         <div class="col-md-7">
 
-            <h2 class="featurette-heading">Co-Creative<span class="text-muted"> online Scrum workshops through metaphor</span></h2>
+            <h2 class="featurette-heading">Your team knows Scrum.<span class="text-muted"> Living it is the hard part.</span></h2>
             <p class="lead">
-                Scrum Lake is a virtual workshop for Scrum enthusiasts of all levels.  Whether you’re a seasoned 
-                Scrum Master, Product Owner, Agile Coach, or a curious stakeholder, Scrum Lake offers a 
-                unique space to share stories, learn techniques, and explore Scrum theory, practice, and reality.
+                Scrum Lake is a two-hour online workshop where people who already work with Scrum swap real stories and
+                pick them apart using one shared picture: Scrum as a lake. No slides and no certificate. It is led by
+                <a href="/facilitators">John Albrecht and Ryan Brook</a>, and more than 20 public workshops have run since 2020.
             </p>
 
-            {% include which-workshop.html %}
-
-            <p class="hero-facts"><strong>Two hours, online</strong>, on a video call with an online canvas, led by experienced Scrum Masters.</p>
+            <p>{% include who-for.html %}</p>
 
             <p class="hero-actions">
                 {% if site.public_workshops_listed %}
@@ -37,54 +34,23 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
             </p>
 
             <div class="mb-4">{% include trustpilot-badge.html %}</div>
-                        
-            <picture>
-                <source srcset="/images/attendees.webp" type="image/webp">
-                <img loading="lazy" decoding="async" src="/images/attendees.png" width="1400" height="475" class="img-fluid" alt="Participants from past Scrum Lake workshops on a video call.">
-            </picture>
 
-            <p class="lead">
-                We are very proud that Scrum Lake workshops are consistently well received. This is due to the 
-                unique approach of our workshops.
-            </p>
+            <p class="hero-facts">There are two workshops, each two hours, online, on a video call with a shared Miro canvas. The <strong>Deep Dive</strong> is the main one. <strong>Lakeside</strong> is a hands-on Scrum simulation and the easier way in if you are new to Scrum. <strong>Taste of Scrum Lake</strong> is a 45 minute introduction for meetups. <a href="/expect#which-workshop">Which one is for me?</a></p>
+
+            <p class="text-muted small">New dates for 2027 are on the way. Ask to be told first.</p>
 
         </div>
         <div class="col-md-5">
 
             <a href="/lake" class="d-block">
                 <picture>
-                    <source srcset="/images/scrumlakecanvas.webp" type="image/webp">
-                    <img src="/images/scrumlakecanvas.png" width="1200" height="1230" class="img-fluid" alt="Scrum Lake co-creative canvas. Explore the lake." fetchpriority="high">
+                    <source srcset="/images/lake/WideScreenLake-1200.webp" type="image/webp">
+                    <img src="/images/lake/WideScreenLake-1200.webp" width="1200" height="675" class="img-fluid" alt="The Scrum Lake drawing: a cross-section of the lake with ships, divers, a submarine and a bedrock of values. Explore the lake." fetchpriority="high">
                 </picture>
             </a>
             <p class="mt-2"><a class="btn btn-outline-primary" href="/lake">Explore the lake</a></p>
             <p class="small text-muted">Open the lake to click any part and see what the Scrum Guide says about it and why the picture fits.</p>
 
-        </div>
-    </div>
-
-    <hr class="featurette-divider">
-
-    <div class="row featurette">
-        <div class="col-md-7 order-md-2">
-            
-            <h2 class="featurette-heading">Share,<span class="text-muted"> collaborate and grow</span></h2>
-            <p class="lead">
-                Scrum Lake workshops are interactive sessions where Scrum enthusiasts of all levels can 
-                share stories, learn techniques and deepen their understanding of Scrum. You will work with 
-                an experienced facilitator and other Scrum Masters to co-create and explore various aspects 
-                of Scrum in a two-hour workshop. You will have the chance to dive into topics such as values, 
-                trust, empiricism, Lean thinking, artefacts, events or accountabilities. You will also benefit 
-                from the supportive metaphors and the diverse opinions that emerge from the group.
-            </p>
-            <p class="lead">
-                Join us and dive much deeper into Scrum; share, collaborate and grow.</p>
-        </div>
-        <div class="col-md-5 order-md-1">
-            <picture>
-                <source srcset="/images/scrummarine.webp" type="image/webp">
-                <img src="/images/scrummarine.png" width="1100" height="851" class="img-fluid" alt="A Scrum Team is like a submarine" loading="lazy" decoding="async">
-            </picture>
         </div>
     </div>
 
@@ -106,35 +72,6 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
 
     <p class="mb-5"><a href="/blog">Read all stories on the blog</a></p>
 
-    {% include private-workshops.html %}
-
-    <hr class="featurette-divider">
-
-    <div class="row featurette">
-        <div class="col-md-7">
-            <h2 class="featurette-heading">Dive Into<span class="text-muted"> Scrum Lake</span></h2>
-            <p class="lead">
-                Public dates are announced on our Book a Workshop page and by email. Each workshop is unique owing to the diversity
-                of attendees and stories from around the World. You and your fellow divers will explore together. Do you
-                want to dive deep into the Theory? Stay shallow and share stories? Whatever you want, we will explore
-                further together.
-            </p>
-
-            <p class="lead">
-                Reflect, Collaborate and Grow with a diverse and highly engaged group of Scrum practitioners from all across the world.
-            </p>
-
-            <p>
-                <a class="w-100 btn btn-lg btn-outline-primary" href="/book">{% if site.public_workshops_listed %}Join us on our next adventure{% else %}Book a private workshop or get told about the next date{% endif %}</a>
-            </p>
-
-        </div>
-        <div class="col-md-5">
-            <picture>
-                <source srcset="/images/ship.webp" type="image/webp">
-                <img src="/images/ship.png" width="1000" height="1000" class="img-fluid" alt="An image of a pirate ship. The Sprint is like the hull of a ship in that it is a container." loading="lazy" decoding="async">
-            </picture>
-        </div>
-    </div>
+    {% include enquiry-strip.html line="Want to try it with your team? Ask about a private workshop." %}
 
 </div>

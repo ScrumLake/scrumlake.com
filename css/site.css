@@ -433,3 +433,12 @@ code {
 .which-workshop ul { padding-left: 1.2rem; }
 .nav-book { margin-left: .5rem; align-self: center; }
 @media (max-width: 991.98px) { .nav-book { margin: .5rem 0; } }
+
+.lake-more > summary { cursor: pointer; font-weight: 600; color: #0058c0; margin-bottom: .5rem; }
+@media (max-width: 767.98px) {
+  .lake-page { display: flex; flex-direction: column; }
+  .lake-page > .row { order: 0; width: 100%; }
+  .lake-page > .lake-picture-row { order: 1; }
+  .lake-page > .lake-framework { order: 2; }
+  .lake-page > .lake-list-row { order: 3; }
+}

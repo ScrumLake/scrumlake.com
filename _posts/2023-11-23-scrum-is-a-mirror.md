@@ -21,7 +21,7 @@ But a mirror only gives you the surface, and most of what matters in a lake is u
 
 Depth is what changes that. The levels are my own picture, not the Guide's. Under the surface sit the practices that have settled in over time. Under those is the sediment, the theory of empiricism and lean thinking, and under that the bedrock, the values. In a deep lake a reflection means something, because there is something below that can respond. You stop, you look, and what you see on the surface connects to what is happening underneath: why the Sprint Goal is vague, why nobody feels able to say no.
 
-A shallow lake gives the same reflection with nothing under it. You can look for as long as you like and nothing moves. Teams either have deep practice or they are in a muddy puddle, and from the surface they can look alike.
+A shallow lake gives the same reflection with nothing under it. You can look for as long as you like and nothing moves. From the surface, a team with deep practice and a team with none can look alike.
 
 So how do you tell? Ask whether the team can say why they hold each event, and not only when. And ask what happens when the mirror shows something uncomfortable. If nothing changes, the lake is shallower than it looks. Clear water is what lets you see down. Water that is quiet only because nothing moves is stagnant, and that is not the same thing.
 

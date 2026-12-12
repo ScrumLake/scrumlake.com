@@ -16,7 +16,7 @@ redirect_from:
 next_in_text: true
 ---
 
-The Scrum Guide says the Sprint Retrospective exists to plan ways to increase quality and effectiveness. It concludes the Sprint, and the most helpful improvements can go straight into the next Sprint Backlog. In Scrum Lake it is the anchor: a short stop in the harbour to look at the ship and the crew.
+The Scrum Guide says the Sprint Retrospective exists to plan ways to increase quality and effectiveness. It concludes the Sprint, and the most helpful improvements can go straight into the next Sprint Backlog. In Scrum Lake it is the anchor: the pause where the crew looks at the ship and at themselves.
 
 Now a story. A team comes out of an hour-long Retrospective. One developer asks why they keep doing this when nothing ever changes. Another says they need to inspect their process, because the Scrum Guide says so.
 

@@ -17,21 +17,20 @@ seo_title: "Book a Scrum Lake workshop or a private session"
   <h2 class="featurette-heading">Dive into the next
     <span class="text-muted"> Scrum Lake Workshop</span>
   </h2>
+  {% include book.html %}
   {% else %}
-  <h2 class="featurette-heading">Join a public workshop
-    <span class="text-muted"> or book one for your team</span>
+  <h2 class="featurette-heading">No public date right now.
+    <span class="text-muted"> Two ways to get in.</span>
   </h2>
   {% endif %}
 
-  <p>
-    Reflect, Collaborate and Grow with a diverse and highly engaged group of Scrum practitioners from all across the world.
-  </p>
+  {% include private-workshops.html quote=true %}
 
-  {% include which-workshop.html %}
+  {% include notify-me.html %}
 
-  {% include book.html %}
+  {% include workshop-details.html %}
 
   <p class="text-muted">We use your email only to reply. How we look after it is in the <a href="/legal/privacy">privacy policy</a>.</p>
-  <p class="text-muted">Want a Taste of Scrum Lake at your meetup? <a href="mailto:{{ site.contact_email }}?subject=Taste%20of%20Scrum%20Lake">Drop us a line.</a></p>
+  <p class="text-muted">Want a 45 minute Taste of Scrum Lake at your meetup? <a href="mailto:{{ site.contact_email }}?subject=Taste%20of%20Scrum%20Lake">Drop us a line.</a></p>
 
 </div>
