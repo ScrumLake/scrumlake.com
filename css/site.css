@@ -313,6 +313,28 @@ mark.placeholder {
   margin-bottom: 0.75rem;
 }
 
+.lake-icon {
+  float: right;
+  width: auto;
+  height: auto;
+  max-width: 96px;
+  max-height: 96px;
+  margin: 0 0 0.5rem 0.75rem;
+}
+
+.lake-panel .lake-icon {
+  clear: right;
+  max-width: 128px;
+  max-height: 128px;
+}
+
+@media (max-width: 575.98px) {
+  .lake-panel .lake-icon {
+    max-width: 96px;
+    max-height: 96px;
+  }
+}
+
 .lake-tag {
   font-size: 0.7rem;
   vertical-align: middle;
