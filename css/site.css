@@ -429,3 +429,7 @@ code {
   color: #0058c0;
   border: 2px solid #0058c0;
 }
+
+.which-workshop ul { padding-left: 1.2rem; }
+.nav-book { margin-left: .5rem; align-self: center; }
+@media (max-width: 991.98px) { .nav-book { margin: .5rem 0; } }

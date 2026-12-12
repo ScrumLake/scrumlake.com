@@ -26,18 +26,24 @@
 
                     <ul class="list-unstyled text-small">
 
-{% for item in site.navigation %}
-
                         <li>
-    {% if item.url == '/' and page.url == '/' %}
-                            {{ item.title }}
-    {% elsif item.url != '/' and (page.url contains item.url) %}     
+    {% if page.url == '/' %}
+                            Scrum Lake
+    {% else %}
+                            <a class="text-muted" href="/">Scrum Lake</a>
+    {% endif %}
+                        </li>
+
+{% for item in site.navigation %}
+{% if item.url != '/thestory' %}
+                        <li>
+    {% if page.url contains item.url %}
                             {{ item.title }}
     {% else %}
                             <a class="text-muted" href="{{ item.url }}">{{ item.title }}</a>
     {% endif %}
                         </li>
-
+{% endif %}
 {% endfor %}
 
                         <li>

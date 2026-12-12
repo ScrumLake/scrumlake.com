@@ -43,12 +43,12 @@ company:
   vat_number: "407821993"
 
 navigation:
-  - title: Scrum Lake
-    url: /
   - title: What to Expect
     url: /expect
   - title: Explore the Lake
     url: /lake
+  - title: Our Story
+    url: /thestory
   - title: Your Facilitators
     url: /facilitators
   - title: Blog

@@ -57,7 +57,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
             {% endif %}{% endfor %}
           </svg>
         </svg>
-        <figcaption class="small text-muted mt-2">The lake drawing is John Albrecht's, from the Scrum Lake workshops. Only the depth levels are our own picture, not the Scrum Guide's.</figcaption>
+        <figcaption class="small text-muted mt-2">The Scrum Lake drawing: Scrum as a lake. Parts tagged Guide come from the Scrum Guide's words. Parts tagged Ours are our own idea.</figcaption>
       </figure>
     </div>
 
@@ -92,7 +92,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
 
       <section class="lake-section" id="depth-levels" aria-labelledby="depth-levels-title">
         <h2 class="featurette-heading mt-4" id="depth-levels-title">How deep does your Scrum go? <span class="badge badge-warning lake-tag">Ours</span></h2>
-        <p>The depth levels are our own picture, not the Guide's.{% assign mp = site.posts | where: "slug", "scrum-is-a-mirror" | first %}{% if mp %} Read more in <a href="{{ mp.url }}">{{ mp.title }}</a>.{% endif %}</p>
+        <p>The depth levels, surface to bedrock, are our own idea, not in the Scrum Guide.{% assign mp = site.posts | where: "slug", "scrum-is-a-mirror" | first %}{% if mp %} Read more in <a href="{{ mp.url }}">{{ mp.title }}</a>.{% endif %}</p>
         <dl class="lake-depths">
           {% for d in m.depths %}
           <div class="lake-depth" id="{{ d.id }}"><dt>{{ d.name }}</dt><dd>{{ d.summary }}</dd></div>
