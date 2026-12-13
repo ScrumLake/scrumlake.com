@@ -7,9 +7,10 @@ description: In Scrum Lake the five Scrum Values are the bedrock everything sits
 source: "From the Scrum Lake workshops, run since 2020. This one comes from the Bedrock session of 6 February 2021."
 image: /images/blog/values-bedrock.webp
 image_width: 800
-image_height: 245
-image_alt: The bedrock of Scrum Lake, with Courage, Commitment, Focus, Respect and Openness carved into the rock under transparency, inspection and adaptation.
+image_height: 778
+image_alt: "The five Scrum Values around the edge, Courage, Commitment, Focus, Respect and Openness, with bubbles rising to Transparency, Inspection and Adaptation, which come to life and build trust."
 seo_title: "The Scrum Values as bedrock: a Scrum metaphor | Scrum Lake"
+image_large: true
 share_image: /images/blog/share-values-bedrock.jpg
 redirect_from:
   - /2026/12/10/values-as-bedrock.html

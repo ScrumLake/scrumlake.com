@@ -5,10 +5,10 @@ date: 2021-07-28 12:00:00 +0000
 title: "Dropping anchor"
 description: "The Retrospective is where the ship drops anchor. If the anchor isn't working, change the anchor. Don't throw it away."
 source: "From the Scrum Lake workshops, run since 2020. This one comes from the Events session of 28 July 2021."
-image: /images/blog/dropping-anchor.webp
-image_width: 376
-image_height: 484
-image_alt: "The Scrum Lake ship on the surface of the lake with its anchor dropped below."
+image: /images/blog/anchor.webp
+image_width: 416
+image_height: 398
+image_alt: "A ship’s anchor hanging on its rope, the Scrum Lake picture of the Sprint Retrospective."
 seo_title: "The Sprint Retrospective as dropping anchor | Scrum Lake"
 share_image: /images/blog/share-dropping-anchor.jpg
 next_in_text: true
