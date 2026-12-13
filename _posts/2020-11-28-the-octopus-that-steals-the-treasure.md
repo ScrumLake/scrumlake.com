@@ -34,4 +34,4 @@ So what do you do about an octopus that is already wrapped round the chest? Be h
 
 **How many arms does the octopus have on your chest?**
 
-*Next: the promise that holds a team together, The flag we plant together.*
+*Next: the promise that holds a team together, [The flag we plant together]({% post_url 2021-11-21-the-flag-we-plant-together %}).*

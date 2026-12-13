@@ -236,7 +236,7 @@ parts:
     original: "Drawings/Product Goal.png"
   guide: The long-term objective. It sits in the Product Backlog. One at a time.
   fits: The seal says what the scroll is for.
-  posts: [the-scroll-and-the-hippos]
+  posts: [the-scroll-and-the-hippos, the-flag-we-plant-together]
   boxes:
   - [85.5, 31.11, 6.35, 5.96]
 - id: sprint-backlog
@@ -270,7 +270,7 @@ parts:
     original: "Sprint_Goal.png (id 1ECTb31TdkLQgDazT4Wo3_WAqll7l1REr)"
   guide: One objective, crafted in Planning. Flexible in the exact work.
   fits: The X stays fixed while the route changes.
-  posts: [the-treasure-map]
+  posts: [the-treasure-map, the-flag-we-plant-together]
   boxes:
   - [76.5, 36.44, 2.85, 4.62]
 - id: increment
@@ -303,7 +303,7 @@ parts:
     original: "Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)"
   guide: The formal state an Increment must reach. Anything not Done returns to the Product Backlog.
   fits: The lock and the key together are the Definition of Done, the standard and what meets it. A weak lock cannot be trusted to hold anything.
-  posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure]
+  posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure, the-flag-we-plant-together]
   boxes:
   - [89.6, 50.22, 2.6, 5.16]
 - id: transparency
@@ -388,7 +388,7 @@ parts:
   guide: The team commits to its goals and to supporting each other. Each artefact also has a commitment. The Product Backlog has the Product Goal, the Sprint Backlog has the Sprint Goal and the Increment has the Definition of Done.
   fits: Planted together, not handed down. The flag means the value only.
   ours_note: The flag is too big to plant alone, so you commit to each other, to the Product Goal and to the Sprint Goal, and you hold to the Definition of Done together. The seal, the X and the lock are the three artefact commitments.
-  posts: [values-as-bedrock]
+  posts: [values-as-bedrock, the-flag-we-plant-together]
   boxes:
   - [8.15, 61.16, 13.95, 18.58]
 - id: focus
