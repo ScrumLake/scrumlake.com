@@ -48,6 +48,14 @@ partner:
   number: "11937434"
   registered_office: "15 New Dawn View, Gloucester, England, GL1 5PJ"
 
+# Private workshop offer and the last public ticket price. Pages read these values, so change
+# them here only. Amounts are whole numbers.
+private_workshop:
+  price_gbp: 1500
+  price_usd: 1900
+  max_people: 12
+past_public_ticket_gbp: 36
+
 navigation:
   - title: What to Expect
     url: /expect
@@ -57,6 +65,8 @@ navigation:
     url: /thestory
   - title: Your Facilitators
     url: /facilitators
+  - title: For your team
+    url: /team
   - title: Blog
     url: /blog
   - title: Book a Workshop 

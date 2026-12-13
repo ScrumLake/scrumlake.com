@@ -1,11 +1,11 @@
 <div class="jumbotron py-4 my-4" style="background-color: #e3f2fd;" id="private">
-    <h2 class="h3">Bring Scrum Lake to your team</h2>
+    <h2 class="h3">For your team</h2>
     <p class="mb-3">
-        Two hours, online, for up to 18 people, led by John and Ryan. It suits teams, communities of practice and leadership groups. Tell us who is coming and what is bothering you,
-        and we will reply within a week with dates and a price.
+        Two hours, online, for up to {{ site.private_workshop.max_people }} people, led by John Albrecht or Ryan Brook.
+        {% include price-private.html %}{% include vat-plus.html %}. <a href="/team">See how it works</a>.
+        Tell us who is coming and what is bothering you, and we will reply within a week with dates.
     </p>
-    <a class="btn btn-primary btn-lg"
-        href="mailto:{{ site.contact_email }}?subject=Private%20Scrum%20Lake%20workshop&amp;body=Hello%2C%0D%0A%0D%0AHow%20many%20people%20are%20coming%3A%0D%0AAbout%20when%3A%0D%0AWhat%20you%20would%20like%20to%20explore%3A%0D%0A">Enquire about a private workshop</a>
+    {% include enquiry-button.html %}
     {% if include.quote %}{% assign q = site.data.testimonials | first %}
     <figure class="mt-4 mb-0">
         <blockquote class="blockquote mb-1"><p class="mb-0 h6 font-weight-normal">“{{ q.quote }}”</p></blockquote>
