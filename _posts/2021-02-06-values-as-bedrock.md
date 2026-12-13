@@ -3,7 +3,7 @@ layout: post
 author: John Albrecht
 date: 2021-02-06 12:00:00 +0000
 title: Values as bedrock
-description: In Scrum Lake the five Scrum Values are the bedrock everything sits on. What each one looks like, and what happens when they wear away.
+description: In Scrum Lake the five Scrum Values are the bedrock everything sits on. What each one looks like, and what happens when they are not embodied.
 source: "From the Scrum Lake workshops, run since 2020. This one comes from the Bedrock session of 6 February 2021."
 image: /images/blog/values-bedrock.webp
 image_width: 800
@@ -20,7 +20,7 @@ next_in_text: true
 
 The Scrum Guide says that using Scrum well depends on people getting better at living five values: Commitment, Focus, Openness, Respect and Courage.
 
-In Scrum Lake they are the bedrock, the rock everything else sits on. They are not posters on a wall. When one wears away you get a hole, and the useful question becomes which value, where, and what story shows it.
+In Scrum Lake they are the bedrock, the rock everything else sits on. They are not posters on a wall. They are lived, and a team embodies them by using Scrum together. When one is thin you get a hole, and the useful question becomes which value, where, what erodes it, and what story shows it.
 
 Each value has its own picture in the lake.
 
@@ -32,7 +32,7 @@ Each value has its own picture in the lake.
 
 Running through the water above them is trust, the oxygen. The Guide says that when the values are embodied, the pillars of transparency, inspection and adaptation come to life, building trust. Without it a team is gasping. Trust is not a sixth value. It is what the five build.
 
-What happens when the values wear away? The lake dries out. People rub each other up the wrong way. Nothing reaches users for six months or a year. There is a wall of stuff and people cherry-pick from it. Work gets kicked from Sprint to Sprint, and some people pretend all is well to keep their jobs.
+What happens when the values are not embodied? The lake dries out. People rub each other up the wrong way. Nothing reaches users for six months or a year. There is a wall of stuff and people cherry-pick from it. Work gets kicked from Sprint to Sprint, and some people pretend all is well to keep their jobs.
 
 You don't need a workshop to try this. Pick one value for your next Sprint and watch what it changes.
 
