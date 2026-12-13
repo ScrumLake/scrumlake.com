@@ -1,0 +1,1 @@
+{%- assign n = include.amount | plus: 0 -%}{{ include.prefix }}{%- if n >= 1000 -%}{{ n | divided_by: 1000 }},{{ n | modulo: 1000 | plus: 1000 | append: "" | slice: 1, 3 }}{%- else -%}{{ n }}{%- endif -%}

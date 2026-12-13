@@ -1,0 +1,64 @@
+---
+permalink: /team
+layout: default
+title: For your team
+description: "A private two-hour Scrum Lake workshop for your team or group, online, for up to 12 people at a flat price. Not a course: your own real situations, explored on the lake."
+seo_title: "Scrum Lake for your team: a private two-hour workshop"
+---
+
+<div class="container">
+
+  <h1 class="display-4">Bring Scrum Lake to your team</h1>
+
+  <p class="lead">For a team, or a group of Scrum Masters, Product Owners and coaches, who already know Scrum and want to live it better.</p>
+
+  <h2 class="h3 mt-4">How the two hours go</h2>
+  <p>We start on the lake picture together, people bring real situations from their own team, and we explore the parts of the lake those situations touch.</p>
+
+  <h2 class="h3 mt-4">What the team leaves with</h2>
+  <p>One or two changes the team has chosen to try next Sprint, and a shared picture to keep talking in.</p>
+
+  <div class="card mb-4 mt-4" id="price">
+    <div class="card-body">
+      <h2 class="h4">Price</h2>
+      <p class="mb-2"><strong>{% include price-private.html %} for your team of up to {{ site.private_workshop.max_people }}{% include vat-plus.html %}.</strong> Outside the UK: {% include price-usd.html %}. More than {{ site.private_workshop.max_people }}? Ask us.</p>
+      <p class="mb-0">Pay by invoice after the session or by card, and ask if you need different payment terms. Move or cancel up to 24 hours before.</p>
+    </div>
+  </div>
+
+  <h2 class="h3 mt-4">Public or private?</h2>
+  <div class="row">
+    <div class="col-md-6 mb-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h3 class="h5">Private workshop</h3>
+          <p class="mb-0">Your own team, on your own situations. Everything stays in the room. {% include price-private.html %} for up to {{ site.private_workshop.max_people }}{% include vat-plus.html %}.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h3 class="h5">Public workshop</h3>
+          <p class="mb-2">Join on your own and work alongside people from other organisations. We keep public tickets low so individuals can come. The last ones were {% include price-public.html %} including VAT.</p>
+          <p class="mb-0"><a href="/book#notify-me">Get told about the next public date</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="h3 mt-4">Making the case</h2>
+  <p>Your team already knows Scrum, so another course will not help. Scrum Lake is two hours, not two days, and it is not a course: there is no certificate. The team works on its own real situations and leaves with changes it chose itself. Rated {{ site.data.trustpilot.score }} out of 5 on Trustpilot.</p>
+
+  {% assign q = site.data.testimonials | first %}
+  <figure class="my-4">
+    <blockquote class="blockquote mb-1"><p class="mb-0">“{{ q.quote }}”</p></blockquote>
+    <figcaption class="small text-muted">{{ q.name }}{% if q.place %}, {{ q.place }}{% endif %}, {{ q.date }}. <a href="{{ q.review_url }}" rel="nofollow noopener">Read the review</a></figcaption>
+  </figure>
+
+  <p class="mb-5">
+    {% include enquiry-button.html %}
+    <span class="d-block small text-muted mt-2">Tell us who is coming and what is bothering you, and we will reply within a week.</span>
+  </p>
+
+</div>

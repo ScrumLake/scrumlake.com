@@ -72,6 +72,7 @@ seo_title: "Scrum Lake: co-creative Scrum workshops using metaphor"
 
     <p class="mb-5"><a href="/blog">Read all stories on the blog</a></p>
 
-    {% include enquiry-strip.html line="Want to try it with your team? Ask about a private workshop." %}
+    {% capture team_line %}Bring Scrum Lake to your team. {% include price-private.html %} for up to {{ site.private_workshop.max_people }} people.{% endcapture %}
+    {% include enquiry-strip.html line=team_line href="/team" button="See how it works" %}
 
 </div>

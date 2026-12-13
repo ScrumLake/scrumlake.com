@@ -442,3 +442,8 @@ code {
   .lake-page > .lake-framework { order: 2; }
   .lake-page > .lake-list-row { order: 3; }
 }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .nav-link { padding-left: .4rem; padding-right: .4rem; font-size: .9rem; }
+  .navbar .btn { font-size: .9rem; padding: .3rem .6rem; }
+  .navbar-brand img { width: 140px; height: auto; }
+}
