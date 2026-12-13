@@ -24,8 +24,10 @@ groups:
   items: [developers, product-owner, scrum-master]
 - id: events
   name: Five events
-  note: the Sprint is the fifth, and holds the other four
-  items: [sprint-planning, daily-scrum, sprint-review, sprint-retrospective, sprint]
+  note: the Sprint holds the other four
+  container: sprint
+  heading_part: events
+  items: [sprint-planning, daily-scrum, sprint-review, sprint-retrospective]
 - id: artefacts
   name: Three artefacts
   note: each with its commitment
@@ -139,6 +141,23 @@ parts:
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
   - [10.8, 37.6, 7.2, 11.02]
+- id: events
+  name: Events
+  section: framework
+  group: events
+  picture: The ship, its voyage and the four events on it
+  icon:
+    src: /images/lake/parts/sprint.webp
+    width: 124
+    height: 160
+    alt: "The ship under full sail, the Sprint"
+    original: "5 events/Sprint.png"
+  guide: "The Guide names five events. The Sprint is the container for all the others: Sprint Planning, the Daily Scrum, the Sprint Review and the Sprint Retrospective."
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-events
+  fits: One voyage, and four stops on it. The Sprint is the hull that holds them all.
+  posts: [dropping-anchor, the-daily-scrum-is-the-helm, the-increment-nobody-had-seen]
+  boxes:
+  - [40.65, 7.64, 6.85, 4.8]
 - id: sprint
   name: Sprint
   section: framework
@@ -156,7 +175,6 @@ parts:
   posts: [dropping-anchor, the-octopus-that-steals-the-treasure]
   boxes:
   - [46.9, 0.53, 10.2, 22.58]
-  - [40.65, 7.64, 6.85, 4.8]
 - id: sprint-planning
   name: Sprint Planning
   section: framework
