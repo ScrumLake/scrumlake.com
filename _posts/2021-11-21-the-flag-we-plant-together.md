@@ -28,4 +28,4 @@ So the practice is a conversation. Ask each person what commitment means to them
 
 **Is your team planting the flag together, or is it being committed?**
 
-*Next: what a value is like for you, Courage is like what?*
+*Next: what a value is like for you, [Courage is like what?]({% post_url 2021-02-06-courage-is-like-what %})*

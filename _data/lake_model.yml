@@ -374,7 +374,7 @@ parts:
     original: "repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)"
   guide: Commitment, Focus, Openness, Respect, Courage.
   fits: What everything rests on. A value that is not lived is a hole.
-  posts: [values-as-bedrock]
+  posts: [values-as-bedrock, courage-is-like-what]
 - id: commitment
   name: Commitment
   section: values
