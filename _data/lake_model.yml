@@ -185,7 +185,7 @@ parts:
     original: "5 events/Sprint_Review.png"
   guide: A working session with stakeholders. Only work that meets the Definition of Done can be shown. Inspects the outcome and what to do next. The Backlog may change.
   fits: You bring what is Done to the people who care and hear what it is worth.
-  posts: [dropping-anchor]
+  posts: [dropping-anchor, the-increment-nobody-had-seen]
   boxes:
   - [58.3, 27.38, 8.4, 18.84]
 - id: sprint-retrospective
