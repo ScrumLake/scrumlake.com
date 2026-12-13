@@ -450,3 +450,6 @@ code {
   .navbar .btn { font-size: .9rem; padding: .3rem .6rem; }
   .navbar-brand img { width: 140px; height: auto; }
 }
+
+.testimonial-footer{min-height:5rem}
+.testimonial-photo{flex:0 0 56px;width:56px;height:56px;object-fit:cover}
