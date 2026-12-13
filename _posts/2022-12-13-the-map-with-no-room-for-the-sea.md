@@ -30,4 +30,4 @@ What would help? The Product Owner brings the why, the Product Goal and the orde
 
 **Who draws the map for your Sprint, and who sails it?**
 
-*Next: what the stakeholders see when the ship comes in, The Increment nobody had seen.*
+*Next: what the stakeholders see when the ship comes in, [The Increment nobody had seen]({% post_url 2023-06-22-the-increment-nobody-had-seen %}).*
