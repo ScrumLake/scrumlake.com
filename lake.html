@@ -11,34 +11,14 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
 {% assign iw = m.image_width %}{% assign ih = m.image_height %}
 {% assign P = m.parts %}
 
-<div class="container-fluid lake-page">
+<div class="container lake-page">
 
   <div class="row">
     <div class="col-12">
       <h1 class="display-4 mt-3">{{ page.title }}</h1>
-      <p class="lead">Scrum Lake pictures Scrum as a lake. Pick a part below, or any outlined part of the picture, to see what the Scrum Guide says about it, the lake picture we use and why it fits. Each part links to the story that explains it.</p>
-      <p class="text-muted">This is the picture we explore together in a Deep Dive. Want to try it with your team? <a class="btn btn-sm btn-primary ml-1" href="/team">For your team</a></p>
+      <p class="lead">Scrum as a lake. Click any part of the picture to see what the Scrum Guide says, the picture we use and why it fits.</p>
     </div>
   </div>
-
-  <section class="row lake-framework mb-3" aria-labelledby="framework-title">
-    <h2 class="sr-only" id="framework-title">The Scrum framework: three accountabilities, five events and three artefacts</h2>
-    {% for g in m.groups %}
-    <div class="col-md-4 mb-3">
-      <div class="card h-100 lake-group">
-        <div class="card-body">
-          <h3 class="h5 mb-1">{% if g.heading_part %}<a href="#{{ g.heading_part }}" class="lake-link" data-part="{{ g.heading_part }}">{{ g.name }}</a>{% else %}{{ g.name }}{% endif %}</h3>
-          <p class="small text-muted mb-2">{% if g.container %}{% assign c = P | where: "id", g.container | first %}<a href="#{{ c.id }}" class="lake-link" data-part="{{ c.id }}">{{ c.name }}</a>: {% endif %}{{ g.note }}</p>
-          <ol class="lake-group-list mb-0">
-            {% for id in g.items %}{% assign it = P | where: "id", id | first %}
-            <li><a href="#{{ it.id }}" class="lake-link" data-part="{{ it.id }}">{{ it.name }}</a>{% assign com = P | where: "commitment_of", it.id | first %}{% if com %} <span class="text-muted">with</span> <a href="#{{ com.id }}" class="lake-link" data-part="{{ com.id }}">{{ com.name }}</a>{% endif %}</li>
-            {% endfor %}
-          </ol>
-        </div>
-      </div>
-    </div>
-    {% endfor %}
-  </section>
 
   <div class="row lake-picture-row">
 
@@ -70,14 +50,35 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
             <p>Click, tap or tab to any outlined part of the picture. Its details open here without leaving the picture.</p>
             <p class="mb-0 small text-muted">Each part is tagged <span class="badge badge-primary">Guide</span> when the idea comes from the Scrum Guide or <span class="badge badge-warning">Ours</span> when it does not.</p>
           </div>
+          <hr>
+          <p class="small text-muted mb-0">This is the picture we explore together in a Deep Dive. Want to try it with your team? <a class="btn btn-sm btn-primary ml-1" href="/team">For your team</a></p>
         </div>
       </aside>
     </div>
 
   </div>
 
-  <div class="row justify-content-center lake-list-row">
-    <div class="col-lg-10 lake-list">
+  <section class="row lake-framework mb-3" aria-labelledby="framework-title">
+    <h2 class="sr-only" id="framework-title">The Scrum framework: three accountabilities, five events and three artefacts</h2>
+    {% for g in m.groups %}
+    <div class="col-md-4 mb-3">
+      <div class="card h-100 lake-group">
+        <div class="card-body">
+          <h3 class="h5 mb-1">{% if g.heading_part %}<a href="#{{ g.heading_part }}" class="lake-link" data-part="{{ g.heading_part }}">{{ g.name }}</a>{% else %}{{ g.name }}{% endif %}</h3>
+          <p class="small text-muted mb-2">{% if g.container %}{% assign c = P | where: "id", g.container | first %}<a href="#{{ c.id }}" class="lake-link" data-part="{{ c.id }}">{{ c.name }}</a>: {% endif %}{{ g.note }}</p>
+          <ol class="lake-group-list mb-0">
+            {% for id in g.items %}{% assign it = P | where: "id", id | first %}
+            <li><a href="#{{ it.id }}" class="lake-link" data-part="{{ it.id }}">{{ it.name }}</a>{% assign com = P | where: "commitment_of", it.id | first %}{% if com %} <span class="text-muted">with</span> <a href="#{{ com.id }}" class="lake-link" data-part="{{ com.id }}">{{ com.name }}</a>{% endif %}</li>
+            {% endfor %}
+          </ol>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </section>
+
+  <div class="row lake-list-row">
+    <div class="col-12 lake-list">
 
       <section class="lake-section" id="framework" aria-labelledby="framework-list-title">
         <h2 class="featurette-heading mt-4" id="framework-list-title">The Scrum framework</h2>
@@ -217,15 +218,21 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
       if (e.key === 'Escape' && current) { clear(); }
     });
     window.addEventListener('hashchange', function () {
-      select(location.hash.slice(1), { reveal: true });
+      select(location.hash.slice(1), { reveal: true, toPicture: true });
     });
 
     // A shared link such as /lake#sprint-goal opens that part on the picture.
     var start = decodeURIComponent(location.hash.slice(1));
+    // The browser also jumps to the card with that id further down the page, so
+    // scroll to the picture once the page has finished loading.
     if (start && select(start, {})) {
-      window.requestAnimationFrame(function () {
-        (narrow.matches ? panel : figure).scrollIntoView({ block: 'start' });
-      });
+      var land = function () {
+        window.requestAnimationFrame(function () {
+          (narrow.matches ? panel : figure).scrollIntoView({ block: 'start' });
+        });
+      };
+      if (document.readyState === 'complete') { window.setTimeout(land, 0); }
+      else { window.addEventListener('load', function () { window.setTimeout(land, 0); }); }
     }
   })();
 </script>
