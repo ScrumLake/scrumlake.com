@@ -12,6 +12,7 @@ image_alt: "The Scrum Lake canvas: the lake from Surface Level Scrum down throug
 seo_title: "Scrum is a mirror: how deep does your Scrum go? | Scrum Lake"
 image_large: true
 share_image: /images/blog/share-mirror-depth.jpg
+lake_topics: [Theory]
 next_in_text: true
 show_day: true
 ---

@@ -11,6 +11,7 @@ image_height: 506
 image_alt: A treasure map with a red X, the Scrum Lake picture of the Sprint Backlog and the Sprint Goal.
 seo_title: "Who plans the Sprint? The Product Owner and the Developers: a Scrum metaphor | Scrum Lake"
 share_image: /images/blog/share-treasure-map.jpg
+lake_topics: [Scrum Team]
 next_in_text: true
 ---
 

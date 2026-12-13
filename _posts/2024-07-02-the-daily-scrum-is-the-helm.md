@@ -13,6 +13,7 @@ seo_title: "The Daily Scrum is the helm, not a status report | Scrum Lake"
 share_image: /images/blog/share-helm.jpg
 redirect_from:
   - /2026/12/10/the-daily-scrum-is-the-helm.html
+lake_topics: [Events]
 next_in_text: true
 ---
 

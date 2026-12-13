@@ -10,6 +10,8 @@ layout: default
 
       <h1 class="display-4">{{ page.title }}</h1>
 
+      {% if page.lake_topics %}<p class="mb-2">{% for t in page.lake_topics %}{% assign td = site.data.blog_topics | where: "name", t | first %}<a href="/blog#{{ td.slug }}" class="badge badge-light border blog-topic">{{ t }}</a> {% endfor %}</p>{% endif %}
+
       <p class="text-muted">Session: {% if page.show_day %}{{ page.date | date: "%-d %B %Y" }}{% else %}{{ page.date | date: "%B %Y" }}{% endif %}{% if page.author %} · {{ page.author }}{% endif %}</p>
 
       {% if page.image %}

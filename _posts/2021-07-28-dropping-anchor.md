@@ -11,6 +11,7 @@ image_height: 398
 image_alt: "A ship’s anchor hanging on its rope, the Scrum Lake picture of the Sprint Retrospective."
 seo_title: "The Sprint Retrospective as dropping anchor | Scrum Lake"
 share_image: /images/blog/share-dropping-anchor.jpg
+lake_topics: [Events]
 next_in_text: true
 redirect_from:
   - /2020/12/15/dropping-anchor

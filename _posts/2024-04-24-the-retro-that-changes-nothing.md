@@ -13,6 +13,7 @@ seo_title: "The Sprint Retrospective that changes nothing | Scrum Lake"
 share_image: /images/blog/share-retro-anchor.jpg
 redirect_from:
   - /2026/12/10/the-retro-that-changes-nothing.html
+lake_topics: [Events]
 next_in_text: true
 ---
 

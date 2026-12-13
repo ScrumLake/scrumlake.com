@@ -11,6 +11,7 @@ image_height: 876
 image_alt: A purple octopus, the Scrum Lake picture of technical debt.
 seo_title: "Technical debt and the Definition of Done: a Scrum metaphor | Scrum Lake"
 share_image: /images/blog/share-octopus.jpg
+lake_topics: [Artefacts]
 next_in_text: true
 ---
 

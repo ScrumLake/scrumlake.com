@@ -11,6 +11,7 @@ image_height: 742
 image_alt: The Product Backlog scroll with its seal, the Scrum Lake picture of the Product Goal.
 seo_title: "One Product Backlog, two products: a Scrum metaphor | Scrum Lake"
 share_image: /images/blog/share-scroll.jpg
+lake_topics: [Scrum Team, Artefacts]
 next_in_text: true
 ---
 

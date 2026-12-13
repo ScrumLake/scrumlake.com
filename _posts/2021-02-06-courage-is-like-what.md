@@ -11,6 +11,7 @@ image_height: 800
 image_alt: "Diving tanks and a snorkel, the Scrum Lake picture of courage."
 seo_title: "The Scrum Values: Courage is like what? | Scrum Lake"
 share_image: /images/blog/share-courage-kit.jpg
+lake_topics: [Values]
 next_in_text: true
 ---
 
