@@ -6,8 +6,10 @@
             <li><strong>Where:</strong> online, on a video call with a shared Miro canvas we link you to beforehand</li>
             <li><strong>Who it's for:</strong> {% include who-for.html %}</li>
             <li><strong>Not a course:</strong> a facilitated conversation between practitioners</li>
-            <li><strong>Led by:</strong> usually <a href="/facilitators">John Albrecht</a>. Ryan Brook, Kay Wagner or Scott Richards can lead instead.</li>
-            <li><strong>Price:</strong> private workshops {% include price-private.html %} for up to {{ site.private_workshop.max_people }} (<a href="/team">how it works</a>). Public dates and tickets are on <a href="{{ site.box_office_url }}">Ticket Tailor</a> when a workshop is listed. {% include vat-price-note.html %}</li>
+            <li><strong>Facilitated by:</strong> <a href="/facilitators#john-albrecht">John Albrecht</a>, with <a href="/facilitators#ryan-brook">Ryan Brook</a>, <a href="/facilitators#kay-wagner">Kay Wagner</a> or <a href="/facilitators#scott-richards">Scott Richards</a> supporting as needed.</li>
+            <li><strong>Price:</strong>
+                {% if site.public_workshops_listed %}Public dates are on <a href="{{ site.box_office_url }}">Ticket Tailor</a>, priced at {% include price-public.html %} including UK VAT, or {% include price-public-row.html %} outside the UK.{% else %}Public tickets are {% include price-public.html %} including UK VAT, or {% include price-public-row.html %} outside the UK. Dates are listed on <a href="{{ site.box_office_url }}">Ticket Tailor</a> when available, and you can <a href="/book#notify-me">ask to be told</a>.{% endif %}
+                Private workshops are {% include price-private.html %} for up to {{ site.private_workshop.max_people }} (<a href="/team">how it works</a>). {% include vat-price-note.html %}</li>
         </ul>
     </div>
 </div>
