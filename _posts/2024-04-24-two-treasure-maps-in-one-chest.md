@@ -1,7 +1,7 @@
 ---
 layout: post
 author: John Albrecht
-date: 2026-12-13 12:00:00 +0000
+date: 2024-04-24 12:00:00 +0000
 title: Two treasure maps in one chest
 description: One Product Backlog, two products, three hundred items. The seal on the scroll says what it is for, and this scroll has two.
 source: "From the Scrum Lake workshops, run since 2020."
