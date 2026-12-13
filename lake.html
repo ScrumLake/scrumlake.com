@@ -85,7 +85,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         <h3 class="h4 mt-3">{{ g.name }}</h3>
         {% assign gparts = P | where: "group", g.id %}
         <details class="lake-more">
-          <summary>Show the {{ gparts.size }} parts</summary>
+          <summary>Show the {{ gparts.size }} {% if gparts.size == 1 %}part{% else %}parts{% endif %}</summary>
           <div class="row mt-3">
             {% for part in gparts %}{% include lake-part.html part=part %}{% endfor %}
           </div>
@@ -109,7 +109,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         <p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if sp %} Read more in <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>
         {% assign sparts = P | where: "section", s.id %}
         <details class="lake-more">
-          <summary>Show the {{ sparts.size }} parts</summary>
+          <summary>Show the {{ sparts.size }} {% if sparts.size == 1 %}part{% else %}parts{% endif %}</summary>
           <div class="row mt-3">
             {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
           </div>

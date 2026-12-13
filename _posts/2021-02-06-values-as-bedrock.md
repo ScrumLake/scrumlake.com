@@ -28,7 +28,7 @@ Each value has its own picture in the lake.
 - **Respect** is the world around you. The Guide says team members respect each other as capable, independent people, and are respected as such by the people they work with. I read that as covering other people's views, the game you're playing and yourself.
 - **Courage** is the diving equipment. You can start with a snorkel. There is a whole post on that, [Courage is the diving equipment](https://scrumlake.com/2021/02/06/courage-is-the-diving-equipment).
 
-Underneath all five sits trust, the oxygen. The Guide says that when the values are embodied, the pillars of transparency, inspection and adaptation come to life, building trust. Without it a team is gasping. Trust is not a sixth value. It is what the five build.
+Running through the water above them is trust, the oxygen. The Guide says that when the values are embodied, the pillars of transparency, inspection and adaptation come to life, building trust. Without it a team is gasping. Trust is not a sixth value. It is what the five build.
 
 What happens when the values wear away? The lake dries out. People rub each other up the wrong way. Nothing reaches users for six months or a year. There is a wall of stuff and people cherry-pick from it. Work gets kicked from Sprint to Sprint, and some people pretend all is well to keep their jobs.
 

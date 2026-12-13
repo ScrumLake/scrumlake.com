@@ -27,7 +27,7 @@ When the accountabilities get muddled, the water turns rough. One story comes up
 
 But the Guide says the Developers create the plan for the Sprint, and that no one else tells them how to turn backlog items into an Increment. The whole Scrum Team is self-managing. A lead who plans for them has quietly added a rung to a team that has none. The Developers' suit has been taken off the crew and put on one person. And where is the Scrum Master suit? Its job is to serve: to coach the team, to help the Product Owner and to work on the organisation around them. In this story nobody is wearing it.
 
-When I ask people why accountabilities get blurred like this, the answers are very human. Perhaps they were new to Scrum. Perhaps nobody saw the point of them. Perhaps people wanted control, or were happy as they were. None of those are bad people. They are people in a small boat with big egos, which is a hard thing to steer.
+When I ask people why accountabilities get blurred like this, the answers are very human. Perhaps they were new to Scrum. Perhaps nobody saw the point of them. Perhaps people wanted control, or were happy as they were. None of those are bad people. They are people in a small submarine with big egos, which is a hard thing to steer.
 
 A useful first step is to describe the suits out loud. Who is wearing which one this Sprint? Who plans, who orders the backlog, who steers the Daily Scrum? A team that can answer without looking at a job title is already more transparent.
 

@@ -17,7 +17,7 @@ show_day: true
 
 Scrum doesn't fix anything. I say that often, and people tend to look a little let down. The Scrum Guide points the same way: Scrum makes visible how well your current management, environment and ways of working are doing, and leaving parts of it out covers up problems. It is a mirror, held up to the team and to the organisation around it. The improving is yours.
 
-But a mirror only gives you the surface, and most of what matters in a lake is underneath. This is where I talk about shallow Scrum. Shallow Scrum sits just under the surface. The events happen and the words are right. Look at the surface and it can be a very good likeness, but nothing in it is moved by what it sees.
+But a mirror only gives you the surface, and most of what matters in a lake is underneath. This is where I talk about depth. At Surface Level the events happen and the words are right, and from the surface it can look like a very good likeness. Shallow Scrum sits just under that, and nothing in it is moved by what it sees.
 
 Depth is what changes that. The levels are my own picture, not the Guide's. They run from Surface Level, through Shallow and Deeper, to The Depths and the Bedrock. Under the surface sit the practices that have settled in over time. Under those is the sediment, the theory of empiricism and lean thinking, and under that the bedrock, the values. In a deep lake a reflection means something, because there is something below that can respond. You stop, you look, and what you see on the surface connects to what is happening underneath: why the Sprint Goal is vague, why nobody feels able to say no.
 
