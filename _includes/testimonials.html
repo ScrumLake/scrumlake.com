@@ -1,6 +1,7 @@
 {% comment %}
   Shows Trustpilot testimonials from _data/testimonials.yml.
   Pass limit=N to show only the first N.
+  Optional photo field per entry: a small square WebP path (about 120 px). Entries without one look the same as before.
 {% endcomment %}
 {% assign testimonial_limit = include.limit | default: site.data.testimonials.size %}
 {% assign testimonial_offset = include.offset | default: 0 %}
@@ -14,8 +15,11 @@
                     <p class="mb-0">“{{ item.quote }}”</p>
                 </blockquote>
             </div>
-            <figcaption class="card-footer bg-transparent text-muted small">
+            <figcaption class="card-footer bg-transparent text-muted small testimonial-footer d-flex align-items-center">
+                {% if item.photo %}<img class="testimonial-photo rounded-circle mr-3" src="{{ item.photo }}" width="56" height="56" alt="{{ item.name }}" loading="lazy" decoding="async">{% endif %}
+                <span>
                 {% if item.profile_url %}<a href="{{ item.profile_url }}" rel="nofollow noopener">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}{% if item.place %}, {{ item.place }}{% endif %}.{% if item.role %} {{ item.role }}{% endif %}{% if item.date %} Review dated {{ item.date }}.{% endif %}
+                </span>
             </figcaption>
         </figure>
     </div>
