@@ -28,4 +28,4 @@ And the 300 lines? The Guide does not tell you to cut them. In our view a scroll
 
 **If a new colleague read your Product Backlog, would they find one seal or two?**
 
-*Next: the person who answers for the scroll, The map with no room for the sea.*
+*Next: the person who answers for the scroll, [The map with no room for the sea]({% post_url 2022-12-13-the-map-with-no-room-for-the-sea %}).*
