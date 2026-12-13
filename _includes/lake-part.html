@@ -9,7 +9,7 @@
         <dt>The lake picture</dt>
         <dd>{{ part.picture }}</dd>
         <dt>What the Scrum Guide says</dt>
-        <dd>{{ part.guide }}</dd>
+        <dd>{{ part.guide }}{% if part.guide_url %} <a href="{{ part.guide_url }}" target="_blank" rel="noopener">Read it in the Guide</a>{% endif %}</dd>
         {% if part.fits %}
         <dt>Why it fits</dt>
         <dd>{{ part.fits }}</dd>

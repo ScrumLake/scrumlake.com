@@ -24,12 +24,12 @@ groups:
   items: [developers, product-owner, scrum-master]
 - id: events
   name: Five events
-  note: the Sprint holds the other four
-  container: sprint
-  items: [sprint-planning, daily-scrum, sprint-review, sprint-retrospective]
+  note: the Sprint is the fifth, and holds the other four
+  items: [sprint-planning, daily-scrum, sprint-review, sprint-retrospective, sprint]
 - id: artefacts
   name: Three artefacts
   note: each with its commitment
+  heading_part: artefacts
   items: [product-backlog, sprint-backlog, increment]
 depths:
 - {id: surface-level-scrum, name: Surface Level Scrum, summary: The events happen and the words are right. From the surface it can look like a very good likeness.}
@@ -38,9 +38,19 @@ depths:
 - {id: the-depths, name: The Depths, summary: 'A breakdown per value, worked through just above the bedrock.'}
 - {id: bedrock, name: Bedrock, summary: The values. What everything else in the lake rests on.}
 sections:
-- {id: theory, name: 'The theory: sediment', summary: Settled on the bedrock over time., post: scrum-is-a-mirror}
-- {id: values, name: 'The values: bedrock, with trust as the oxygen', summary: The values sit on the bedrock. Trust runs through all of the water., post: values-as-bedrock}
-- {id: rules, name: The fish, summary: They swim through the whole lake., post: scrum-is-a-mirror}
+- {id: theory, name: Scrum theory, summary: 'Scrum theory settles on the bedrock in layers: transparency, then inspection, then adaptation. Empiricism and lean thinking sit across them.', post: scrum-is-a-mirror, layers: [transparency, inspection, adaptation]}
+- id: values
+  name: Scrum values
+  summary: Five values as bubbles on the bedrock. When they are embodied, trust comes to life out of them and runs through all of the water.
+  post: values-as-bedrock
+  image:
+    src: /images/lake/values-poster.webp
+    width: 1200
+    height: 561
+    alt: "The five Scrum values drawn around bubbles that carry transparency, inspection and adaptation: Courage as diving tanks and a snorkel, Commitment as a flag, Focus as a pickaxe, Openness as a cave and Respect as a globe"
+    caption: "The Scrum Values picture, shared under Creative Commons CC BY-SA, with the credit as drawn on the picture. The values are the Guide's."
+  order: [commitment, courage, focus, openness, respect]
+- {id: rules, name: What guides it together, summary: They swim through the whole lake., post: scrum-is-a-mirror}
 - {id: impediments-section, name: 'Impediments: the shark', summary: What gets in the way of the team's progress., post: ''}
 parts:
 - id: scrum-team
@@ -55,6 +65,7 @@ parts:
     alt: "The yellow submarine, the Scrum Team"
     original: "Scrum Team 3 Accountabilities/Scrum_Team.png"
   guide: One small team, typically ten or fewer, cross-functional and self-managing. No sub-teams, no hierarchy.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-team
   fits: One submarine, one crew, working under the surface together.
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
@@ -66,11 +77,13 @@ parts:
   picture: Wetsuit
   icon:
     src: /images/lake/parts/accountability.webp
-    width: 140
-    height: 160
-    alt: "The three divers of One Scrum Team, the three accountabilities"
-    original: "Three Accountabilities.png (id 1fnTF4ccirnLNaHJuaYMeAbAK_odnkBEf)"
+    width: 480
+    height: 429
+    wide: true
+    alt: "Three divers in a triangle: the Product Owner in green and the Developer in red on top, the Scrum Master in purple beneath"
+    original: "Scrum Lake three divers triangle.png (id 1I556fdWzTfSb9NXDdDUUSvEc1DpG9lkJ)"
   guide: 'The Guide names three accountabilities: Developers, Product Owner, Scrum Master.'
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-team
   fits: You wear it. You are not the suit.
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
@@ -87,6 +100,7 @@ parts:
     alt: "A diver in a red wetsuit, one of the Developers"
     original: "Scrum Team 3 Accountabilities/Developer.png"
   guide: Own the plan for the Sprint, hold to the Definition of Done, adapt the plan daily, hold each other accountable.
+  guide_url: https://scrumguides.org/scrum-guide.html#developers
   fits: The crew steers and does the work.
   posts: [wetsuits-and-one-yellow-submarine, the-octopus-that-steals-the-treasure]
   boxes:
@@ -103,6 +117,7 @@ parts:
     alt: "A diver in a green wetsuit, the Product Owner"
     original: "Scrum Team 3 Accountabilities/Product_Owner.png"
   guide: One person, not a committee. Maximises value and manages the Product Backlog. Others change the Backlog by convincing them.
+  guide_url: https://scrumguides.org/scrum-guide.html#product-owner
   fits: The keeper of the scroll.
   posts: [wetsuits-and-one-yellow-submarine, the-scroll-and-the-hippos]
   boxes:
@@ -119,6 +134,7 @@ parts:
     alt: "A diver in a purple wetsuit, the Scrum Master"
     original: "Scrum Team 3 Accountabilities/Scrum_Master.png"
   guide: Accountable for establishing Scrum as the Guide defines it, and for the team's effectiveness. Serves the team, the Product Owner and the organisation.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-master
   fits: This suit is worn for the others. It keeps the water clear enough for the crew to see.
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
@@ -135,6 +151,7 @@ parts:
     alt: "The ship under full sail, the Sprint"
     original: "5 events/Sprint.png"
   guide: A container of one month or less for all events. A new Sprint starts straight after the last.
+  guide_url: https://scrumguides.org/scrum-guide.html#the-sprint
   fits: The hull holds the events. The voyage is the time passing.
   posts: [dropping-anchor, the-octopus-that-steals-the-treasure]
   boxes:
@@ -152,6 +169,7 @@ parts:
     alt: "The ship raising its sails to leave port, Sprint Planning"
     original: "5 events/Sprint_Planning.png"
   guide: 'Three topics: why this Sprint is valuable, what can be done, how the work gets done. The whole team crafts the Sprint Goal.'
+  guide_url: https://scrumguides.org/scrum-guide.html#sprint-planning
   fits: You choose a destination and a route together before you leave.
   posts: [dropping-anchor, the-treasure-map]
   boxes:
@@ -168,6 +186,7 @@ parts:
     alt: "The helm of the ship, the Daily Scrum"
     original: "5 events/Daily_Scrum.png"
   guide: 15 minutes, same time and place, for the Developers. Inspects progress toward the Sprint Goal and adapts the Sprint Backlog.
+  guide_url: https://scrumguides.org/scrum-guide.html#daily-scrum
   fits: Whoever is at the wheel can turn it. It belongs to the people on the journey.
   posts: [the-daily-scrum-is-the-helm]
   boxes:
@@ -184,6 +203,7 @@ parts:
     alt: "The ship arriving back at port, the Sprint Review"
     original: "5 events/Sprint_Review.png"
   guide: A working session with stakeholders. The team should show only what is Done, which means it meets the Definition of Done, the Increment's commitment. Work that is not Done goes back to the Product Backlog. Inspects the outcome and what to do next. The Backlog may change.
+  guide_url: https://scrumguides.org/scrum-guide.html#sprint-review
   ours_note: In our view the team can still talk about what was not Done and what to do about it, because that is part of deciding what comes next. It just doesn't present that work as if it were finished.
   fits: You bring what is Done to the people who care and hear what it is worth.
   posts: [the-increment-nobody-had-seen]
@@ -201,11 +221,30 @@ parts:
     alt: "An anchor dropping on its rope, the Sprint Retrospective"
     original: "5 events/Sprint_Retrospective.png"
   guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. Best improvements can go into the next Sprint Backlog.
+  guide_url: https://scrumguides.org/scrum-guide.html#sprint-retrospective
   fits: A pause to look at the ship and the crew. If the anchor is not working, change the anchor.
   ours_note: A team without an anchor drifts. If your anchor is not working, change its size or kind, don't drop it. You can't force a team to change its anchor, only create the conditions, like a gardener.
   posts: [dropping-anchor, the-retro-that-changes-nothing]
   boxes:
   - [44.8, 23.29, 5.9, 11.38]
+- id: artefacts
+  name: Artefacts
+  section: framework
+  group: artefacts
+  picture: The scroll, the treasure map and the chest
+  icon:
+    src: /images/lake/parts/artefacts.webp
+    width: 800
+    height: 816
+    wide: true
+    alt: "The three Scrum artefacts, each with its commitment: Product Backlog with the Product Goal, Sprint Backlog with the Sprint Goal, Increment with the Definition of Done"
+    original: "ContainsACommitment.png (id 1CcxDkmIQX6JTxRxTwDaB_XQVbYHPGe7w), left half"
+  guide: The Guide names three artefacts, Product Backlog, Sprint Backlog and Increment. Each contains a commitment to it, the Product Goal, the Sprint Goal and the Definition of Done.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-artifacts
+  fits: Three things on the lake, and each one comes with a promise.
+  posts: [the-treasure-map]
+  boxes:
+  - [72.2, 7.6, 7.8, 4.8]
 - id: product-backlog
   name: Product Backlog
   section: framework
@@ -218,6 +257,7 @@ parts:
     alt: "A written scroll with a wax seal, the Product Backlog"
     original: "Drawings/Scroll.png"
   guide: An emergent, ordered list of what is needed to improve the product. The single source of work.
+  guide_url: https://scrumguides.org/scrum-guide.html#product-backlog
   fits: Rewritten as you learn. Never finished.
   posts: [the-scroll-and-the-hippos]
   boxes:
@@ -235,6 +275,7 @@ parts:
     alt: "A wax seal and signature, the Product Goal"
     original: "Drawings/Product Goal.png"
   guide: The long-term objective. It sits in the Product Backlog. One at a time.
+  guide_url: https://scrumguides.org/scrum-guide.html#product-backlog
   fits: The seal says what the scroll is for.
   posts: [the-scroll-and-the-hippos, the-flag-we-plant-together]
   boxes:
@@ -251,6 +292,7 @@ parts:
     alt: "A treasure map with an X on the island, the Sprint Backlog"
     original: "Drawings/Artifacts2.png"
   guide: Sprint Goal (why), chosen items (what), plan (how). A plan by and for the Developers.
+  guide_url: https://scrumguides.org/scrum-guide.html#sprint-backlog
   fits: The map is theirs and it can be redrawn.
   ours_note: Items pulled from the scroll onto the treasure map are islands of different shapes and types.
   posts: [the-treasure-map]
@@ -269,6 +311,7 @@ parts:
     alt: "A red X that marks the spot, the Sprint Goal"
     original: "Sprint_Goal.png (id 1ECTb31TdkLQgDazT4Wo3_WAqll7l1REr)"
   guide: One objective, crafted in Planning. Flexible in the exact work.
+  guide_url: https://scrumguides.org/scrum-guide.html#sprint-backlog
   fits: The X stays fixed while the route changes.
   posts: [the-treasure-map, the-flag-we-plant-together]
   boxes:
@@ -285,6 +328,7 @@ parts:
     alt: "A locked treasure chest, the Increment"
     original: "Drawings/ChestImage.png"
   guide: A usable step toward the Product Goal. Born the moment an item meets the Definition of Done. Several can arrive in one Sprint.
+  guide_url: https://scrumguides.org/scrum-guide.html#increment
   fits: The chest fills during the voyage, item by item.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure]
   boxes:
@@ -302,6 +346,7 @@ parts:
     alt: "A yellow padlock, the Definition of Done"
     original: "Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)"
   guide: The formal state an Increment must reach. Anything not Done returns to the Product Backlog.
+  guide_url: https://scrumguides.org/scrum-guide.html#increment
   fits: The lock and the key together are the Definition of Done, the standard and what meets it. A weak lock cannot be trusted to hold anything.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure, the-flag-we-plant-together]
   boxes:
@@ -317,15 +362,17 @@ parts:
     alt: "A soft grey scribble standing for glass, transparency"
     original: "Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)"
   guide: The work and the process are visible to those doing it and those receiving it.
+  guide_url: https://scrumguides.org/scrum-guide.html#transparency
   fits: Transparency is glass. It is either clear or it isn't.
   posts: [scrum-is-a-mirror]
   boxes:
   - [43.1, 59.2, 13.5, 5.16]
 - id: empiricism-and-lean
-  name: Empiricism and lean
+  name: Empiricism
   section: theory
   picture: Sediment
   guide: Scrum is founded on empiricism and lean thinking. Empiricism rests on three pillars, transparency, inspection and adaptation. Lean thinking is the other side, and it cuts waste.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-theory
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
   posts: [scrum-is-a-mirror, digging-the-hole-deeper]
   boxes:
@@ -341,6 +388,7 @@ parts:
     alt: "A diving mask for looking down through the water, inspection"
     original: "Drawings/Mask.png"
   guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
+  guide_url: https://scrumguides.org/scrum-guide.html#inspection
   fits: Goggles only help if the values are worn, not just carried.
   posts: [scrum-is-a-mirror]
   boxes:
@@ -357,6 +405,7 @@ parts:
     alt: "A diver's hand wearing a diving watch, adaptation"
     original: "Adaption.png (id 1ZMXlJvmhFdS8nD3y9rT5VvfuZEH6ftSz)"
   guide: Adjust as soon as you learn. Inspection without adaptation is pointless.
+  guide_url: https://scrumguides.org/scrum-guide.html#adaptation
   fits: Seeing the problem is no use unless you act on it in time.
   posts: [scrum-is-a-mirror, the-daily-scrum-is-the-helm]
   boxes:
@@ -373,6 +422,7 @@ parts:
     alt: "The bedrock of the lake with the five values carved into it, the five values"
     original: "repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)"
   guide: Commitment, Focus, Openness, Respect, Courage.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: What everything rests on. A value that is not lived is a hole.
   posts: [values-as-bedrock, courage-is-like-what, digging-the-hole-deeper]
 - id: commitment
@@ -386,11 +436,29 @@ parts:
     alt: "A Scrum Lake flag on a pole, commitment"
     original: "5 values/Commitment.png"
   guide: The team commits to its goals and to supporting each other. Each artefact also has a commitment. The Product Backlog has the Product Goal, the Sprint Backlog has the Sprint Goal and the Increment has the Definition of Done.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Planted together, not handed down. The flag means the value only.
   ours_note: The flag is too big to plant alone, so you commit to each other, to the Product Goal and to the Sprint Goal, and you hold to the Definition of Done together. The seal, the X and the lock are the three artefact commitments.
   posts: [values-as-bedrock, the-flag-we-plant-together]
   boxes:
   - [8.15, 61.16, 13.95, 18.58]
+- id: courage
+  name: Courage
+  section: values
+  picture: Diving kit, starting with a snorkel
+  icon:
+    src: /images/lake/parts/courage.webp
+    width: 136
+    height: 160
+    alt: "Diving tanks and a snorkel, courage"
+    original: "5 values/Courage.png"
+  guide: Courage is one of the five Scrum values. The Scrum Team has the courage to do the right thing and to work on tough problems.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
+  fits: Nobody starts with a full set of gear.
+  ours_note: Start with a snorkel and move to sturdier gear as confidence grows. Courage grows with community, so you dive deeper with people who support you.
+  posts: [courage-is-the-diving-equipment]
+  boxes:
+  - [19.65, 80.27, 14.95, 15.91]
 - id: focus
   name: Focus
   section: values
@@ -402,6 +470,7 @@ parts:
     alt: "A pickaxe, focus"
     original: "5 values/Focus.png"
   guide: Primary focus is the Sprint's work and the team's goals.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Sharpened to a point. Focus means saying no.
   posts: [values-as-bedrock]
   boxes:
@@ -417,6 +486,7 @@ parts:
     alt: "The mouth of a cave opening onto the lake, openness"
     original: "5 values/Openness.png"
   guide: Openness is one of the five Scrum values. The Scrum Team and its stakeholders are open about the work and the challenges.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: A cave is low transparency. Shadows on the wall are agile theatre.
   ours_note: The cave has teeth. It is a boundary, so know your own edge as well as being willing to leave the cave and be open to people who disagree.
   posts: [values-as-bedrock]
@@ -433,26 +503,11 @@ parts:
     alt: "The world, respect"
     original: "5 values/Respect.png"
   guide: People are respected as capable, independent people.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: You see others as capable, and are seen that way.
   posts: [values-as-bedrock]
   boxes:
   - [63.4, 78.49, 17.6, 15.73]
-- id: courage
-  name: Courage
-  section: values
-  picture: Diving kit, starting with a snorkel
-  icon:
-    src: /images/lake/parts/courage.webp
-    width: 136
-    height: 160
-    alt: "Diving tanks and a snorkel, courage"
-    original: "5 values/Courage.png"
-  guide: Courage is one of the five Scrum values. The Scrum Team has the courage to do the right thing and to work on tough problems.
-  fits: Nobody starts with a full set of gear.
-  ours_note: Start with a snorkel and move to sturdier gear as confidence grows. Courage grows with community, so you dive deeper with people who support you.
-  posts: [courage-is-the-diving-equipment]
-  boxes:
-  - [19.65, 80.27, 14.95, 15.91]
 - id: trust
   name: Trust
   section: values
@@ -464,6 +519,7 @@ parts:
     alt: "Rising oxygen bubbles, trust"
     original: "other/Trust.png"
   guide: The Guide says that when the values are embodied, the pillars come to life, building trust.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Without it the team gasps. Not a sixth value.
   posts: [values-as-bedrock, digging-the-hole-deeper]
   boxes:
@@ -480,6 +536,7 @@ parts:
     alt: "Green water plants growing from the lakebed"
     original: "other/grows.png"
   guide: The Guide says that when the values are embodied, the pillars of transparency, inspection and adaptation come to life.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: The plants on the lakebed are our picture of it.
   posts: [values-as-bedrock]
   boxes:
@@ -497,6 +554,7 @@ parts:
     alt: "A small orange fish, the rules of Scrum"
     original: "other/Rule.png"
   guide: The Guide says the rules guide the relationships and interactions, and that leaving parts out covers up problems.
+  guide_url: https://scrumguides.org/scrum-guide.html#purpose-of-the-scrum-guide
   fits: They swim across the whole of Scrum.
   posts: [scrum-is-a-mirror, digging-the-hole-deeper]
   boxes:
@@ -511,4 +569,5 @@ parts:
     height: 125
     alt: "A shark, the impediments"
   guide: The Scrum Master is accountable for "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-master
   ours_note: The Scrum Master creates the conditions where impediments surface and are dealt with, at any point in the Sprint. The Daily Scrum is the regular time the Developers identify them. An impediment is resolved, or the team steers clear of it.

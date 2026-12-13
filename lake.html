@@ -59,7 +59,10 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
   </div>
 
   <section class="row lake-framework mb-3" aria-labelledby="framework-title">
-    <h2 class="sr-only" id="framework-title">The Scrum framework: three accountabilities, five events and three artefacts</h2>
+    <div class="col-12">
+      <h2 class="h3" id="framework-title">Practices</h2>
+      <p class="mb-2">What the team does and makes together: three accountabilities, five events and three artefacts, each artefact with its commitment. <a href="https://scrumguides.org/scrum-guide.html" target="_blank" rel="noopener">Read the 2020 Scrum Guide</a>.</p>
+    </div>
     {% for g in m.groups %}
     <div class="col-md-4 mb-3">
       <div class="card h-100 lake-group">
@@ -81,7 +84,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
     <div class="col-12 lake-list">
 
       <section class="lake-section" id="framework" aria-labelledby="framework-list-title">
-        <h2 class="featurette-heading mt-4" id="framework-list-title">The Scrum framework</h2>
+        <h2 class="featurette-heading mt-4" id="framework-list-title">Practices, part by part</h2>
         {% for g in m.groups %}
         <h3 class="h4 mt-3">{{ g.name }}</h3>
         {% assign gparts = P | where: "group", g.id %}
@@ -94,20 +97,26 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         {% endfor %}
       </section>
 
-      <section class="lake-section" id="depth-levels" aria-labelledby="depth-levels-title">
-        <h2 class="featurette-heading mt-4" id="depth-levels-title">How deep does your Scrum go? <span class="badge badge-warning lake-tag">Ours</span></h2>
-        <p>The depth levels, surface to bedrock, are our own idea, not in the Scrum Guide.{% assign mp = site.posts | where: "slug", "scrum-is-a-mirror" | first %}{% if mp %} Read more in <a href="{{ mp.url }}">{{ mp.title }}</a>.{% endif %}</p>
-        <dl class="lake-depths">
-          {% for d in m.depths %}
-          <div class="lake-depth" id="{{ d.id }}"><dt>{{ d.name }}</dt><dd>{{ d.summary }}</dd></div>
-          {% endfor %}
-        </dl>
-      </section>
-
       {% for s in m.sections %}
       <section class="lake-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title">
         <h2 class="featurette-heading mt-4" id="{{ s.id }}-title">{{ s.name }}</h2>
         <p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if sp %} Read more in <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>
+        {% if s.layers %}
+        <ol class="lake-layers" aria-label="The sediment layers, top to bottom">
+          {% for id in s.layers %}{% assign ly = P | where: "id", id | first %}<li class="lake-layer lake-layer-{{ forloop.index }}"><a href="#{{ ly.id }}" class="lake-link" data-part="{{ ly.id }}">{{ ly.name }}</a></li>{% endfor %}
+        </ol>
+        {% endif %}
+        {% if s.image %}
+        <figure class="lake-section-figure">
+          <img class="img-fluid" src="{{ s.image.src }}" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="{{ s.image.alt }}" loading="lazy" decoding="async">
+          <figcaption class="small text-muted mt-1">{{ s.image.caption }}</figcaption>
+        </figure>
+        {% endif %}
+        {% if s.order %}
+        <ul class="lake-bubbles list-inline" aria-label="The five values">
+          {% for id in s.order %}{% assign bv = P | where: "id", id | first %}<li class="list-inline-item"><a href="#{{ bv.id }}" class="lake-link lake-bubble" data-part="{{ bv.id }}">{{ bv.name }}</a></li>{% endfor %}
+        </ul>
+        {% endif %}
         {% assign sparts = P | where: "section", s.id %}
         <details class="lake-more">
           <summary>Show the {{ sparts.size }} {% if sparts.size == 1 %}part{% else %}parts{% endif %}</summary>
@@ -117,6 +126,16 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         </details>
       </section>
       {% endfor %}
+
+      <section class="lake-section" id="depth-levels" aria-labelledby="depth-levels-title">
+        <h2 class="featurette-heading mt-4" id="depth-levels-title">How deep does your Scrum go? <span class="badge badge-warning lake-tag">Ours</span></h2>
+        <p>The depth levels, surface to bedrock, are our own idea, not in the Scrum Guide.{% assign mp = site.posts | where: "slug", "scrum-is-a-mirror" | first %}{% if mp %} Read more in <a href="{{ mp.url }}">{{ mp.title }}</a>.{% endif %}</p>
+        <dl class="lake-depths">
+          {% for d in m.depths %}
+          <div class="lake-depth" id="{{ d.id }}"><dt>{{ d.name }}</dt><dd>{{ d.summary }}</dd></div>
+          {% endfor %}
+        </dl>
+      </section>
 
       <p class="small"><a href="#lake-figure">Back to the picture</a></p>
 
