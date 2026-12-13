@@ -30,4 +30,4 @@ So show only what is Done. Spend the time on what has changed in the world and w
 
 **When did your Product Owner last see something Done before the Sprint Review?**
 
-*Next: what steals the value from the chest, The octopus that steals the treasure.*
+*Next: what steals the value from the chest, [The octopus that steals the treasure]({% post_url 2020-11-28-the-octopus-that-steals-the-treasure %}).*
