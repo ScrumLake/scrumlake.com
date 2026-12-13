@@ -118,7 +118,7 @@ parts:
     height: 133
     alt: "A diver in a purple wetsuit, the Scrum Master"
     original: "Scrum Team 3 Accountabilities/Scrum_Master.png"
-  guide: Accountable for Scrum being understood and for the team's effectiveness. Serves the team, the Product Owner and the organisation.
+  guide: Accountable for establishing Scrum as the Guide defines it, and for the team's effectiveness. Serves the team, the Product Owner and the organisation.
   fits: This suit is worn for the others. It keeps the water clear enough for the crew to see.
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
@@ -183,9 +183,10 @@ parts:
     height: 160
     alt: "The ship arriving back at port, the Sprint Review"
     original: "5 events/Sprint_Review.png"
-  guide: A working session with stakeholders. Only work that meets the Definition of Done can be shown. Inspects the outcome and what to do next. The Backlog may change.
+  guide: A working session with stakeholders. The team should show only what is Done, which means it meets the Definition of Done, the Increment's commitment. Work that is not Done goes back to the Product Backlog. Inspects the outcome and what to do next. The Backlog may change.
+  ours_note: In our view the team can still talk about what was not Done and what to do about it, because that is part of deciding what comes next. It just doesn't present that work as if it were finished.
   fits: You bring what is Done to the people who care and hear what it is worth.
-  posts: [dropping-anchor, the-increment-nobody-had-seen]
+  posts: [the-increment-nobody-had-seen]
   boxes:
   - [58.3, 27.38, 8.4, 18.84]
 - id: sprint-retrospective
@@ -372,7 +373,7 @@ parts:
     alt: "The bedrock of the lake with the five values carved into it, the five values"
     original: "repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)"
   guide: Commitment, Focus, Openness, Respect, Courage.
-  fits: What everything rests on. A worn value is a hole.
+  fits: What everything rests on. A value that is not lived is a hole.
   posts: [values-as-bedrock]
 - id: commitment
   name: Commitment
@@ -462,7 +463,7 @@ parts:
     height: 141
     alt: "Rising oxygen bubbles, trust"
     original: "other/Trust.png"
-  guide: The Guide says living the values makes the pillars come alive, building trust.
+  guide: The Guide says that when the values are embodied, the pillars come to life, building trust.
   fits: Without it the team gasps. Not a sixth value.
   posts: [values-as-bedrock]
   boxes:
@@ -478,7 +479,7 @@ parts:
     height: 160
     alt: "Green water plants growing from the lakebed"
     original: "other/grows.png"
-  guide: The Guide says that when the values are lived, the pillars of transparency, inspection and adaptation come to life.
+  guide: The Guide says that when the values are embodied, the pillars of transparency, inspection and adaptation come to life.
   fits: The plants on the lakebed are our picture of it.
   posts: [values-as-bedrock]
   boxes:

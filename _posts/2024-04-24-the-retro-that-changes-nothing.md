@@ -5,7 +5,7 @@ date: 2024-04-24 12:00:00 +0000
 title: "Stories from the lake: the retro that changes nothing"
 description: A team that will inspect but not adapt, because the organisation never backed the last change. What the lake says, and what people in the workshops suggested.
 source: "From the Scrum Lake workshops, run since 2020."
-image: /images/blog/retro-anchor.webp
+image: /images/blog/anchor.webp
 image_width: 416
 image_height: 398
 image_alt: "A ship’s anchor on its rope, the Scrum Lake picture of the Retrospective."

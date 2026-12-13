@@ -6,10 +6,11 @@ title: "Scrum is a mirror: how deep does your Scrum go?"
 description: "Scrum doesn't fix anything. It shows you things. A mirror gives you the surface, and depth is what makes the reflection mean something."
 source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/mirror-depth.webp
-image_width: 800
-image_height: 372
-image_alt: "Under the surface of Scrum Lake: the submarine, divers, ships, the helm, the treasure map and chest."
+image_width: 1200
+image_height: 1230
+image_alt: "The Scrum Lake canvas: the lake from Surface Level Scrum down through Shallow Scrum, Deeper Scrum and The Depths to the bedrock of the five values."
 seo_title: "Scrum is a mirror: how deep does your Scrum go? | Scrum Lake"
+image_large: true
 share_image: /images/blog/share-mirror-depth.jpg
 next_in_text: true
 show_day: true

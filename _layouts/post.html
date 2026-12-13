@@ -13,7 +13,7 @@ layout: default
       <p class="text-muted">Session: {% if page.show_day %}{{ page.date | date: "%-d %B %Y" }}{% else %}{{ page.date | date: "%B %Y" }}{% endif %}{% if page.author %} · {{ page.author }}{% endif %}</p>
 
       {% if page.image %}
-      <img src="{{ page.image }}" alt="{{ page.image_alt | escape }}" class="img-fluid blog-post-image mb-4" width="{{ page.image_width }}" height="{{ page.image_height }}">
+      <img src="{{ page.image }}" alt="{{ page.image_alt | escape }}" class="img-fluid blog-post-image{% if page.image_large %} blog-post-image-large{% endif %} mb-4" width="{{ page.image_width }}" height="{{ page.image_height }}">
       {% endif %}
 
       {% if page.source %}

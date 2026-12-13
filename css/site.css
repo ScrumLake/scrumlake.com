@@ -216,6 +216,13 @@ main .blog-card .card-title a:focus {
   margin: 0 auto;
 }
 
+/* Pictures with labels to read (set image_large: true on the post) use the full text width. */
+.blog-post-image.blog-post-image-large {
+  max-height: none;
+  width: 100%;
+  height: auto;
+}
+
 .hero-actions .btn {
   margin-right: 0.5rem;
 }
