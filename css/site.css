@@ -461,13 +461,9 @@ code {
 .testimonial-footer{min-height:5rem}
 .testimonial-photo{flex:0 0 56px;width:56px;height:56px;object-fit:cover}
 
-/* Scrum theory as sediment layers, and the values as bubbles */
-.lake-layers { list-style: none; padding: 0; margin: 0 0 1rem; max-width: 36rem; }
-.lake-layer { padding: 0.6rem 1rem; text-align: center; font-weight: 600; border-bottom: 2px solid rgba(255,255,255,0.7); }
-.lake-layer a { color: #3b2a1a; }
-.lake-layer-1 { background: #e7d9bd; }
-.lake-layer-2 { background: #d6c19a; }
-.lake-layer-3 { background: #c2a878; }
+/* The values as bubbles */
 .lake-section-figure { margin: 0 0 1rem; max-width: 960px; }
+.lake-section-figure img[width="1000"] { display: block; margin: 0 auto; max-width: 560px; width: 100%; height: auto; }
+.lake-section-figure img[width="1000"] + figcaption { text-align: center; }
 .lake-bubbles { margin-bottom: 1rem; }
 .lake-bubble { display: inline-block; padding: 0.35rem 0.9rem; border-radius: 999px; background: #dcebfd; border: 1px solid #9bbbe6; color: #1a3d6e; }

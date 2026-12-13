@@ -88,6 +88,11 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         {% for g in m.groups %}
         <h3 class="h4 mt-3">{{ g.name }}</h3>
         {% assign gparts = P | where: "group", g.id %}
+        {% if g.heading_part %}
+        {% assign overview = P | where: "id", g.heading_part | first %}
+        <div class="row mt-3">{% include lake-part.html part=overview %}</div>
+        {% assign gparts = gparts | where_exp: "x", "x.id != g.heading_part" %}
+        {% endif %}
         <details class="lake-more">
           <summary>Show the {{ gparts.size }} {% if gparts.size == 1 %}part{% else %}parts{% endif %}</summary>
           <div class="row mt-3">
@@ -99,13 +104,8 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
 
       {% for s in m.sections %}
       <section class="lake-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title">
-        <h2 class="featurette-heading mt-4" id="{{ s.id }}-title">{{ s.name }}</h2>
-        <p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if sp %} Read more in <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>
-        {% if s.layers %}
-        <ol class="lake-layers" aria-label="The sediment layers, top to bottom">
-          {% for id in s.layers %}{% assign ly = P | where: "id", id | first %}<li class="lake-layer lake-layer-{{ forloop.index }}"><a href="#{{ ly.id }}" class="lake-link" data-part="{{ ly.id }}">{{ ly.name }}</a></li>{% endfor %}
-        </ol>
-        {% endif %}
+        <h2 class="featurette-heading mt-4" id="{{ s.id }}-title">{{ s.name }}{% if s.ours %} <span class="badge badge-warning lake-tag">Ours</span>{% endif %}</h2>
+        {% if s.summary %}<p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if sp %} Read more in <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>{% endif %}
         {% if s.image %}
         <figure class="lake-section-figure">
           <img class="img-fluid" src="{{ s.image.src }}" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="{{ s.image.alt }}" loading="lazy" decoding="async">
@@ -118,12 +118,18 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         </ul>
         {% endif %}
         {% assign sparts = P | where: "section", s.id %}
+        {% if s.show_parts %}
+        <div class="row mt-3">
+          {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
+        </div>
+        {% else %}
         <details class="lake-more">
           <summary>Show the {{ sparts.size }} {% if sparts.size == 1 %}part{% else %}parts{% endif %}</summary>
           <div class="row mt-3">
             {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
           </div>
         </details>
+        {% endif %}
       </section>
       {% endfor %}
 

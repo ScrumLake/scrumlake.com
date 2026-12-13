@@ -40,20 +40,18 @@ depths:
 - {id: the-depths, name: The Depths, summary: 'A breakdown per value, worked through just above the bedrock.'}
 - {id: bedrock, name: Bedrock, summary: The values. What everything else in the lake rests on.}
 sections:
-- {id: theory, name: Scrum theory, summary: 'Scrum theory settles on the bedrock in layers: transparency, then inspection, then adaptation. Empiricism and lean thinking sit across them.', post: scrum-is-a-mirror, layers: [transparency, inspection, adaptation]}
+- {id: theory, name: Scrum theory, show_parts: true}
 - id: values
   name: Scrum values
-  summary: Five values as bubbles on the bedrock. When they are embodied, trust comes to life out of them and runs through all of the water.
-  post: values-as-bedrock
+  show_parts: true
   image:
     src: /images/lake/values-poster.webp
-    width: 1200
-    height: 561
+    width: 1000
+    height: 1000
     alt: "The five Scrum values drawn around bubbles that carry transparency, inspection and adaptation: Courage as diving tanks and a snorkel, Commitment as a flag, Focus as a pickaxe, Openness as a cave and Respect as a globe"
     caption: "The Scrum Values picture, shared under Creative Commons CC BY-SA, with the credit as drawn on the picture. The values are the Guide's."
   order: [commitment, courage, focus, openness, respect]
-- {id: rules, name: What guides it together, summary: They swim through the whole lake., post: scrum-is-a-mirror}
-- {id: impediments-section, name: 'Impediments: the shark', summary: What gets in the way of the team's progress., post: ''}
+- {id: other-elements, name: Other elements, ours: true}
 parts:
 - id: scrum-team
   name: Scrum Team
@@ -369,6 +367,16 @@ parts:
   posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure, the-flag-we-plant-together]
   boxes:
   - [89.6, 50.22, 2.6, 5.16]
+- id: empiricism-and-lean
+  name: Empiricism
+  section: theory
+  picture: Sediment
+  guide: Scrum is founded on empiricism and lean thinking. Empiricism rests on three pillars, transparency, inspection and adaptation. Lean thinking is the other side, and it cuts waste.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-theory
+  fits: Settles over time on the bedrock. Used as a command, it stays shallow.
+  posts: [scrum-is-a-mirror, digging-the-hole-deeper]
+  boxes:
+  - [36.65, 66.04, 29.95, 5.24]
 - id: transparency
   name: Transparency
   section: theory
@@ -385,16 +393,6 @@ parts:
   posts: [scrum-is-a-mirror]
   boxes:
   - [43.1, 59.2, 13.5, 5.16]
-- id: empiricism-and-lean
-  name: Empiricism
-  section: theory
-  picture: Sediment
-  guide: Scrum is founded on empiricism and lean thinking. Empiricism rests on three pillars, transparency, inspection and adaptation. Lean thinking is the other side, and it cuts waste.
-  guide_url: https://scrumguides.org/scrum-guide.html#scrum-theory
-  fits: Settles over time on the bedrock. Used as a command, it stays shallow.
-  posts: [scrum-is-a-mirror, digging-the-hole-deeper]
-  boxes:
-  - [36.65, 66.04, 29.95, 5.24]
 - id: inspection
   name: Inspection
   section: theory
@@ -528,7 +526,7 @@ parts:
   - [63.4, 78.49, 17.6, 15.73]
 - id: trust
   name: Trust
-  section: values
+  section: other-elements
   picture: Oxygen
   icon:
     src: /images/lake/parts/trust.webp
@@ -545,7 +543,7 @@ parts:
   - [1.15, 86.49, 8.7, 6.84]
 - id: growth
   name: Coming to life
-  section: values
+  section: other-elements
   picture: The plants on the lakebed
   icon:
     src: /images/lake/parts/growth.webp
@@ -563,7 +561,7 @@ parts:
   - [60.03, 52.78, 1.95, 5.32]
 - id: rules-of-scrum
   name: Rules of Scrum
-  section: rules
+  section: other-elements
   picture: The fish
   icon:
     src: /images/lake/parts/rules-of-scrum.webp
@@ -579,7 +577,7 @@ parts:
   - [68.5, 42.67, 8.85, 11.02]
 - id: impediments
   name: Impediments
-  section: impediments-section
+  section: other-elements
   picture: The shark
   icon:
     src: /images/impediment.png
