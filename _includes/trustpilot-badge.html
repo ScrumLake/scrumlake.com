@@ -12,3 +12,4 @@
     </span>
     <span class="trustpilot-badge__text"><strong>{{ tp.label }}</strong> {{ tp.score }}/5 from {{ tp.reviews }} reviews on Trustpilot</span>
 </a>
+{% if tp.last_checked %}<div class="small text-muted">Checked {{ tp.last_checked | date: "%-d %B %Y" }}</div>{% endif %}

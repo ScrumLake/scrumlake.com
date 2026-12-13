@@ -19,13 +19,13 @@ next_in_text: true
 
 The Scrum Guide describes the Scrum Team as one small unit. It has one Scrum Master, one Product Owner and Developers, typically ten or fewer people. Inside the team there are no sub-teams and no hierarchy.
 
-In Scrum Lake, that team is a yellow submarine. One boat, one crew, exploring together.
+In Scrum Lake, that team is a yellow submarine. One submarine, one crew, exploring together.
 
 The Guide gives the team three accountabilities: the Developers, the Product Owner and the Scrum Master. In the lake they are wetsuits, the diving suits people wear inside the submarine. That picture matters because of the verb. You wear an accountability. You are not the suit. People can swap suits as the team learns. The Guide still says one Product Owner and one Scrum Master, so each of those suits has a single wearer at any time.
 
 When the accountabilities get muddled, the water turns rough. One story comes up in different forms in the workshops. A technical lead who knows the roadmap well pre-plans the Sprint. The Product Owner signs it off, and the Sprint Goal turns out to be every item added together. Nobody did anything wrong. The lead is trying to help.
 
-But the Guide says the Developers create the plan for the Sprint, and that they are self-managing: they decide who does what, when and how. A lead who plans for them has quietly added a rung to a team that has none. The Developers' suit has been taken off the crew and put on one person. And where is the Scrum Master suit? Its job is to serve: to coach the team, to help the Product Owner and to work on the organisation around them. In this story nobody is wearing it.
+But the Guide says the Developers create the plan for the Sprint, and that no one else tells them how to turn backlog items into an Increment. The whole Scrum Team is self-managing. A lead who plans for them has quietly added a rung to a team that has none. The Developers' suit has been taken off the crew and put on one person. And where is the Scrum Master suit? Its job is to serve: to coach the team, to help the Product Owner and to work on the organisation around them. In this story nobody is wearing it.
 
 When I ask people why accountabilities get blurred like this, the answers are very human. Perhaps they were new to Scrum. Perhaps nobody saw the point of them. Perhaps people wanted control, or were happy as they were. None of those are bad people. They are people in a small boat with big egos, which is a hard thing to steer.
 

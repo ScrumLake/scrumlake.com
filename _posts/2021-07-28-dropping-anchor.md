@@ -20,7 +20,7 @@ The Scrum Guide calls the Sprint a container for all the other events. In Scrum 
 
 The port matters too. The Guide says the Scrum Team presents the results of its work to key stakeholders, and it calls the Review a working session, not only a presentation. Only work that meets the Definition of Done can be shown. Anything else stays on the ship and goes back to the Product Backlog. What the team hears on the quay can change the Product Backlog. If the people who care aren't there, the crew learns that the voyage doesn't count.
 
-I like the anchor. The Guide says the Retrospective concludes the Sprint, and a new Sprint starts straight after. So the anchor is a short stop in the harbour. The crew looks at what the voyage did to the ship and to them, and then they sail again.
+I like the anchor. The Guide says the Retrospective concludes the Sprint, and a new Sprint starts straight after. So the anchor is the last thing the crew does on this voyage, not a rest between two. The crew looks at what the voyage did to the ship and to them, and then they sail again.
 
 Here is the line I find myself saying most. If the anchor isn't working, change the anchor. Don't throw it away. A team has a poor retro or two and decides retros are pointless, which is rather like a crew deciding anchors are the problem. Try a different one. A new format, a smaller question, another place to sit, someone else asking the questions.
 

@@ -55,7 +55,7 @@ parts:
     alt: "The yellow submarine, the Scrum Team"
     original: "Scrum Team 3 Accountabilities/Scrum_Team.png"
   guide: One small team, typically ten or fewer, cross-functional and self-managing. No sub-teams, no hierarchy.
-  fits: One boat, one crew, working under the surface together.
+  fits: One submarine, one crew, working under the surface together.
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
   - [10.6, 17.07, 14.3, 19.2]
@@ -119,6 +119,7 @@ parts:
     alt: "A diver in a purple wetsuit, the Scrum Master"
     original: "Scrum Team 3 Accountabilities/Scrum_Master.png"
   guide: Accountable for Scrum being understood and for the team's effectiveness. Serves the team, the Product Owner and the organisation.
+  fits: This suit is worn for the others. It keeps the water clear enough for the crew to see.
   posts: [wetsuits-and-one-yellow-submarine]
   boxes:
   - [10.8, 37.6, 7.2, 11.02]
@@ -385,7 +386,7 @@ parts:
     original: "5 values/Commitment.png"
   guide: The team commits to its goals and to supporting each other. Each artefact also has a commitment. The Product Backlog has the Product Goal, the Sprint Backlog has the Sprint Goal and the Increment has the Definition of Done.
   fits: Planted together, not handed down. The flag means the value only.
-  ours_note: The flag is too big to plant alone, so you commit to the Scrum Team and to the three goals together. The seal, the X and the lock are the three artefact commitments.
+  ours_note: The flag is too big to plant alone, so you commit to each other, to the Product Goal and to the Sprint Goal, and you hold to the Definition of Done together. The seal, the X and the lock are the three artefact commitments.
   posts: [values-as-bedrock]
   boxes:
   - [8.15, 61.16, 13.95, 18.58]
@@ -468,17 +469,17 @@ parts:
   - [88.9, 82.49, 10.45, 9.24]
   - [1.15, 86.49, 8.7, 6.84]
 - id: growth
-  name: Growth
+  name: Coming to life
   section: values
   picture: The plants on the lakebed
   icon:
     src: /images/lake/parts/growth.webp
     width: 93
     height: 160
-    alt: "Green water plants growing from the lakebed, growth"
+    alt: "Green water plants growing from the lakebed"
     original: "other/grows.png"
   guide: The Guide says that when the values are lived, the pillars of transparency, inspection and adaptation come to life.
-  fits: The plants on the lakebed are how the picture shows it.
+  fits: The plants on the lakebed are our picture of it.
   posts: [values-as-bedrock]
   boxes:
   - [16.67, 52.78, 1.82, 5.32]
@@ -503,5 +504,10 @@ parts:
   name: Impediments
   section: impediments-section
   picture: The shark
+  icon:
+    src: /images/impediment.png
+    width: 192
+    height: 125
+    alt: "A shark, the impediments"
   guide: The Scrum Master is accountable for "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
   ours_note: The Scrum Master creates the conditions where impediments surface and are dealt with, at any point in the Sprint. The Daily Scrum is the regular time the Developers identify them. An impediment is resolved, or the team steers clear of it.

@@ -25,7 +25,7 @@ Each value has its own picture in the lake.
 - **Commitment** is a big flag you plant together. It isn't doing what you're told. The Guide says the team commits to its goals and to supporting each other.
 - **Focus** is a pickaxe, sharpened to a point. The Guide puts the team's primary focus on the work of the Sprint. In practice that means saying no. The first thing Scrum usually shows a team is that it is doing too many things at once.
 - **Openness** is leaving your cave. The Guide asks the team and its stakeholders to be open about the work and the challenges. Shadows on the cave wall are agile theatre. Openness includes being open to people who disagree or prefer the old ways.
-- **Respect** is the world around you. The Guide says team members respect each other as capable, independent people, and are respected as such by the people they work with. That covers other people's views, the game you're playing and yourself.
+- **Respect** is the world around you. The Guide says team members respect each other as capable, independent people, and are respected as such by the people they work with. I read that as covering other people's views, the game you're playing and yourself.
 - **Courage** is the diving equipment. You can start with a snorkel. There is a whole post on that, [Courage is the diving equipment](https://scrumlake.com/2021/02/06/courage-is-the-diving-equipment).
 
 Underneath all five sits trust, the oxygen. The Guide says that when the values are embodied, the pillars of transparency, inspection and adaptation come to life, building trust. Without it a team is gasping. Trust is not a sixth value. It is what the five build.
@@ -36,4 +36,4 @@ You don't need a workshop to try this. Pick one value for your next Sprint and w
 
 **Which of the five is thinnest on your team this month?**
 
-*Next: the people in the boat, [Wetsuits and one yellow submarine]({% post_url 2021-10-26-wetsuits-and-one-yellow-submarine %}).*
+*Next: the crew in the submarine, [Wetsuits and one yellow submarine]({% post_url 2021-10-26-wetsuits-and-one-yellow-submarine %}).*
