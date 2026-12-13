@@ -1,6 +1,9 @@
 <aside class="enquiry-strip my-5 p-3 rounded" style="background-color: #e3f2fd;" aria-label="Join a Scrum Lake workshop">
   <div class="d-md-flex align-items-center justify-content-between">
     <p class="mb-2 mb-md-0 mr-md-3"><strong>{{ include.line | default: page.workshop_prompt | default: "Recognise this? Bring it to a workshop." }}</strong></p>
-    <a class="btn btn-primary" href="{{ include.href | default: '/book' }}">{{ include.button | default: "See how to join" }}</a>
+    <div class="text-md-right">
+      <a class="btn btn-primary" href="{{ include.href | default: '/book' }}">{{ include.button | default: "See how to join" }}</a>
+      {% assign strip_href = include.href | default: '/book' %}{% unless strip_href == '/team' %}<div class="small mt-1">Bringing a team? <a href="/team">See the private workshop</a>.</div>{% endunless %}
+    </div>
   </div>
 </aside>
