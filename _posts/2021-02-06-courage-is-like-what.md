@@ -32,4 +32,4 @@ The questions also move the conversation from "what the Guide says" to "what wou
 
 **Finish the sentence: courage on your team is like what?**
 
-*Next: when the values are not embodied, Digging the hole deeper.*
+*Next: when the values are not embodied, [Digging the hole deeper]({% post_url 2022-01-20-digging-the-hole-deeper %}).*

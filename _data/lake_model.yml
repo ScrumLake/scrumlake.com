@@ -327,7 +327,7 @@ parts:
   picture: Sediment
   guide: Scrum is founded on empiricism and lean thinking. Empiricism rests on three pillars, transparency, inspection and adaptation. Lean thinking is the other side, and it cuts waste.
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
-  posts: [scrum-is-a-mirror]
+  posts: [scrum-is-a-mirror, digging-the-hole-deeper]
   boxes:
   - [36.65, 66.04, 29.95, 5.24]
 - id: inspection
@@ -374,7 +374,7 @@ parts:
     original: "repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)"
   guide: Commitment, Focus, Openness, Respect, Courage.
   fits: What everything rests on. A value that is not lived is a hole.
-  posts: [values-as-bedrock, courage-is-like-what]
+  posts: [values-as-bedrock, courage-is-like-what, digging-the-hole-deeper]
 - id: commitment
   name: Commitment
   section: values
@@ -465,7 +465,7 @@ parts:
     original: "other/Trust.png"
   guide: The Guide says that when the values are embodied, the pillars come to life, building trust.
   fits: Without it the team gasps. Not a sixth value.
-  posts: [values-as-bedrock]
+  posts: [values-as-bedrock, digging-the-hole-deeper]
   boxes:
   - [88.9, 82.49, 10.45, 9.24]
   - [1.15, 86.49, 8.7, 6.84]
@@ -498,7 +498,7 @@ parts:
     original: "other/Rule.png"
   guide: The Guide says the rules guide the relationships and interactions, and that leaving parts out covers up problems.
   fits: They swim across the whole of Scrum.
-  posts: [scrum-is-a-mirror]
+  posts: [scrum-is-a-mirror, digging-the-hole-deeper]
   boxes:
   - [68.5, 42.67, 8.85, 11.02]
 - id: impediments
