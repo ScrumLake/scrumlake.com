@@ -90,3 +90,6 @@ plugins:
 feed:
   path: /feed.xml
   posts_limit: 30
+
+exclude:
+  - RULES.md
