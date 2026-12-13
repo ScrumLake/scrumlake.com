@@ -21,9 +21,9 @@ Now a story. A team tells you its Sprint runs a Sprint behind. Development happe
 
 In lake terms the water has gone muddy. The Definition of Done is a lock that opens for anything, so the treasure chest fills up with things nobody has checked. Code complete isn't treasure yet. Until someone has checked it against the lock, nobody knows.
 
-Nobody here is lazy. Often the team was put together by skill, with the testers down the corridor, and the structure set the rhythm. That is a team missing a skill it needs inside the boat. The Sprint just followed the structure.
+Nobody here is lazy. Often the team was put together by skill, with the testers down the corridor, and the structure set the rhythm. That is a team missing a skill it needs inside the submarine. The Sprint just followed the structure.
 
-What helps? Make Done mean something a user could use. Then start small. Take one item all the way through in a single Sprint, however awkward, and write down what got in the way. That list is the real backlog. And when an item isn't Done at the end, say so. The Product Owner decides where it sits in the order, and it doesn't roll into next Sprint by itself.
+What helps? Make Done mean something a user could use. Then start small. Take one item all the way through in a single Sprint, however awkward, and write down what got in the way. That list is your improvement work, and the best of it belongs in the next Sprint Backlog. And when an item isn't Done at the end, say so. The Product Owner decides where it sits in the order, and it doesn't roll into next Sprint by itself.
 
 **What would it take for one item on your board to be properly done by Friday?**
 
