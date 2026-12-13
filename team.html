@@ -6,60 +6,115 @@ description: "A private two-hour Scrum Lake workshop for your team, online, at a
 seo_title: "Scrum Lake for your team: a private two-hour workshop"
 ---
 
-<div class="container">
+<div class="team-banner d-none d-sm-block" style="background:#e3f2fd">
+  <img src="/images/Banner.png" alt="" width="3584" height="857" style="display:block;width:100%;max-height:220px;object-fit:cover">
+</div>
+
+<div class="container marketing">
 
   <h1 class="display-4">Bring Scrum Lake to your team</h1>
 
-  <p class="lead">For a team, or a group of Developers, Scrum Masters, Product Owners and coaches, who already know Scrum and want to live it better.</p>
-  <p>See the <a href="/lake">lake picture</a> your team will work on.</p>
+  {% include bubbles.html %}
 
-  <h2 class="h3 mt-4">How the two hours go</h2>
-  <p>We start on the lake picture together, people bring real situations from their own team, and we explore the parts of the lake those situations touch. Usually led by John Albrecht, or by Ryan Brook, Kay Wagner or Scott Richards.</p>
-
-  <h2 class="h3 mt-4">What the team leaves with</h2>
-  <p>One or two changes the team has chosen to try next Sprint, and a shared picture to keep talking in.</p>
-
-  <div class="card mb-4 mt-4" id="price">
-    <div class="card-body">
-      <h2 class="h4">Price</h2>
-      <p class="mb-2"><strong>{% include price-private.html %} for your team of up to {{ site.private_workshop.max_people }}{% include vat-plus.html %}.</strong> Outside the UK: {% include price-usd.html %}. More than {{ site.private_workshop.max_people }}? Ask us.</p>
-      <p class="mb-0">Pay by invoice after the session or by card, and ask if you need different payment terms. Move or cancel up to 24 hours before.</p>
+  <div class="row featurette align-items-center">
+    <div class="col-lg-6">
+      <h2 class="featurette-heading">Your team,<span class="text-muted"> your situations, one lake.</span></h2>
+      <p class="lead">For a team, or a group of Developers, Scrum Masters, Product Owners and coaches, who already know Scrum and want to live it better.</p>
+      <p class="lead">Two hours, online. Usually led by John Albrecht, or by Ryan Brook, Kay Wagner or Scott Richards.</p>
+      <p>
+        {% include enquiry-button.html %}
+        <a class="btn btn-outline-primary btn-lg ml-lg-2 mt-2 mt-lg-0" href="/lake">Explore the lake</a>
+      </p>
+    </div>
+    <div class="col-lg-6">
+      <img src="/images/lakemetaphor.png" width="1600" height="1376" class="img-fluid" alt="The Scrum Lake picture with John Albrecht and Ryan Brook" fetchpriority="high">
     </div>
   </div>
 
-  <h2 class="h3 mt-4">Public or private?</h2>
-  <div class="row">
-    <div class="col-md-6 mb-3">
-      <div class="card h-100">
-        <div class="card-body">
-          <h3 class="h5">Private workshop</h3>
-          <p class="mb-0">Your own team, on your own situations. Everything stays in the room.</p>
-        </div>
-      </div>
+  <hr class="featurette-divider">
+
+  <div class="row featurette align-items-center">
+    <div class="col-md-5">
+      <a href="/lake#scrum-team" class="d-block" aria-label="The Scrum Team on the lake">
+        <img src="/images/scrummarine.png" width="1100" height="851" class="img-fluid" alt="The yellow submarine: in Scrum Lake the Scrum Team is a submarine" loading="lazy">
+      </a>
     </div>
-    <div class="col-md-6 mb-3">
-      <div class="card h-100">
-        <div class="card-body">
-          <h3 class="h5">Public workshop</h3>
-          <p class="mb-2">Join on your own and work alongside people from other organisations. We keep public tickets low so individuals can come. The last ones were {% include price-public.html %} including VAT.</p>
-          <p class="mb-0"><a href="/book#notify-me">Get told about the next public date</a></p>
+    <div class="col-md-7">
+      <h2 class="featurette-heading">How the two hours<span class="text-muted"> go</span></h2>
+      <p class="lead">We start on the lake picture together. People bring real situations from their own team, and we explore the parts of the lake those situations touch.</p>
+    </div>
+  </div>
+
+  <hr class="featurette-divider">
+
+  <div class="row featurette align-items-center">
+    <div class="col-md-7">
+      <h2 class="featurette-heading">What the team<span class="text-muted"> leaves with</span></h2>
+      <p class="lead">One or two changes the team has chosen to try next Sprint, and a shared picture to keep talking in.</p>
+    </div>
+    <div class="col-md-5">
+      <a href="/lake#increment" class="d-block" aria-label="The Increment on the lake">
+        <img src="/images/increment.png" width="1265" height="968" class="img-fluid" alt="The treasure chest" loading="lazy">
+      </a>
+    </div>
+  </div>
+
+  <div class="rounded p-4 p-lg-5 my-5" id="price" style="background:#e3f2fd">
+    <div class="row">
+      <div class="col-lg-5 mb-4 mb-lg-0">
+        <h2 class="featurette-heading">Price</h2>
+        <p class="mb-2" style="font-size:3rem;line-height:1.1;font-weight:300">{% include price-private.html %}</p>
+        <p class="mb-2">for your team of up to {{ site.private_workshop.max_people }}{% include vat-plus.html %}. Outside the UK: {% include price-usd.html %}. More than {{ site.private_workshop.max_people }}? Ask us.</p>
+        <p class="mb-0">Pay by invoice after the session or by card, and ask if you need different payment terms. Move or cancel up to 24 hours before.</p>
+      </div>
+      <div class="col-lg-7">
+        <h3 class="h4">Public or private?</h3>
+        <div class="row">
+          <div class="col-sm-6 mb-3">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <img src="/images/lake/parts/scrum-team.webp" width="110" height="83" class="mb-3" alt="" loading="lazy">
+                <h4 class="h5">Private workshop</h4>
+                <p class="mb-0">Your own team, on your own situations. Everything stays in the room.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 mb-3">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <img src="/images/lake/parts/sprint.webp" width="85" height="110" class="mb-3" alt="" loading="lazy">
+                <h4 class="h5">Public workshop</h4>
+                <p class="mb-2">Join on your own and work alongside people from other organisations. We keep public tickets low so individuals can come. The last ones were {% include price-public.html %} including VAT.</p>
+                <p class="mb-0"><a href="/book#notify-me">Get told about the next public date</a></p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
-  <h2 class="h3 mt-4">Making the case</h2>
-  <p>Your team already knows Scrum, so another course will not help. Scrum Lake is two hours, not two days, and it is not a course: there is no certificate. The team works on its own real situations and leaves with changes it chose itself. Rated {{ site.data.trustpilot.score }} out of 5 on Trustpilot.</p>
+  <div class="row featurette align-items-center">
+    <div class="col-lg-7">
+      <h2 class="featurette-heading">Making<span class="text-muted"> the case</span></h2>
+      <p>Your team already knows Scrum, so another course will not help. Scrum Lake is two hours, not two days, with no certificate at the end. The team works on its own real situations and leaves with changes it chose itself. Rated {{ site.data.trustpilot.score }} out of 5 on Trustpilot.</p>
 
-  {% assign q = site.data.testimonials | first %}
-  <figure class="my-4">
-    <blockquote class="blockquote mb-1"><p class="mb-0">“{{ q.quote }}”</p></blockquote>
-    <figcaption class="small text-muted">{{ q.name }}{% if q.place %}, {{ q.place }}{% endif %}, {{ q.date }}. <a href="{{ q.review_url }}" rel="nofollow noopener">Read the review</a></figcaption>
-  </figure>
+      {% assign q = site.data.testimonials | first %}
+      <figure class="my-4">
+        <blockquote class="blockquote mb-1"><p class="mb-0" style="font-size:1.6rem">“{{ q.quote }}”</p></blockquote>
+        <figcaption class="small text-muted">{{ q.name }}{% if q.place %}, {{ q.place }}{% endif %}, {{ q.date }}. <a href="{{ q.review_url }}" rel="nofollow noopener">Read the review</a></figcaption>
+      </figure>
 
-  <p class="mb-5">
-    {% include enquiry-button.html %}
-    <span class="d-block small text-muted mt-2">Tell us who is coming and what is bothering you, and we aim to reply promptly.</span>
-  </p>
+      <p class="mb-0">
+        {% include enquiry-button.html %}
+        <span class="d-block small text-muted mt-2">Tell us who is coming and what is bothering you. We aim to reply promptly.</span>
+      </p>
+    </div>
+    <div class="col-lg-5 mt-4 mt-lg-0">
+      <img src="/images/attendees.png" width="1400" height="475" class="img-fluid" alt="Past Scrum Lake participants, smiling out of bubbles" loading="lazy">
+    </div>
+  </div>
+
+  <div class="mb-5"></div>
 
 </div>
