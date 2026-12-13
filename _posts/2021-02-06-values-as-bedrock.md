@@ -14,6 +14,7 @@ image_large: true
 share_image: /images/blog/share-values-bedrock.jpg
 redirect_from:
   - /2026/12/10/values-as-bedrock.html
+lake_topics: [Values]
 next_in_text: true
 ---
 

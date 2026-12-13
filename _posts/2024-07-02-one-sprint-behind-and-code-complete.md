@@ -11,6 +11,7 @@ image_height: 612
 image_alt: "A wooden treasure chest with gold bands and a padlock."
 seo_title: "One Sprint behind and code complete: the Definition of Done | Scrum Lake"
 share_image: /images/blog/share-chest-lock.jpg
+lake_topics: [Scrum Team, Artefacts]
 next_in_text: true
 show_day: true
 ---

@@ -13,6 +13,7 @@ seo_title: "Sprint Goal and Sprint Backlog as a treasure map | Scrum Lake"
 share_image: /images/blog/share-treasure-map.jpg
 redirect_from:
   - /2026/12/10/the-treasure-map.html
+lake_topics: [Artefacts]
 next_in_text: true
 ---
 

@@ -31,3 +31,6 @@ Read this before you change anything. It is not published on the site.
 - Build locally before you open a pull request (Jekyll with `jekyll-redirect-from`, `jekyll-sitemap` and `jekyll-feed`).
 - Check pages at 1920, 1440, 1280 and 390 wide, with no sideways scroll.
 - The agent's cloud network cannot reach the live site, so John's Claude checks the live site after each merge.
+
+## The blog
+- Every post needs `lake_topics` in its front matter, using the names in `_data/blog_topics.yml` (Scrum Team, Events, Artefacts, Values, Theory, About the lake). A post may have more than one. The filter on /blog and the labels on posts come from it, so a new story only needs the field added.

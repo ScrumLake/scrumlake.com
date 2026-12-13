@@ -14,6 +14,7 @@ share_image: /images/blog/share-yellow-submarine.jpg
 redirect_from:
   - /2026/12/10/wetsuits-and-one-yellow-submarine.html
   - /2020/11/29/wetsuits-and-one-yellow-submarine
+lake_topics: [Scrum Team]
 next_in_text: true
 ---
 

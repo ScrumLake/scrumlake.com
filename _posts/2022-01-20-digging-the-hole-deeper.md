@@ -12,6 +12,7 @@ image_alt: The whole of Scrum Lake, from the surface down to the bedrock.
 image_large: true
 seo_title: "When the Scrum Values are not embodied: digging the hole deeper | Scrum Lake"
 share_image: /images/blog/share-digging-the-hole-deeper.jpg
+lake_topics: [Values]
 next_in_text: true
 ---
 

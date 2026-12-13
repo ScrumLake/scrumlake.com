@@ -11,6 +11,7 @@ image_height: 742
 image_alt: "A rolled parchment scroll closed with a red wax seal."
 seo_title: "The Product Backlog as a scroll, stakeholders as hippos | Scrum Lake"
 share_image: /images/blog/share-scroll.jpg
+lake_topics: [Artefacts]
 next_in_text: true
 ---
 

@@ -11,6 +11,7 @@ image_height: 800
 image_alt: A flag planted in the ground, the Scrum Lake picture of Commitment.
 seo_title: "Commitment in Scrum: the flag we plant together | Scrum Lake"
 share_image: /images/blog/share-commitment-flag.jpg
+lake_topics: [Values]
 next_in_text: true
 ---
 

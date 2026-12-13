@@ -14,11 +14,24 @@ seo_title: "Scrum Lake blog: stories from the lake"
 
   <p class="lead mb-4">Written by John. What we see in Scrum Lake workshops, told through the lake metaphor. No names, just the patterns that come up again and again.</p>
 
-  <div class="row">
+  <div class="blog-filter mb-3" id="blog-filter" hidden>
+    <p class="small text-muted mb-2" id="blog-filter-label">Show stories about:</p>
+    <div class="d-flex flex-wrap" role="group" aria-labelledby="blog-filter-label">
+      <button type="button" class="btn btn-sm btn-outline-primary mr-2 mb-2" data-topic="all" aria-pressed="true">All <span class="blog-filter-count">{{ site.posts.size }}</span></button>
+      {% for t in site.data.blog_topics %}{% assign n = site.posts | where_exp: "p", "p.lake_topics contains t.name" | size %}{% if n > 0 %}
+      <button type="button" class="btn btn-sm btn-outline-primary mr-2 mb-2" data-topic="{{ t.slug }}" aria-pressed="false">{{ t.name }} <span class="blog-filter-count">{{ n }}</span></button>
+      {% endif %}{% endfor %}
+    </div>
+    <p class="small text-muted mb-0" id="blog-filter-status" role="status" aria-live="polite"></p>
+  </div>
+
+  <div class="row" id="blog-list">
     {% for post in site.posts %}
     {% include blog-card.html post=post %}
     {% endfor %}
   </div>
+
+  <script src="/js/blog-filter.js" defer></script>
 
   {% include enquiry-strip.html line="Want to bring a story like these to a workshop?" %}
 

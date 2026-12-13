@@ -11,6 +11,7 @@ image_height: 800
 image_alt: A ship arriving at port, the Scrum Lake picture of the Sprint Review.
 seo_title: "The Sprint Review and the Increment: a Scrum metaphor | Scrum Lake"
 share_image: /images/blog/share-ship.jpg
+lake_topics: [Events, Artefacts]
 next_in_text: true
 ---
 
