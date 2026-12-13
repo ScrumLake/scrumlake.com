@@ -88,7 +88,7 @@ parts:
     original: "Scrum Team 3 Accountabilities/Developer.png"
   guide: Own the plan for the Sprint, hold to the Definition of Done, adapt the plan daily, hold each other accountable.
   fits: The crew steers and does the work.
-  posts: [wetsuits-and-one-yellow-submarine]
+  posts: [wetsuits-and-one-yellow-submarine, the-octopus-that-steals-the-treasure]
   boxes:
   - [4.8, 46.22, 7.7, 10.67]
 - id: product-owner
@@ -136,7 +136,7 @@ parts:
     original: "5 events/Sprint.png"
   guide: A container of one month or less for all events. A new Sprint starts straight after the last.
   fits: The hull holds the events. The voyage is the time passing.
-  posts: [dropping-anchor]
+  posts: [dropping-anchor, the-octopus-that-steals-the-treasure]
   boxes:
   - [46.9, 0.53, 10.2, 22.58]
   - [40.65, 7.64, 6.85, 4.8]
@@ -286,7 +286,7 @@ parts:
     original: "Drawings/ChestImage.png"
   guide: A usable step toward the Product Goal. Born the moment an item meets the Definition of Done. Several can arrive in one Sprint.
   fits: The chest fills during the voyage, item by item.
-  posts: [the-treasure-map, one-sprint-behind-and-code-complete]
+  posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure]
   boxes:
   - [79.3, 49.16, 9.55, 10.76]
 - id: definition-of-done
@@ -303,7 +303,7 @@ parts:
     original: "Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)"
   guide: The formal state an Increment must reach. Anything not Done returns to the Product Backlog.
   fits: The lock and the key together are the Definition of Done, the standard and what meets it. A weak lock cannot be trusted to hold anything.
-  posts: [the-treasure-map, one-sprint-behind-and-code-complete]
+  posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure]
   boxes:
   - [89.6, 50.22, 2.6, 5.16]
 - id: transparency
