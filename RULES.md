@@ -13,12 +13,12 @@ Read this before you change anything. It is not published on the site.
 - Use John's original artwork files. Never crop parts out of another picture.
 
 ## Prices and money
-- Prices come from `_config.yml` (`private_workshop` and `past_public_ticket_gbp`). Never type a price into a page or into this file. Use the price includes in `_includes/`.
+- Prices come from `_config.yml` (`private_workshop`, `past_public_ticket_gbp` and `public_ticket_row_gbp`). Never type a price into a page or into this file. Use the price includes in `_includes/`.
 - Private prices are shown plus VAT where it applies. Public ticket prices include VAT. `company.vat_registered` switches the VAT wording off.
 - All Agile Limited takes card payments through Ticket Tailor and Stripe.
 
 ## People
-- Workshops are usually led by John Albrecht. Ryan Brook, Kay Wagner or Scott Richards can lead instead.
+- John facilitates, with Ryan Brook, Kay Wagner or Scott Richards supporting as needed. Never say "led by" or "lead". Link each name to its own section on /facilitators (for example /facilitators#kay-wagner).
 - Name no client and no person from a client.
 
 ## Promises
