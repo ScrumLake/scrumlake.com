@@ -465,3 +465,9 @@ code {
 .lake-section-figure { margin: 0 auto 1rem; max-width: 960px; }
 .lake-section-figure img.lake-figure-values { display: block; margin: 0 auto; max-width: 560px; width: 100%; height: auto; }
 .lake-section-figure img.lake-figure-values + figcaption { text-align: center; }
+
+/* Japanese pages: set the font, spacing and line breaking for Japanese text */
+:lang(ja) { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+html:lang(ja) body { line-height: 1.8; }
+:lang(ja) i, :lang(ja) em { font-style: normal; }
+:lang(ja) p, :lang(ja) li { word-break: normal; line-break: strict; overflow-wrap: anywhere; }
