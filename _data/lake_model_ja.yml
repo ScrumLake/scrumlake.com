@@ -816,6 +816,7 @@ ui:
   depths_heading: あなたのスクラムはどれくらい深い？
   depths_intro: 水面から岩盤までの深さの層は、私たち自身のアイデアで、スクラムガイドにはありません。
   read_more_in: 詳しくは
+  read_more_after: をご覧ください。
   back_to_picture: 絵に戻る
   licence_note: 「スクラムガイドの内容」の各行は、Ken SchwaberとJeff Sutherlandによる<a href="https://scrumguides.org/scrum-guide.html">2020年版スクラムガイド</a>の公式日本語訳から、そのまま引用しています（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）。英語版のページにある要約とは、少し違う箇所があります。ガイドの文言を1行ずつ並べたものは、<a href="/ja/slicedscrumguide">スライス版スクラムガイド</a>にあります。
   badge_ours: 独自
