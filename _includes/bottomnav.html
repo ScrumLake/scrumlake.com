@@ -110,20 +110,7 @@
 
 {% if lang == 'ja' %}
     <div class="container">
-        <aside class="legal-summary small text-muted border rounded p-3 mb-3" id="legal-summary" aria-labelledby="legal-summary-title">
-            <h2 class="h6" id="legal-summary-title">{{ t.legal_summary_title }}</h2>
-            <p class="mb-1">{{ t.legal_summary_ja }}</p>
-            <ul class="mb-3">
-                {% for line in t.legal_summary_ja_items %}<li><a class="text-muted" href="{{ site.legal[forloop.index0].url }}" lang="en">{{ site.legal[forloop.index0].title }}</a>：{{ line }}</li>{% endfor %}
-            </ul>
-            <div lang="en">
-                <h3 class="h6">{{ t.legal_summary_en_title }}</h3>
-                <p class="mb-1">{{ t.legal_summary_en }}</p>
-                <ul class="mb-0">
-                    {% for line in t.legal_summary_en_items %}<li><a class="text-muted" href="{{ site.legal[forloop.index0].url }}">{{ site.legal[forloop.index0].title }}</a>: {{ line }}</li>{% endfor %}
-                </ul>
-            </div>
-        </aside>
+        <p class="small text-center mb-3"><a class="text-muted" href="/ja/legal">{{ t.legal_summary_title }}</a></p>
     </div>
 {% endif %}
 

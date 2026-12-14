@@ -1,0 +1,23 @@
+---
+permalink: /ja/legal
+lang: ja
+layout: default
+title: 法的情報について
+description: "プライバシー、利用規約、クッキー、著作権のページは英語のみです。それぞれの内容を日本語で簡単に説明します。"
+seo_title: "法的情報について（英語のページの案内） | Scrum Lake"
+---
+{% assign lang = 'ja' %}{% assign t = site.data.ja %}
+<div class="container marketing">
+  <h1 class="display-4">{{ t.legal_summary_title }}</h1>
+  <p>{{ t.legal_summary_ja }}</p>
+  <ul>
+    {% for line in t.legal_summary_ja_items %}<li><a href="{{ site.legal[forloop.index0].url }}" lang="en">{{ site.legal[forloop.index0].title }}</a>：{{ line }}</li>{% endfor %}
+  </ul>
+  <div lang="en" class="mt-5">
+    <h2 class="h4">{{ t.legal_summary_en_title }}</h2>
+    <p>{{ t.legal_summary_en }}</p>
+    <ul>
+      {% for line in t.legal_summary_en_items %}<li><a href="{{ site.legal[forloop.index0].url }}">{{ site.legal[forloop.index0].title }}</a>: {{ line }}</li>{% endfor %}
+    </ul>
+  </div>
+</div>
