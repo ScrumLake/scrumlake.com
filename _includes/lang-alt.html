@@ -1,0 +1,30 @@
+{%- comment -%}
+  Works out the other-language version of this page and sets alt_found, alt_target, alt_home,
+  alt_label, alt_lang and alt_both_indexable (used by the header switch and the hreflang tags).
+  Japanese pages are the English URL with /ja in front.
+{%- endcomment -%}
+{%- assign lang = page.lang | default: 'en' -%}
+{%- if lang == 'ja' -%}
+  {%- assign alt_lang = 'en' -%}
+  {%- assign alt_label = 'English' -%}
+  {%- assign alt_home = '/' -%}
+  {%- assign alt_target = page.url | remove_first: '/ja' -%}
+  {%- if alt_target == '' -%}{%- assign alt_target = '/' -%}{%- endif -%}
+{%- else -%}
+  {%- assign alt_lang = 'ja' -%}
+  {%- assign alt_label = '日本語' -%}
+  {%- assign alt_home = '/ja/' -%}
+  {%- if page.url == '/' -%}{%- assign alt_target = '/ja/' -%}{%- else -%}{%- assign alt_target = page.url | prepend: '/ja' -%}{%- endif -%}
+{%- endif -%}
+{%- assign alt_found = false -%}
+{%- assign alt_noindex = false -%}
+{%- for p in site.pages -%}
+  {%- if p.url == alt_target -%}{%- assign alt_found = true -%}{%- if p.noindex -%}{%- assign alt_noindex = true -%}{%- endif -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- unless alt_found -%}
+  {%- for p in site.posts -%}
+    {%- if p.url == alt_target -%}{%- assign alt_found = true -%}{%- if p.noindex -%}{%- assign alt_noindex = true -%}{%- endif -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endunless -%}
+{%- assign alt_both_indexable = false -%}
+{%- if alt_found and alt_noindex == false and page.noindex != true -%}{%- assign alt_both_indexable = true -%}{%- endif -%}

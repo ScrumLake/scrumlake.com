@@ -471,3 +471,8 @@ code {
 html:lang(ja) body { line-height: 1.8; }
 :lang(ja) i, :lang(ja) em { font-style: normal; }
 :lang(ja) p, :lang(ja) li { word-break: normal; line-break: strict; overflow-wrap: anywhere; }
+
+/* Language switch in the header */
+.navbar .nav-lang .nav-link { white-space: nowrap; }
+html:lang(ja) .navbar .nav-link,
+html:lang(ja) .navbar .btn { white-space: nowrap; }

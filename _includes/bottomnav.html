@@ -10,10 +10,10 @@
                 
                 <div class="col-md-3 col-sm-12">
 
-                    <a href="/">
+                    <a href="{{ t.home_url }}">
                         <picture>
                             <source srcset="/images/scrumlaketitle.webp" type="image/webp">
-                            <img loading="lazy" decoding="async" src="/images/scrumlaketitle.png" alt="Scrum Lake home" width="800" height="535" class="img-fluid footer-logo">
+                            <img loading="lazy" decoding="async" src="/images/scrumlaketitle.png" alt="{{ t.logo_alt }}" width="800" height="535" class="img-fluid footer-logo">
                         </picture>
                     </a>
 
@@ -22,20 +22,21 @@
 
                 <div class="col-md-3 col-sm-4">
 
-                    <h2 class="h5">Navigate</h2>
+                    <h2 class="h5">{{ t.footer_navigate }}</h2>
 
                     <ul class="list-unstyled text-small">
 
                         <li>
-    {% if page.url == '/' %}
+    {% if page.url == t.home_url %}
                             Scrum Lake
     {% else %}
-                            <a class="text-muted" href="/">Scrum Lake</a>
+                            <a class="text-muted" href="{{ t.home_url }}">Scrum Lake</a>
     {% endif %}
                         </li>
 
-{% for item in site.navigation %}
-{% if item.url != '/thestory' %}
+{% if lang == 'ja' %}{% assign nav = t.navigation %}{% else %}{% assign nav = site.navigation %}{% endif %}
+{% for item in nav %}
+{% if item.url != t.story_url %}
                         <li>
     {% if page.url contains item.url %}
                             {{ item.title }}
@@ -47,10 +48,10 @@
 {% endfor %}
 
                         <li>
-    {% if page.url contains '/thestory' %}
-                            The Scrum Lake Story
+    {% if page.url contains t.story_url %}
+                            {{ t.footer_story }}
     {% else %}
-                            <a class="text-muted" href="/thestory">The Scrum Lake Story</a>
+                            <a class="text-muted" href="{{ t.story_url }}">{{ t.footer_story }}</a>
     {% endif %}
                         </li>
 
@@ -61,7 +62,10 @@
 
                 <div class="col-md-3 col-sm-4">
 
-                    <h2 class="h5">Legal</h2>
+                    <h2 class="h5">{{ t.footer_legal }}</h2>
+{% if t.footer_legal_note != "" %}
+                    <p class="small text-muted mb-2">{{ t.footer_legal_note }}</p>
+{% endif %}
 
                     <ul class="list-unstyled text-small">
 
@@ -77,7 +81,7 @@
 
 {% endfor %}
 
-                    <li><a class="text-muted cookie-settings" id="cookie-settings" href="/legal/cookies">Cookie settings</a></li>
+                    <li><a class="text-muted cookie-settings" id="cookie-settings" href="/legal/cookies">{{ t.footer_cookie_settings }}</a></li>
 
                     </ul>
 
@@ -86,13 +90,13 @@
 
                 <div class="col-md-3 col-sm-4">
 
-                    <h2 class="h5">Connect with Us</h2>
+                    <h2 class="h5">{{ t.footer_connect }}</h2>
 
                     <ul class="list-unstyled text-small">
                         <li><a class="text-muted" href="https://www.linkedin.com/company/scrumlake/"><i
-                                    class="fab fa-linkedin-in">&nbsp;</i>LinkedIn Updates</a></li>
+                                    class="fab fa-linkedin-in">&nbsp;</i>{{ t.footer_linkedin }}</a></li>
                         <li><a class="text-muted" href="https://www.tickettailor.com/events/scrumlake"><i
-                                    class="fas fa-calendar-alt">&nbsp;</i>Ticket Tailor box office</a></li>
+                                    class="fas fa-calendar-alt">&nbsp;</i>{{ t.footer_box_office }}</a></li>
                         <li><a class="text-muted" href="mailto:{{ site.contact_email }}"><i
                                         class="far fa-envelope">&nbsp;</i>{{ site.contact_email }}</a></li>
                     </ul>
@@ -110,14 +114,18 @@
 
                 <small class="d-block mb-3 text-muted text-center">
 
+{% if lang == 'ja' %}
+                    <span class="d-block mb-2">© <a href="https://allagile.co.uk/">All Agile Limited</a> 2020 - {{ "now" | date: "%Y" }} および Shawbrook Solutions Limited 2020 - {{ "now" | date: "%Y" }}。無断転載を禁じます。ウェブサイト制作：<a href="https://allagile.co.uk/">All Agile Limited</a></span>
+{% else %}
                     <span class="d-block mb-2">© <a href="https://allagile.co.uk/">
                     All Agile Limited</a> 2020 - {{ "now" | date: "%Y" }} 
                     and Shawbrook Solutions Limited 2020 - {{ "now" | date: "%Y" }}. 
                     All Rights Reserved. Website created by <a href="https://allagile.co.uk/">All Agile Limited</a></span>
-                    <span class="d-block mb-2">Scrum Lake workshops are sold by {% include company-details.html %}</span>
+{% endif %}
+                    <span class="d-block mb-2">{{ t.footer_sold_by }} {% include company-details.html %}</span>
                     <span class="d-block mb-2">{{ site.partner.name }}, registered in England and Wales, company number {{ site.partner.number }}, registered office {{ site.partner.registered_office }}.</span>
-                    <span class="d-block mb-2">Scrum Lake workshops, <a href="/thestory">run since 2020</a>.</span>
-                    <span class="d-block">Scrum Lake is not created, nor endorsed by Scrum.org.</span>
+                    <span class="d-block mb-2">{{ t.footer_run_since_pre }} <a href="{{ t.story_url }}">{{ t.footer_run_since_link }}</a>{{ t.footer_run_since_post }}</span>
+                    <span class="d-block">{{ t.footer_not_endorsed }}</span>
                 </small>
             </div>
         </div>
