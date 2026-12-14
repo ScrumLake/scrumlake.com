@@ -461,9 +461,7 @@ code {
 .testimonial-footer{min-height:5rem}
 .testimonial-photo{flex:0 0 56px;width:56px;height:56px;object-fit:cover}
 
-/* The values as bubbles */
+/* Section pictures */
 .lake-section-figure { margin: 0 0 1rem; max-width: 960px; }
-.lake-section-figure img[width="1000"] { display: block; margin: 0 auto; max-width: 560px; width: 100%; height: auto; }
-.lake-section-figure img[width="1000"] + figcaption { text-align: center; }
-.lake-bubbles { margin-bottom: 1rem; }
-.lake-bubble { display: inline-block; padding: 0.35rem 0.9rem; border-radius: 999px; background: #dcebfd; border: 1px solid #9bbbe6; color: #1a3d6e; }
+.lake-section-figure img.lake-figure-values { display: block; margin: 0 auto; max-width: 560px; width: 100%; height: auto; }
+.lake-section-figure img.lake-figure-values + figcaption { text-align: center; }
