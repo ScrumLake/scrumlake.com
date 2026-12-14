@@ -35,7 +35,7 @@ groups:
 depths:
 - id: surface-level-scrum
   name: Surface Level Scrum
-  summary: イベントは行われ、言葉も正しい。水面から見ると、とてもよく似た姿に見えることがあります。
+  summary: イベントは行われ、言葉も正しく使われています。水面から見ると、とてもよく似た姿に見えることがあります。
 - id: shallow-scrum
   name: Shallow Scrum
   summary: 水面のすぐ下です。いくら見つめても何も動きません。下に応えるものがないからです。
@@ -94,7 +94,7 @@ parts:
     original: Scrum Team 3 Accountabilities/Scrum_Team.png
   guide: スクラムの基本単位は、スクラムチームという小さなチームである。<br>スクラムチームは、スクラムマスター1 人、プロダクトオーナー1 人、複数人の開発者で構成される。<br>スクラムチーム内には、サブチームや階層は存在しない。<br>スクラムチームは機能横断型で、各スプリントで価値を生み出すために必要なすべてのスキルを備えている。<br>また、自己管理型であり、誰が何を、いつ、どのように行うかをスクラムチーム内で決定する。
   guide_url: /ja/slicedscrumguide#scrum-team
-  fits: 1隻の潜水艦、1つのクルーが、水面の下でいっしょに働きます。
+  fits: 1隻の潜水艦に、ひとつのクルー。水面の下で一緒に働きます。
   posts:
   - wetsuits-and-one-yellow-submarine
   boxes:
@@ -181,7 +181,7 @@ parts:
     original: Scrum Team 3 Accountabilities/Scrum_Master.png
   guide: スクラムマスターは、スクラムガイドで定義されたスクラムを確立させることの結果に責任を持つ。<br>スクラムマスターは、スクラムチームの有効性に責任を持つ。<br>スクラムマスターは、スクラムチームと、より大きな組織に奉仕する真のリーダーである。
   guide_url: /ja/slicedscrumguide#scrum-master
-  fits: このスーツは、ほかの人たちのために着るものです。クルーがよく見えるように、水を澄んだ状態に保ちます。
+  fits: このスーツは、ほかの人たちのために着るものです。クルーが見通せるように、水を澄んだ状態に保ちます。
   posts:
   - wetsuits-and-one-yellow-submarine
   boxes:
@@ -247,7 +247,7 @@ parts:
     original: 5 events/Sprint_Planning.png
   guide: スプリントプランニングはスプリントの起点であり、ここではスプリントで実行する作業の計画を立てる。<br>結果としてできる計画は、スクラムチーム全体の共同作業によって作成される。<br>次に、スクラムチーム全体が協力して、そのスプリントになぜ価値があるかをステークホルダーに伝えるスプリントゴールを定義する。
   guide_url: /ja/slicedscrumguide#sprint-planning
-  fits: 出発する前に、目的地と航路をいっしょに決めます。
+  fits: 出発する前に、目的地と航路を一緒に決めます。
   posts:
   - dropping-anchor
   - the-treasure-map
@@ -269,7 +269,7 @@ parts:
     original: 5 events/Daily_Scrum.png
   guide: デイリースクラムの目的は、計画された今後の作業を調整しながら、スプリントゴールに対する進捗を検査し、必要に応じてスプリントバックログを適応させることである。<br>デイリースクラムは、スクラムチームの開発者のための 15 分のイベントである。<br>複雑さを低減するために、スプリント期間中は毎日、同じ時間・場所で開催する。
   guide_url: /ja/slicedscrumguide#daily-scrum
-  fits: 舵輪の前にいる人が、それを回せます。旅をしている人たちのものです。
+  fits: 舵輪の前にいる人が、それを回せます。舵輪は、旅をしている人たちのものです。
   posts:
   - the-daily-scrum-is-the-helm
   boxes:
@@ -291,7 +291,7 @@ parts:
   guide: スプリントレビューの目的は、スプリントの成果を検査し、今後の適応を決定することである。<br>スクラムチームは、主要なステークホルダーに作業の結果を提示し、プロダクトゴールに対する進捗について話し合う。<br>スプリントレビューはワーキングセッションであり、スクラムチームはスプリントレビューをプレゼンテーションだけに限定しないようにする。
   guide_url: /ja/slicedscrumguide#sprint-review
   ours_note: 私たちは、完成していないものについても、次に何をするかを決めるうえで大切なので、話してよいと考えています。ただし、その作業を、完成したものであるかのようには提示しません。
-  fits: 完成したものを、気にかけてくれる人たちのところへ持っていき、その価値を聞きます。
+  fits: 完成したものを、大切に思う人たちのところへ持っていき、それにどれほどの価値があるかを聞きます。
   posts:
   - the-increment-nobody-had-seen
   boxes:
@@ -312,8 +312,8 @@ parts:
     original: 5 events/Sprint_Retrospective.png
   guide: スプリントレトロスペクティブの目的は、品質と効果を高める方法を計画することである。<br>スクラムチームは、個人、相互作用、プロセス、ツール、完成の定義に関して、今回のスプリントがどのように進んだかを検査する。<br>スクラムチームは、自分たちの効果を改善するために最も役立つ変更を特定する。
   guide_url: /ja/slicedscrumguide#sprint-retrospective
-  fits: 船とクルーを見つめ直すための小休止です。錨がうまく働いていないなら、錨を変えましょう。
-  ours_note: 錨のないチームは漂流します。錨がうまく働いていないなら、やめるのではなく、大きさや種類を変えましょう。チームに錨を変えるよう強制することはできません。庭師のように、そのための条件を整えることしかできません。
+  fits: 船とクルーを見つめ直すために、立ち止まる時間です。錨がうまく効いていないなら、錨を替えましょう。
+  ours_note: 錨のないチームは漂流します。錨がうまく効いていないなら、やめるのではなく、大きさや種類を変えましょう。チームに錨を替えるよう強制することはできません。庭師のように、そのための条件を整えることしかできません。
   posts:
   - dropping-anchor
   - the-retro-that-changes-nothing
@@ -353,7 +353,7 @@ parts:
     src: /images/lake/parts/product-backlog.webp
     width: 160
     height: 156
-    alt: 封蝋のついた書かれた巻物、プロダクトバックログ
+    alt: 文字が書かれ、封蝋のついた巻物、プロダクトバックログ
     original: Drawings/Scroll.png
   guide: プロダクトバックログは、創発的かつ順番に並べられた、プロダクトの改善に必要なものの一覧である。<br>これは、スクラムチームが行う作業の唯一の情報源である。
   guide_url: /ja/slicedscrumguide#product-backlog
@@ -401,7 +401,7 @@ parts:
     original: Drawings/Artifacts2.png
   guide: スプリントバックログは、スプリントゴール(なぜ)、スプリント向けに選択されたいくつかのプロダクトバックログアイテム(何を)、およびインクリメントを届けるための実行可能な計画(どのように)で構成される。<br>スプリントバックログは、開発者による、開発者のための計画である。
   guide_url: /ja/slicedscrumguide#sprint-backlog
-  fits: 地図は彼らのもので、描き直すことができます。
+  fits: 地図は開発者のもので、描き直すことができます。
   ours_note: 巻物から宝の地図に引き上げられたアイテムは、形も種類もさまざまな島です。
   posts:
   - the-treasure-map
@@ -424,7 +424,7 @@ parts:
     original: Sprint_Goal.png (id 1ECTb31TdkLQgDazT4Wo3_WAqll7l1REr)
   guide: スプリントゴールはスプリントの唯一の目的である。<br>スプリントゴールは開発者が確約するものだが、スプリントゴールを達成するために必要となる作業に対しては柔軟性をもたらす。
   guide_url: /ja/slicedscrumguide#sprint-backlog
-  fits: 航路は変わっても、Xは動きません。
+  fits: ルートは変わっても、Xは動きません。
   posts:
   - the-treasure-map
   - the-flag-we-plant-together
@@ -470,7 +470,7 @@ parts:
     original: Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)
   guide: 完成の定義とは、プロダクトの品質基準を満たすインクリメントの状態を示した正式な記述である。<br>プロダクトバックログアイテムが完成の定義を満たしたときにインクリメントが誕生する。<br>開発者は完成の定義に準拠する必要がある。
   guide_url: /ja/slicedscrumguide#increment
-  fits: 錠と鍵がいっしょになって、完成の定義になります。基準と、それを満たすものです。弱い錠では、何も守れません。
+  fits: 錠と鍵が一緒になって、完成の定義になります。基準と、それを満たすものです。弱い錠では、何も守れません。
   posts:
   - the-treasure-map
   - one-sprint-behind-and-code-complete
@@ -517,7 +517,7 @@ parts:
     original: Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)
   guide: 創発的なプロセスや作業は、作業を実行する人とその作業を受け取る人に見える必要がある。<br>透明性によって検査が可能になる。<br>透明性のない検査は、誤解を招き、ムダなものである。
   guide_url: /ja/slicedscrumguide#transparency
-  fits: 透明性はガラスです。ガラスだけでは、ただそこにあるだけです。ゴーグルの中に収まって、はじめて役に立ちます。
+  fits: 透明性はガラスです。ガラスだけでは、ただそこにあるだけです。ダイビングマスクの中に収まって、はじめて役に立ちます。
   ours_note: どこもかしこもガラス張りなのは危険です。これは私たちの注記で、スクラムガイドのものではありません。
   posts:
   - scrum-is-a-mirror
@@ -529,7 +529,7 @@ parts:
 - id: inspection
   name: 検査
   section: theory
-  picture: 身につけたゴーグル
+  picture: 身につけたダイビングマスク
   icon:
     src: /images/lake/parts/inspection.webp
     width: 160
@@ -538,7 +538,7 @@ parts:
     original: Drawings/Mask.png
   guide: スクラムの作成物と合意されたゴールに向けた進捗状況は、頻繁かつ熱心に検査されなければならない。<br>検査によって適応が可能になる。<br>適応のない検査は意味がないとされる。
   guide_url: /ja/slicedscrumguide#inspection
-  fits: 透明性のガラスは、ゴーグルの中に収まります。ゴーグルを身につけて、見ます。検査が適応を可能にします。
+  fits: 透明性のガラスは、ダイビングマスクの中に収まります。マスクを身につけて、見ます。検査が適応を可能にします。
   posts:
   - scrum-is-a-mirror
   boxes:
@@ -562,7 +562,7 @@ parts:
     original: Adaption.png (id 1ZMXlJvmhFdS8nD3y9rT5VvfuZEH6ftSz)
   guide: それ以上の逸脱を最小限に抑えるため、できるだけ早く調整しなければならない。<br>スクラムチームは検査によって新しいことを学んだ瞬間に適応することが期待されている。
   guide_url: /ja/slicedscrumguide#adaptation
-  fits: 腕時計は「できるだけ早く」へのうなずきです。問題が見えても、行動しなければ意味がありません。舵輪はデイリースクラムにあります。
+  fits: 腕時計は「できるだけ早く」を表しています。問題が見えても、行動しなければ意味がありません。舵輪はデイリースクラムにあります。
   posts:
   - scrum-is-a-mirror
   - the-daily-scrum-is-the-helm
@@ -584,7 +584,7 @@ parts:
     original: repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)
   guide: スクラムが成功するかどうかは、次の 5 つの価値基準を実践できるかどうかにかかっている。<br>確約(Commitment)、集中(Focus)、公開(Openness)、尊敬(Respect)、勇気(Courage)
   guide_url: /ja/slicedscrumguide#scrum-values
-  fits: すべてが乗っている土台です。生きていない価値基準は、穴になります。
+  fits: すべてが乗っている土台です。実践されていない価値基準は、穴になります。
   posts:
   - values-as-bedrock
   - courage-is-like-what
@@ -592,7 +592,7 @@ parts:
 - id: commitment
   name: 確約
   section: values
-  picture: いっしょに立てる旗
+  picture: 一緒に立てる旗
   icon:
     src: /images/lake/parts/commitment.webp
     width: 104
@@ -601,8 +601,8 @@ parts:
     original: 5 values/Commitment.png
   guide: スクラムチームは、ゴールを達成し、お互いにサポートすることを確約する。
   guide_url: /ja/slicedscrumguide#scrum-values
-  fits: 上から渡されるのではなく、いっしょに立てます。旗が表すのは価値基準だけです。
-  ours_note: 旗は大きすぎて、ひとりでは立てられません。だから、お互いに、プロダクトゴールに、スプリントゴールに確約し、いっしょに完成の定義を守ります。封蝋、X、錠は、3つの作成物の確約です。
+  fits: 上から渡されるのではなく、一緒に立てます。旗が表すのは、価値基準としての確約だけです。
+  ours_note: 旗は大きすぎて、ひとりでは立てられません。だから、お互いと、プロダクトゴールと、スプリントゴールに確約し、一緒に完成の定義を守ります。封蝋、X、錠は、3つの作成物の確約です。
   posts:
   - values-as-bedrock
   - the-flag-we-plant-together
@@ -664,7 +664,7 @@ parts:
     original: 5 values/Openness.png
   guide: スクラムチームとステークホルダーは、作業や課題を公開する。
   guide_url: /ja/slicedscrumguide#scrum-values
-  fits: 洞窟は透明性が低い場所です。壁に映る影は、アジャイル劇場です。
+  fits: 洞窟は透明性が低い場所です。壁に映る影は、見せかけのアジャイルです。
   ours_note: 洞窟には牙があります。それは境界です。洞窟を出て、意見の違う人たちにも開かれる気持ちを持つとともに、自分自身の限界も知っておきましょう。
   posts:
   - values-as-bedrock
@@ -685,7 +685,7 @@ parts:
     original: 5 values/Respect.png
   guide: スクラムチームのメンバーは、お互いに能力のある独立した個人として尊敬し、一緒に働く人たちからも同じように尊敬される。
   guide_url: /ja/slicedscrumguide#scrum-values
-  fits: ほかの人を有能だと見て、自分も同じように見てもらえます。
+  fits: ほかの人を能力のある人として尊敬し、自分も同じように尊敬されます。
   posts:
   - values-as-bedrock
   boxes:
@@ -793,7 +793,7 @@ parts:
     original: repo images/blog/octopus.webp (John's own drawing)
   guide: 完成の定義を忠実に守ることにより品質を作り込む。<br>品質を低下させない。<br>完成の定義を満たさない限り、作業をインクリメントの一部と見なすことはできない。
   guide_url: /ja/slicedscrumguide#increment
-  fits: 宝箱とスプリントに巻きつき、価値を奪います。
+  fits: 宝箱とスプリントに巻きつき、価値を盗みます。
   ours_note: スクラムガイドは「技術的負債」という言葉を使っていません。技術的負債は私たちの絵で、ガイドのものではありません。完成に届かないものを完成として通すたびに、タコの腕が1本増え、スプリントごとに宝箱が開けにくくなります。
   posts:
   - the-octopus-that-steals-the-treasure
@@ -806,10 +806,10 @@ ui:
   panel_back: 絵に戻る
   panel_pick: レイクの部分を選んでください
   panel_pick_text: 絵の枠で囲まれた部分を、クリック、タップ、またはTabキーで選んでください。絵から離れずに、ここに詳細が開きます。
-  panel_tags: それぞれの要素には、スクラムガイドにあるアイデアなら<span class="badge badge-primary">ガイド</span>、そうでなければ<span class="badge badge-warning">私たちの</span>というタグがついています。
-  panel_cta: これは、Deep Diveでいっしょに探検する絵です。チームで試してみませんか？ <a class="btn btn-sm btn-primary ml-1" href="/ja/team">チーム向け</a>
+  panel_tags: それぞれの要素には、スクラムガイドにあるアイデアなら<span class="badge badge-primary">ガイド</span>、そうでなければ<span class="badge badge-warning">独自</span>というタグがついています。
+  panel_cta: これは、Deep Diveで一緒に探検する絵です。チームで試してみませんか？ <a class="btn btn-sm btn-primary ml-1" href="/ja/team">チーム向け</a>
   practices: プラクティス
-  practices_intro: チームがいっしょに行い、つくり出すもの：3つの責任、5つのイベント、3つの作成物で、それぞれの作成物に確約があります。<a href="/ja/slicedscrumguide" >スクラムガイド2020の日本語訳（スライス版）を読む</a>。
+  practices_intro: チームが一緒に行い、つくり出すもの：3つの責任、5つのイベント、3つの作成物で、それぞれの作成物に確約があります。<a href="/ja/slicedscrumguide" >スクラムガイド2020の日本語訳（スライス版）を読む</a>。
   with: と
   show_elements: '[n]個の要素を表示'
   show_element: 1個の要素を表示
@@ -818,10 +818,10 @@ ui:
   read_more_in: 詳しくは
   back_to_picture: 絵に戻る
   licence_note: 「スクラムガイドの内容」の各行は、Ken SchwaberとJeff Sutherlandによる<a href="https://scrumguides.org/scrum-guide.html">2020年版スクラムガイド</a>の公式日本語訳から、そのまま引用しています（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）。英語版のページにある要約とは、少し違う箇所があります。ガイドの文言を1行ずつ並べたものは、<a href="/ja/slicedscrumguide">スライス版スクラムガイド</a>にあります。
-  badge_ours: 私たちの
+  badge_ours: 独自
   badge_guide: ガイド
   l_picture: レイクの絵
-  l_guide: 公式の日本語訳より（スクラムガイド）
+  l_guide: スクラムガイド（公式日本語訳）より
   l_read_guide: スライス版スクラムガイドで読む
   l_fits: なぜ合うのか
   l_ours: 私たちの絵

@@ -403,7 +403,7 @@ parts:
     original: "Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)"
   guide: The work and the process are visible to those doing it and those receiving it.
   guide_url: https://scrumguides.org/scrum-guide.html#transparency
-  fits: Transparency is glass. On its own, glass is just what it is. It is only useful once it sits inside the goggles.
+  fits: Transparency is glass. On its own, glass is just what it is. It is only useful once it sits inside the diving mask.
   ours_note: Glass everywhere is dangerous. That is our own note, not the Guide's.
   posts: [scrum-is-a-mirror]
   boxes:
@@ -411,7 +411,7 @@ parts:
 - id: inspection
   name: Inspection
   section: theory
-  picture: Embodied goggles
+  picture: An embodied diving mask
   icon:
     src: /images/lake/parts/inspection.webp
     width: 160
@@ -420,7 +420,7 @@ parts:
     original: "Drawings/Mask.png"
   guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
   guide_url: https://scrumguides.org/scrum-guide.html#inspection
-  fits: The glass of transparency sits inside the goggles. You embody them and look. Inspection enables adaptation.
+  fits: The glass of transparency sits inside the diving mask. You embody it and look. Inspection enables adaptation.
   posts: [scrum-is-a-mirror]
   boxes:
   - [29.9, 73.42, 10.45, 5.33]
