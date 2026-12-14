@@ -12,7 +12,7 @@ layout: default
 
       {% if page.lake_topics %}<p class="mb-2">{% for t in page.lake_topics %}{% assign td = site.data.blog_topics | where: "name", t | first %}<a href="/ja/blog#{{ td.slug }}" class="badge badge-light border blog-topic">{{ td.name_ja }}</a> {% endfor %}</p>{% endif %}
 
-      <p class="text-muted">セッション：{% if page.show_day %}{{ page.date | date: "%Y年%-m月%-d日" }}{% else %}{{ page.date | date: "%Y年%-m月" }}{% endif %}{% if page.author %} · {{ page.author }}{% endif %}</p>
+      <p class="text-muted">セッション：{% if page.show_day %}{{ page.date | date: "%Y年%-m月%-d日" }}{% else %}{{ page.date | date: "%Y年%-m月" }}{% endif %}{% if page.author %}｜{{ page.author }}{% endif %}</p>
 
       {% if page.image %}
       <img src="{{ page.image }}" alt="{{ page.image_alt | escape }}" class="img-fluid blog-post-image{% if page.image_large %} blog-post-image-large{% endif %} mb-4" width="{{ page.image_width }}" height="{{ page.image_height }}">

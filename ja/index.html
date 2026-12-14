@@ -45,10 +45,10 @@ seo_title: "Scrum Lake：メタファーで探る、共創型スクラムワー�
             <a href="{% include ja/url.html path='/lake' %}" class="d-block">
                 <picture>
                     <source srcset="/images/scrumlakecanvas.webp" type="image/webp">
-                    <img src="/images/scrumlakecanvas.png" width="1200" height="1230" class="img-fluid" alt="Scrum Lakeのワークショップボード：グループでいっしょに潜る湖。レイクを探検しましょう。" fetchpriority="high">
+                    <img src="/images/scrumlakecanvas.png" width="1200" height="1230" class="img-fluid" alt="Scrum Lakeのワークショップボード：グループで一緒に潜る湖。レイクを探検しましょう。" fetchpriority="high">
                 </picture>
             </a>
-            <p class="small text-muted mt-2">いっしょに潜るボードです。<a href="{% include ja/url.html path='/lake' %}">レイクを探検</a>して、気になる部分をクリックしてみてください。</p>
+            <p class="small text-muted mt-2">一緒に潜るボードです。<a href="{% include ja/url.html path='/lake' %}">レイクを探検</a>して、気になる部分をクリックしてみてください。</p>
 
         </div>
     </div>
@@ -102,12 +102,12 @@ seo_title: "Scrum Lake：メタファーで探る、共創型スクラムワー�
     <h2 class="featurette-heading">レイクからの<span class="text-muted"> 最新の物語</span></h2>
 
     <div class="row">
-    {% for post in site.posts limit:3 %}
-        {% include blog-card.html post=post %}
+    {% for post in site.posts_ja limit:3 %}
+        {% include ja/blog-card.html post=post %}
     {% endfor %}
     </div>
 
-    <p class="mb-5"><a href="{% include ja/url.html path='/blog' %}">ブログで物語をすべて読む</a>（英語）</p>
+    <p class="mb-5"><a href="{% include ja/url.html path='/blog' %}">ブログで物語をすべて読む</a></p>
 
     {% capture team_line %}Scrum Lakeをチームに：{{ site.private_workshop.max_people }}人まで{% include price-private.html %}{% include ja/vat-plus.html %}。{% endcapture %}
     {% include enquiry-strip.html line=team_line href="/ja/team" button="仕組みを見る" %}

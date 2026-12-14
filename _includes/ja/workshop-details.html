@@ -1,6 +1,6 @@
 <div class="card mb-4" id="workshop-details">
     <div class="card-body">
-        <h2 class="h4">実施内容</h2>
+        <h2 class="h4">開催の詳細</h2>
         <ul class="mb-0">
             <li><strong>時間：</strong>Deep DiveとLakesideは2時間、Taste of Scrum Lakeは45分</li>
             <li><strong>場所：</strong>オンライン。ビデオ通話と、事前にリンクをお送りする共有Miroキャンバスを使います</li>
@@ -8,7 +8,7 @@
             <li><strong>研修ではありません：</strong>実践者どうしのファシリテーション付きの対話です</li>
             <li><strong>ファシリテーター：</strong><a href="{% include ja/url.html path='/facilitators#john-albrecht' %}">John Albrecht</a>。必要に応じて<a href="{% include ja/url.html path='/facilitators#ryan-brook' %}">Ryan Brook</a>、<a href="{% include ja/url.html path='/facilitators#kay-wagner' %}">Kay Wagner</a>、<a href="{% include ja/url.html path='/facilitators#scott-richards' %}">Scott Richards</a>がサポートします。</li>
             <li><strong>料金：</strong>
-                {% if site.public_workshops_listed %}公開日程は<a href="{{ site.box_office_url }}">Ticket Tailor</a>に掲載しています。チケットは英国のVAT込みで{% include price-public.html %}、英国外では{% include price-public-row.html %}です。{% else %}公開ワークショップのチケットは、英国のVAT込みで{% include price-public.html %}、英国外では{% include price-public-row.html %}です。日程が決まり次第<a href="{{ site.box_office_url }}">Ticket Tailor</a>に掲載します。<a href="{% include ja/url.html path='/book#notify-me' %}">お知らせを希望する</a>こともできます。{% endif %}
+                {% if site.public_workshops_listed %}公開日程は<a href="{{ site.box_office_url }}">Ticket Tailor</a>に掲載しています。チケットは英国のVAT込みで{% include price-public.html %}、英国外では{% include price-public-row.html %}です。{% else %}公開ワークショップのチケットは、英国のVAT込みで{% include price-public.html %}、英国外では{% include price-public-row.html %}です。日程が決まり次第<a href="{{ site.box_office_url }}">Ticket Tailor</a>に掲載します。<a href="{% include ja/url.html path='/book#notify-me' %}">お知らせ</a>の登録もできます。{% endif %}
                 貸切ワークショップは{{ site.private_workshop.max_people }}人まで{% include price-private.html %}です（<a href="{% include ja/url.html path='/team' %}">詳しく見る</a>）。{% include ja/vat-price-note.html %}</li>
         </ul>
     </div>

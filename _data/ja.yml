@@ -21,10 +21,10 @@ navigation:
     url: /ja/blog
   - title: お申し込み
     url: /ja/book
-footer_navigate: ナビゲーション
+footer_navigate: メニュー
 footer_legal: 法的情報
 footer_legal_note: （法的情報のページは英語です）
-footer_connect: つながる
+footer_connect: フォロー・お問い合わせ
 footer_linkedin: LinkedInで最新情報
 footer_box_office: Ticket Tailorのチケット販売
 footer_story: Scrum Lakeの物語
@@ -38,7 +38,7 @@ trustpilot_label: 素晴らしい
 trustpilot_aria: Trustpilotのレビュー[reviews]件で、5点満点中[score]点
 trustpilot_text: Trustpilotのレビュー[reviews]件、5点満点中[score]点
 strip_aria: Scrum Lakeのワークショップに参加する
-strip_line: 身に覚えがありますか？ ワークショップに持ち寄ってみましょう。
+strip_line: 心当たりはありますか？ ワークショップに持ち寄ってみましょう。
 strip_button: 参加方法を見る
 strip_team_pre: チームで参加しますか？
 strip_team_link: 貸切ワークショップを見る
