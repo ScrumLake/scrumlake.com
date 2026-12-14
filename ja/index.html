@@ -102,7 +102,8 @@ seo_title: "Scrum Lake：メタファーで探る、共創型スクラムワー�
     <h2 class="featurette-heading">レイクからの<span class="text-muted"> 最新の物語</span></h2>
 
     <div class="row">
-    {% for post in site.posts_ja limit:3 %}
+    {% assign latest_ja = site.posts_ja | sort: "date" | reverse %}
+    {% for post in latest_ja limit:3 %}
         {% include ja/blog-card.html post=post %}
     {% endfor %}
     </div>

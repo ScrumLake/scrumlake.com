@@ -97,7 +97,7 @@
       {% for s in m.sections %}
       <section class="lake-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title">
         <h2 class="featurette-heading mt-4" id="{{ s.id }}-title">{{ s.name }}{% if s.ours %} <span class="badge badge-warning lake-tag">{{ ui.badge_ours }}</span>{% endif %}</h2>
-        {% if s.summary %}<p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if page.lang == 'ja' %}{% assign spj = site.posts_ja | where: "ja_slug", s.post | first %}{% if spj %}{% assign sp = spj %}{% endif %}{% endif %}{% if sp %} {{ ui.read_more_in }} <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>{% endif %}
+        {% if s.summary %}<p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if page.lang == 'ja' %}{% assign spj = site.posts_ja | where: "ja_slug", s.post | first %}{% if spj %}{% assign sp = spj %}{% endif %}{% endif %}{% if sp %} {{ ui.read_more_in }} <a href="{{ sp.url }}">{{ sp.title }}</a>{% if ui.read_more_after %}{{ ui.read_more_after }}{% else %}.{% endif %}{% endif %}</p>{% endif %}
         {% if s.image %}
         <figure class="lake-section-figure">
           <img class="img-fluid{% if s.image.class %} {{ s.image.class }}{% endif %}" src="{{ s.image.src }}" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="{{ s.image.alt }}" loading="lazy" decoding="async">
@@ -132,7 +132,7 @@
 
       <section class="lake-section" id="depth-levels" aria-labelledby="depth-levels-title">
         <h2 class="featurette-heading mt-4" id="depth-levels-title">{{ ui.depths_heading }} <span class="badge badge-warning lake-tag">{{ ui.badge_ours }}</span></h2>
-        <p>{{ ui.depths_intro }}{% assign mp = site.posts | where: "slug", "scrum-is-a-mirror" | first %}{% if page.lang == 'ja' %}{% assign mpj = site.posts_ja | where: "ja_slug", "scrum-is-a-mirror" | first %}{% if mpj %}{% assign mp = mpj %}{% endif %}{% endif %}{% if mp %} {{ ui.read_more_in }} <a href="{{ mp.url }}">{{ mp.title }}</a>.{% endif %}</p>
+        <p>{{ ui.depths_intro }}{% assign mp = site.posts | where: "slug", "scrum-is-a-mirror" | first %}{% if page.lang == 'ja' %}{% assign mpj = site.posts_ja | where: "ja_slug", "scrum-is-a-mirror" | first %}{% if mpj %}{% assign mp = mpj %}{% endif %}{% endif %}{% if mp %} {{ ui.read_more_in }} <a href="{{ mp.url }}">{{ mp.title }}</a>{% if ui.read_more_after %}{{ ui.read_more_after }}{% else %}.{% endif %}{% endif %}</p>
         <dl class="lake-depths">
           {% for d in m.depths %}
           <div class="lake-depth" id="{{ d.id }}"><dt>{{ d.name }}</dt><dd>{{ d.summary }}</dd></div>
