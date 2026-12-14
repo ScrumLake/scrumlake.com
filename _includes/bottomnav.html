@@ -80,6 +80,9 @@
                     </li>
 
 {% endfor %}
+{% if lang == 'ja' %}
+                    <li>{% if page.url == '/ja/legal' %}{{ t.legal_link }}{% else %}<a class="text-muted" href="/ja/legal">{{ t.legal_link }}</a>{% endif %}</li>
+{% endif %}
 
                     <li><a class="text-muted cookie-settings" id="cookie-settings" href="/legal/cookies">{{ t.footer_cookie_settings }}</a></li>
 
@@ -107,6 +110,7 @@
             </div>
         </div>
     </div>
+
 
     <div class="container">
         <div class="row">
