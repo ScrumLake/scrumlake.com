@@ -336,7 +336,7 @@ parts:
     original: ContainsACommitment.png (id 1CcxDkmIQX6JTxRxTwDaB_XQVbYHPGe7w), left half
   guide: スクラムの作成物は、作業や価値を表している。<br>各作成物には、透明性と集中を高める情報を提供する「確約(コミットメント)」が含まれている。<br>プロダクトバックログのためのプロダクトゴール<br>スプリントバックログのためのスプリントゴール<br>インクリメントのための完成の定義
   guide_url: /ja/slicedscrumguide#scrum-artifacts
-  fits: 湖の上にある3つのもので、それぞれに約束がついてきます。
+  fits: 湖の上にある3つのもので、それぞれに確約がついてきます。
   posts:
   - the-treasure-map
   boxes:

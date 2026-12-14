@@ -36,4 +36,4 @@ Scrum Lakeでは、[インクリメント](/lake#increment)は宝箱で、完成
 
 **あなたの箱に巻きついているタコの腕は、何本ですか？**
 
-*次の物語：チームをつなぎとめる約束、{% include ja/next-story.html slug='the-flag-we-plant-together' title='いっしょに立てる旗' %}。*
+*次の物語：チームをつなぎとめる確約、{% include ja/next-story.html slug='the-flag-we-plant-together' title='いっしょに立てる旗' %}。*
