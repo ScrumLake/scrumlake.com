@@ -1,0 +1,35 @@
+---
+permalink: /ja/book
+lang: ja
+layout: default
+title: ワークショップに申し込む
+description: "次の公開Scrum Lakeワークショップへのお申し込み、次回日程のお知らせの登録、チームや実践コミュニティ向けの貸切Scrum Lakeワークショップのご相談はこちらです。"
+seo_title: "Scrum Lakeワークショップ、または貸切セッションのお申し込み"
+---
+
+
+<div class="container">
+
+  <h1 class="display-4">{{page.title}}</h1>
+
+  {% if site.public_workshops_listed %}
+  <h2 class="featurette-heading">次の
+    <span class="text-muted"> Scrum Lakeワークショップに潜る</span>
+  </h2>
+  {% include ja/book.html %}
+  {% else %}
+  <h2 class="featurette-heading">いまは公開の日程がありません。
+    <span class="text-muted"> 参加する方法は2つあります。</span>
+  </h2>
+  {% endif %}
+
+  {% include ja/private-workshops.html quote=true %}
+
+  {% include ja/notify-me.html %}
+
+  {% include ja/workshop-details.html %}
+
+  <p class="text-muted">メールアドレスは、ご返信のためだけに使います。取り扱いについては<a href="/legal/privacy">プライバシーポリシー</a>（英語）をご覧ください。</p>
+  <p class="text-muted">ミートアップで45分のTaste of Scrum Lakeを開きたいですか？ <a href="mailto:{{ site.contact_email }}?subject=Taste%20of%20Scrum%20Lake">お気軽にご連絡ください。</a></p>
+
+</div>

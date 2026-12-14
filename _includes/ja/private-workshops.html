@@ -1,0 +1,17 @@
+<div class="jumbotron py-4 my-4 clearfix" style="background-color: #e3f2fd;" id="private">
+    <img class="float-md-right ml-md-4 mb-3" src="/images/lake/parts/scrum-team.webp" width="110" height="83" alt="" loading="lazy">
+    <h2 class="h3">チーム向け</h2>
+    <p class="mb-3">
+        2時間、オンラインで、{{ site.private_workshop.max_people }}人まで。ファシリテーターは<a href="{% include ja/url.html path='/facilitators#john-albrecht' %}">John Albrecht</a>で、必要に応じて<a href="{% include ja/url.html path='/facilitators#ryan-brook' %}">Ryan Brook</a>、<a href="{% include ja/url.html path='/facilitators#kay-wagner' %}">Kay Wagner</a>、<a href="{% include ja/url.html path='/facilitators#scott-richards' %}">Scott Richards</a>がサポートします。
+        {% include price-private.html %}{% include ja/vat-plus.html %}。<a href="{% include ja/url.html path='/team' %}">仕組みを見る</a>。
+        参加者と、困っていることをお知らせください。できるだけ早く日程をお返事するよう努めます。
+    </p>
+    {% include ja/enquiry-button.html %}
+    {% if include.quote %}{% assign q = site.data.testimonials | first %}
+    <figure class="mt-4 mb-0">
+        <blockquote class="blockquote mb-1" lang="en"><p class="mb-0 h6 font-weight-normal">“{{ q.quote }}”</p></blockquote>
+        <p class="small mb-1"><span class="badge badge-light border">日本語訳</span> 「{{ q.quote_ja }}」</p>
+        <figcaption class="small text-muted">{{ q.name }}{% if q.place %}、{{ q.place }}{% endif %}、<span lang="en">{{ q.date }}</span>。<a href="{{ q.review_url }}" rel="nofollow noopener">レビューを読む（英語）</a></figcaption>
+    </figure>
+    {% endif %}
+</div>
