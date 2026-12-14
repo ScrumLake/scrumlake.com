@@ -44,7 +44,7 @@ sections:
   name: Scrum theory
   show_ids: [empiricism-and-lean, lean-thinking]
   fold_ids: [transparency, inspection, adaptation]
-  fold_label: Show the 3 elements of empiricism
+  fold_label: Show the 3 pillars of empiricism
 - id: values
   name: Scrum values
   show_ids: [five-values]
@@ -583,7 +583,7 @@ parts:
     height: 95
     alt: "A small orange fish, the rules of Scrum"
     original: "other/Rule.png"
-  guide: The Guide says the rules guide the relationships and interactions, and that leaving parts out covers up problems.
+  guide: The Guide says the rules guide the relationships and interactions, and that leaving elements out covers up problems.
   guide_url: https://scrumguides.org/scrum-guide.html#purpose-of-the-scrum-guide
   fits: They swim across the whole of Scrum.
   posts: [scrum-is-a-mirror, digging-the-hole-deeper]
