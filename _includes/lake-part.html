@@ -1,29 +1,30 @@
 {% assign part = include.part %}
+{% if page.lang == 'ja' %}{% assign ui = site.data.lake_model_ja.ui %}{% else %}{% assign ui = site.data.lake_model.ui %}{% endif %}
 <div class="col-md-6 mb-4">
   <article class="card h-100 lake-part" id="{{ part.id }}" aria-labelledby="{{ part.id }}-title">
     <div class="card-body">
       {% if part.icon %}<img class="lake-icon{% if part.icon.wide %} lake-icon-wide{% endif %}" src="{{ part.icon.src }}" width="{{ part.icon.width }}" height="{{ part.icon.height }}" alt="{{ part.icon.alt }}" loading="lazy" decoding="async">{% endif %}
-      <h3 class="h5 card-title" id="{{ part.id }}-title">{{ part.name }} {% if part.ours %}<span class="badge badge-warning lake-tag">Ours</span>{% else %}<span class="badge badge-primary lake-tag">Guide</span>{% endif %}</h3>
-      {% if part.commitment_of %}{% assign of = site.data.lake_model.parts | where: "id", part.commitment_of | first %}<p class="small text-muted mb-2">The commitment for the {{ of.name }}</p>{% endif %}
+      <h3 class="h5 card-title" id="{{ part.id }}-title">{{ part.name }} {% if part.ours %}<span class="badge badge-warning lake-tag">{{ ui.badge_ours }}</span>{% else %}<span class="badge badge-primary lake-tag">{{ ui.badge_guide }}</span>{% endif %}</h3>
+      {% if part.commitment_of %}{% if page.lang == 'ja' %}{% assign of = site.data.lake_model_ja.parts | where: "id", part.commitment_of | first %}{% else %}{% assign of = site.data.lake_model.parts | where: "id", part.commitment_of | first %}{% endif %}<p class="small text-muted mb-2">{{ ui.l_commitment_for | replace: '[name]', of.name }}</p>{% endif %}
       <dl class="mb-0">
-        <dt>The lake picture</dt>
+        <dt>{{ ui.l_picture }}</dt>
         <dd>{{ part.picture }}</dd>
-        <dt>What the Scrum Guide says</dt>
-        <dd>{{ part.guide }}{% if part.guide_url %} <a href="{{ part.guide_url }}" target="_blank" rel="noopener">Read it in the Guide</a>{% endif %}</dd>
+        <dt>{{ ui.l_guide }}</dt>
+        <dd>{{ part.guide }}{% if part.guide_url %} <a href="{{ part.guide_url }}"{% if part.guide_url contains "http" %} target="_blank" rel="noopener"{% endif %}>{{ ui.l_read_guide }}</a>{% endif %}</dd>
         {% if part.fits %}
-        <dt>Why it fits</dt>
+        <dt>{{ ui.l_fits }}</dt>
         <dd>{{ part.fits }}</dd>
         {% endif %}
         {% if part.ours_note %}
-        <dt>Our picture <span class="badge badge-warning lake-tag">Ours</span></dt>
+        <dt>{{ ui.l_ours }} <span class="badge badge-warning lake-tag">{{ ui.badge_ours }}</span></dt>
         <dd>{{ part.ours_note }}</dd>
         {% endif %}
         {% if part.posts %}
-        <dt>Read the story</dt>
-        <dd class="mb-0">{% for slug in part.posts %}{% assign found = site.posts | where: "slug", slug | first %}{% if found %}<a href="{{ found.url }}">{{ found.title }}</a>{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</dd>
+        <dt>{{ ui.l_story }}</dt>
+        <dd class="mb-0">{% for slug in part.posts %}{% assign found = site.posts | where: "slug", slug | first %}{% if page.lang == 'ja' %}{% assign jafound = site.posts | where: "ja_slug", slug | first %}{% if jafound %}{% assign found = jafound %}{% endif %}{% endif %}{% if found %}<a href="{{ found.url }}"{% if page.lang == 'ja' and found.lang != 'ja' %} lang="en"{% endif %}>{{ found.title }}</a>{% if page.lang == 'ja' and found.lang != 'ja' %}（英語）{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</dd>
         {% endif %}
       </dl>
-      {% unless part.boxes %}<p class="small text-muted mt-2 mb-0">Not drawn on the picture.</p>{% endunless %}
+      {% unless part.boxes %}<p class="small text-muted mt-2 mb-0">{{ ui.l_not_drawn }}</p>{% endunless %}
     </div>
   </article>
 </div>
