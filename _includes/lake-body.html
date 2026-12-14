@@ -23,7 +23,7 @@
           <svg x="0" y="0" width="{{ iw }}" height="{{ ih }}" viewBox="0 0 100 100" preserveAspectRatio="none" class="lake-spots">
             {% for part in P %}{% if part.boxes %}
             <a href="#{{ part.id }}" class="lake-spot" data-part="{{ part.id }}">
-              <title>{{ part.name }}: {{ part.picture }}{% if part.ours %}{{ ui.spot_ours }}{% endif %}</title>
+              <title>{{ part.name }}{% if page.lang == 'ja' %}：{% else %}: {% endif %}{{ part.picture }}{% if part.ours %}{{ ui.spot_ours }}{% endif %}</title>
               {% for bx in part.boxes %}<rect x="{{ bx[0] }}" y="{{ bx[1] }}" width="{{ bx[2] }}" height="{{ bx[3] }}" vector-effect="non-scaling-stroke"/>{% endfor %}
             </a>
             {% endif %}{% endfor %}
@@ -60,7 +60,7 @@
       <div class="card h-100 lake-group">
         <div class="card-body">
           <h3 class="h5 mb-1">{% if g.heading_part %}<a href="#{{ g.heading_part }}" class="lake-link" data-part="{{ g.heading_part }}">{{ g.name }}</a>{% else %}{{ g.name }}{% endif %}</h3>
-          <p class="small text-muted mb-2">{% if g.container %}{% assign c = P | where: "id", g.container | first %}<a href="#{{ c.id }}" class="lake-link" data-part="{{ c.id }}">{{ c.name }}</a>: {% endif %}{{ g.note }}</p>
+          <p class="small text-muted mb-2">{% if g.container %}{% assign c = P | where: "id", g.container | first %}<a href="#{{ c.id }}" class="lake-link" data-part="{{ c.id }}">{{ c.name }}</a>{% if page.lang == 'ja' %}：{% else %}: {% endif %}{% endif %}{{ g.note }}</p>
           <ol class="lake-group-list mb-0">
             {% for id in g.items %}{% assign it = P | where: "id", id | first %}
             <li><a href="#{{ it.id }}" class="lake-link" data-part="{{ it.id }}">{{ it.name }}</a>{% assign com = P | where: "commitment_of", it.id | first %}{% if com %} <span class="text-muted">{{ ui.with }}</span> <a href="#{{ com.id }}" class="lake-link" data-part="{{ com.id }}">{{ com.name }}</a>{% endif %}</li>
