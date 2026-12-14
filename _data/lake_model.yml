@@ -299,7 +299,7 @@ parts:
   guide: The long-term objective. It sits in the Product Backlog. One at a time.
   guide_url: https://scrumguides.org/scrum-guide.html#product-backlog
   fits: The seal says what the scroll is for.
-  posts: [the-scroll-and-the-hippos, the-flag-we-plant-together]
+  posts: [the-flag-we-plant-together, the-map-with-no-room-for-the-sea]
   boxes:
   - [85.5, 31.11, 6.35, 5.96]
 - id: sprint-backlog
@@ -403,7 +403,8 @@ parts:
     original: "Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)"
   guide: The work and the process are visible to those doing it and those receiving it.
   guide_url: https://scrumguides.org/scrum-guide.html#transparency
-  fits: Transparency is glass. It is either clear or it isn't.
+  fits: Transparency is glass. On its own, glass is just what it is. It is only useful once it sits inside the goggles.
+  ours_note: Glass everywhere is dangerous. That is our own note, not the Guide's.
   posts: [scrum-is-a-mirror]
   boxes:
   - [43.1, 59.2, 13.5, 5.16]
@@ -419,7 +420,7 @@ parts:
     original: "Drawings/Mask.png"
   guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
   guide_url: https://scrumguides.org/scrum-guide.html#inspection
-  fits: Goggles only help if the values are worn, not just carried.
+  fits: The glass of transparency sits inside the goggles. You embody them and look. Inspection enables adaptation.
   posts: [scrum-is-a-mirror]
   boxes:
   - [29.9, 73.42, 10.45, 5.33]
@@ -427,16 +428,16 @@ parts:
 - id: adaptation
   name: Adaptation
   section: theory
-  picture: "Timely action: the diver's hand and watch"
+  picture: The diver's hand and watch
   icon:
     src: /images/lake/parts/adaptation.webp
     width: 138
     height: 160
     alt: "A diver's hand wearing a diving watch, adaptation"
     original: "Adaption.png (id 1ZMXlJvmhFdS8nD3y9rT5VvfuZEH6ftSz)"
-  guide: Adjust as soon as you learn. Inspection without adaptation is pointless.
+  guide: The adjustment must be made as soon as possible to minimize further deviation. Inspection without adaptation is considered pointless.
   guide_url: https://scrumguides.org/scrum-guide.html#adaptation
-  fits: Seeing the problem is no use unless you act on it in time.
+  fits: The watch is the nod to as soon as possible. Seeing the problem is no use unless you act on it. The wheel stays with the Daily Scrum.
   posts: [scrum-is-a-mirror, the-daily-scrum-is-the-helm]
   boxes:
   - [60.4, 72.89, 10.7, 5.33]
@@ -600,6 +601,7 @@ parts:
     alt: "A shark, the impediments"
   guide: The Scrum Master is accountable for "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-master
+  fits: A shark circling the submarine. We never kill or hunt sharks.
   ours_note: The Scrum Master creates the conditions where impediments surface and are dealt with, at any point in the Sprint. The Daily Scrum is the regular time the Developers identify them. An impediment is resolved, or the team steers clear of it.
 - id: octopus
   name: Technical debt
