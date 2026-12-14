@@ -6,6 +6,8 @@
   review_url: https://www.trustpilot.com/reviews/66909c390dca30f05ab42d8f
   quote: >-
     It's a little bit magic, how Scrum Lake draws you in.
+  title_ja: "Scrum Lakeには魔法がある"
+  quote_ja: "Scrum Lakeに引き込まれる感じは、ちょっとした魔法のようです。"
 - title: Exploring the artefacts
   name: Rick
   place: UK
@@ -13,6 +15,8 @@
   review_url: https://www.trustpilot.com/reviews/694c4d0ef053118a972dffe7
   quote: >-
     Exploring the artifacts, gaining fresh insights, and exchanging experiences was truly enjoyable.
+  title_ja: "作成物を探る"
+  quote_ja: "作成物を探り、新しい気づきを得て、経験を交換するのは、本当に楽しいひとときでした。"
 - title: Fun, Informative Scrum Sessions
   name: Steve S
   place: UK
@@ -22,6 +26,8 @@
     Both were an excellent bitesize view of what Scrum is, how to use it and more importantly how to keep looking
     at what you are doing and making improvements to make the team work better and keep adding increments of
     value. John was great at leading the groups and facilitating discussions.
+  title_ja: "楽しくて学びのあるスクラムのセッション"
+  quote_ja: "どちらも、スクラムとは何か、どう使うか、そして何よりチームがうまく働けるよう、自分たちのやっていることを見直し続け、価値のインクリメントを積み重ねていくことが大切だという点を、手軽に掴める素晴らしい内容でした。Johnはグループを導き、対話を促すのがとても上手でした。"
 - title: The real agile experience
   name: Sally
   place: UK
@@ -30,6 +36,8 @@
   quote: >-
     This is a unique training course, that anyone from the most experienced to an agile newbee would find
     enriching in their agile journey.
+  title_ja: "本物のアジャイル体験"
+  quote_ja: "これはほかにない学びの場で、経験豊富な人からアジャイルの初心者まで、誰にとってもアジャイルの旅を豊かにしてくれるものだと思います。"
 - title: Really productive & interesting
   name: Niamh Murray
   place: Ireland
@@ -39,6 +47,8 @@
     Had a really productive & interesting session with John and the group on the call, I hadn’t come across scrum
     Lake before and I think it’ll be very helpful on our Agile journey and there were a lot of learnings to take
     away.
+  title_ja: "とても実りがあって面白い"
+  quote_ja: "Johnとグループのみなさんとのセッションは、とても実りがあって面白いものでした。Scrum Lakeは初めてでしたが、私たちのアジャイルの旅にきっと役立つと思いますし、持ち帰れる学びがたくさんありました。"
 - title: Honey from the Hive Mind
   name: Nisha Joshi
   photo: /images/testimonials/nisha-joshi.webp
@@ -50,6 +60,8 @@
   quote: >-
     Extremely useful for an exploration of Scrum with fellow practitioners to share our experiences and help
     deepen our understanding. Already looking forward to the next one!
+  title_ja: "集合知から生まれる蜜"
+  quote_ja: "仲間の実践者と一緒にスクラムを探り、経験を共有して理解を深めるのに、とても役立ちました。次回がもう楽しみです！"
 - title: Scrum Lake is mind-expanding
   name: Gregory Miller
   photo: /images/testimonials/gregory-miller.webp
@@ -63,6 +75,8 @@
     your experience. I’d recommend this to anyone looking to grow knowledge and share experiences. The amount of
     [effort] they put into the visuals is truly amazing. It’s also very interactive and not boring at all. You are not
     talked to but rather invited into the conversation.
+  title_ja: "Scrum Lakeは視野を広げてくれる"
+  quote_ja: "Scrum [Lake]は、私がこれまで参加した中で最高のコミュニティの集まりです。経験の有無に関わらず、誰でも温かく迎えてくれます。知識を伸ばし、経験を分かち合いたい人には誰にでもおすすめします。ビジュアルに注がれた[労力]は本当に素晴らしく、とてもインタラクティブで、退屈する場面がまったくありません。一方的に話を聞かされるのではなく、対話に招き入れてもらえます。"
 - title: Diving deep!
   name: Marion Barry
   date: December 2020
@@ -75,6 +89,8 @@
     framework and "dived deep". This was the second session I attended in the Scrum Lake series, and each time I
     am amazed at the visuals, energised by the conversations, and impressed by how John and Ryan create a safe and
     creative space that allows everyone to be open and have meaningful discussions.
+  title_ja: "深く潜る！"
+  quote_ja: "JohnとRyanは今回も、Scrum Lakeという素晴らしいワークショップを作り上げ、スクラムフレームワークの中のイベントを探って「深く潜り」ました。Scrum Lakeシリーズへの参加は2回目でしたが、毎回ビジュアルに驚かされ、対話に元気をもらい、JohnとRyanが誰もがオープンに、意味のある話ができる安心で創造的な場をつくってくれることに感心します。"
 - title: Ryan and John are very professional facilitators
   name: Hosny Ashry
   photo: /images/testimonials/hosny-ashry.webp
@@ -86,6 +102,8 @@
   quote: >-
     I really enjoy the time with Ryan and John they are professional facilitators and I really appreciate the time
     and effort they give to the community. I am looking forward to meet them again in another amazing workshop.
+  title_ja: "RyanとJohnはとてもプロフェッショナルなファシリテーターです"
+  quote_ja: "RyanとJohnと過ごす時間は本当に楽しく、2人はプロのファシリテーターです。コミュニティのために時間と労力を注いでくれることに心から感謝しています。また素晴らしいワークショップでお会いできるのを楽しみにしています。"
 - title: Great opportunity to meet experienced Scrum Masters
   name: Richard Acosta
   photo: /images/testimonials/richard-acosta.webp
@@ -98,3 +116,5 @@
     Amazing opportunity to meet experienced Scrum Masters that can share anecdotes and ideas on how to unblock
     familiar impediments within the team or in the organization based on Scrum theory and values and backed up
     with real experience.
+  title_ja: "経験豊富なスクラムマスターに会える絶好の機会"
+  quote_ja: "経験豊富なスクラムマスターに会える素晴らしい機会です。スクラムの理論と価値基準に基づき、実際の経験に裏打ちされた、チームや組織の中でよくある 妨げを取り除くための逸話やアイデアを共有してもらえます。"

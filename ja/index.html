@@ -2,13 +2,114 @@
 permalink: /ja/
 lang: ja
 layout: default
-noindex: true
-sitemap: false
-title: Scrum Lake（日本語）
-description: "Scrum Lakeの日本語版サイトを準備中です。"
+title: Scrum Lake
+description: "スクラムマスター、コーチ、プロダクトオーナーが、メタファーを使って一緒にスクラムを探る2時間のオンラインワークショップ。公開と貸切があります。"
+seo_title: "Scrum Lake：メタファーで探る、共創型スクラムワークショップ"
 ---
 
-<div class="container">
-    <h1>Scrum Lake</h1>
-    <p class="lead">日本語版のサイトを準備中です。まずは、公式の日本語訳をもとにした<a href="/ja/slicedscrumguide">スライス版スクラムガイド</a>をご覧ください。</p>
+<div class="container marketing">
+
+    <h1 class="display-4">{{page.title}}</h1>
+
+    {% include bubbles.html %}
+
+    <div class="row featurette">
+
+        <div class="col-md-7">
+
+            <h2 class="featurette-heading">チームはスクラムを知っています。<span class="text-muted"> 難しいのは、それを実践し続けることです。</span></h2>
+            <p class="lead">Scrum Lakeは2時間のオンラインワークショップです。すでにスクラムで働いている人たちが、実際の体験談を持ち寄り、「スクラムは湖」という1枚の共通の絵を使って、みんなで深く潜っていきます。スライドも修了証もありません。</p>
+
+            <picture>
+                <source srcset="/images/attendees.webp" type="image/webp">
+                <img src="/images/attendees.png" width="1400" height="475" class="img-fluid" alt="泡の中から笑顔を見せる、過去のScrum Lakeの参加者たち" loading="lazy">
+            </picture>
+            <p class="small text-muted mt-1">2020年から一緒に潜ってきた人たちの一部です。</p>
+
+            <p>{% include ja/who-for.html %}</p>
+
+            <p class="hero-actions">
+                {% if site.public_workshops_listed %}
+                <a class="btn btn-primary btn-lg mb-2" href="{% include ja/url.html path='/book' %}">日程を見て申し込む</a>
+                {% else %}
+                {% if site.mailchimp_form_action %}<a class="btn btn-primary btn-lg mb-2" href="{% include ja/url.html path='/book#notify-me' %}">次の日程のお知らせを受け取る</a>{% else %}<a class="btn btn-primary btn-lg mb-2" href="mailto:{{ site.contact_email }}?subject=Notify%20me%20of%20the%20next%20Scrum%20Lake%20workshop">次の日程のお知らせを受け取る</a>{% endif %}
+                {% endif %}
+                <a class="btn btn-outline-primary btn-lg mb-2" href="{% include ja/url.html path='/expect' %}">体験の内容</a>
+            </p>
+
+            <div class="mb-4">{% include trustpilot-badge.html %}</div>
+
+        </div>
+        <div class="col-md-5">
+
+            <a href="{% include ja/url.html path='/lake' %}" class="d-block">
+                <picture>
+                    <source srcset="/images/scrumlakecanvas.webp" type="image/webp">
+                    <img src="/images/scrumlakecanvas.png" width="1200" height="1230" class="img-fluid" alt="Scrum Lakeのワークショップボード：グループでいっしょに潜る湖。レイクを探検しましょう。" fetchpriority="high">
+                </picture>
+            </a>
+            <p class="small text-muted mt-2">いっしょに潜るボードです。<a href="{% include ja/url.html path='/lake' %}">レイクを探検</a>して、気になる部分をクリックしてみてください。</p>
+
+        </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <div class="row featurette">
+        <div class="col-md-7 order-md-2">
+            <h2 class="featurette-heading">分かち合い、<span class="text-muted"> 協力し、成長する</span></h2>
+            <p class="lead">ワークショップは、集まった人によって形が変わります。あなたはチームの実際の状況を持ち寄り、グループがそれをレイク全体にわたって探ります。価値基準、信頼、経験主義、スクラムイベント、作成物、責任の数々です。</p>
+            <p class="lead">メタファーのおかげで、難しい部分にも親しみやすく入っていけます。いろいろな人が集まることで、ひとりでは得られない視点も手に入ります。</p>
+            <p>Scrum Lakeは<a href="{% include ja/url.html path='/facilitators#john-albrecht' %}">John Albrecht</a>と<a href="{% include ja/url.html path='/facilitators#ryan-brook' %}">Ryan Brook</a>が生み出しました。Johnがファシリテーターを務め、必要に応じてRyan Brook、<a href="{% include ja/url.html path='/facilitators#kay-wagner' %}">Kay Wagner</a>、<a href="{% include ja/url.html path='/facilitators#scott-richards' %}">Scott Richards</a>がサポートします。</p>
+        </div>
+        <div class="col-md-5 order-md-1">
+            <a href="{% include ja/url.html path='/lake#scrum-team' %}" class="d-block" aria-label="レイクの上のスクラムチーム">
+                <picture>
+                    <source srcset="/images/scrummarine.webp" type="image/webp">
+                    <img src="/images/scrummarine.png" width="1100" height="851" class="img-fluid" alt="黄色い潜水艦：Scrum Lakeでは、スクラムチームは潜水艦です" loading="lazy">
+                </picture>
+            </a>
+        </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <div class="row featurette">
+        <div class="col-md-7">
+            <h2 class="featurette-heading">Scrum Lakeに<span class="text-muted"> 潜る</span></h2>
+            <p class="lead"><a href="{% include ja/url.html path='/expect#deep-dive' %}"><strong>Deep Dive</strong></a>が中心となるワークショップです。<a href="{% include ja/url.html path='/expect#lakeside' %}"><strong>Lakeside</strong></a>は実践型のスクラムシミュレーションで、スクラムが初めての方にはこちらが入りやすいです。<a href="{% include ja/url.html path='/expect#taste-of-scrum-lake' %}"><strong>Taste of Scrum Lake</strong></a>はミートアップ向けの45分の入門です。<a href="{% include ja/url.html path='/expect#which-workshop' %}">どれが自分に合う？</a></p>
+            <p class="lead">2020年から、世界中のスクラムマスター、プロダクトオーナー、開発者、コーチとともに、20回を超える公開のScrum Lakeワークショップを開いてきました。</p>
+            <p><a class="w-100 btn btn-lg btn-outline-primary" href="{% include ja/url.html path='/book' %}">次の潜水にご参加ください</a></p>
+        </div>
+        <div class="col-md-5">
+            <a href="{% include ja/url.html path='/lake#sprint' %}" class="d-block" aria-label="レイクの上のスプリント">
+                <picture>
+                    <source srcset="/images/ship.webp" type="image/webp">
+                    <img src="/images/ship.png" width="1000" height="1000" class="img-fluid" alt="海賊船：スプリントは船体、つまり航海の入れ物です" loading="lazy">
+                </picture>
+            </a>
+        </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <h2 class="featurette-heading">参加者の<span class="text-muted"> 声</span></h2>
+
+    {% include ja/testimonials.html limit=2 %}
+
+    <hr class="featurette-divider">
+
+    <h2 class="featurette-heading">レイクからの<span class="text-muted"> 最新の物語</span></h2>
+
+    <div class="row">
+    {% for post in site.posts limit:3 %}
+        {% include blog-card.html post=post %}
+    {% endfor %}
+    </div>
+
+    <p class="mb-5"><a href="{% include ja/url.html path='/blog' %}">ブログで物語をすべて読む</a>（英語）</p>
+
+    {% capture team_line %}Scrum Lakeをチームに：{{ site.private_workshop.max_people }}人まで{% include price-private.html %}{% include ja/vat-plus.html %}。{% endcapture %}
+    {% include enquiry-strip.html line=team_line href="/ja/team" button="仕組みを見る" %}
+
 </div>
