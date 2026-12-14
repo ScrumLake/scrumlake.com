@@ -9,7 +9,7 @@ source: "Scrum Lakeのワークショップ（2020年から開催）より。"
 image: /images/blog/anchor.webp
 image_width: 416
 image_height: 398
-image_alt: ロープに下がった船の錨。Scrum Lakeの絵で、レトロスペクティブを表しています。
+image_alt: ロープに下がった船の錨。Scrum Lakeの絵で、スプリントレトロスペクティブを表しています。
 seo_title: "何も変えないスプリントレトロスペクティブ | Scrum Lake"
 share_image: /images/blog/share-retro-anchor.jpg
 lake_topics: [Events]
