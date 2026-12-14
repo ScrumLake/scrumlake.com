@@ -1,0 +1,11 @@
+{%- comment -%}
+  Link to the Japanese version of a page when it exists, otherwise to the English page.
+  Usage: href="{% include ja/url.html path='/book#notify-me' %}"
+{%- endcomment -%}
+{%- assign ja_parts = include.path | split: '#' -%}
+{%- assign ja_base = ja_parts[0] -%}
+{%- assign ja_candidate = ja_base | prepend: '/ja' -%}
+{%- assign ja_page_urls = site.pages | map: 'url' -%}
+{%- assign ja_post_urls = site.posts | map: 'url' -%}
+{%- assign ja_all_urls = ja_page_urls | concat: ja_post_urls -%}
+{%- if ja_all_urls contains ja_candidate -%}/ja{{ include.path }}{%- else -%}{{ include.path }}{%- endif -%}
