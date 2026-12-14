@@ -44,7 +44,7 @@ sections:
   name: Scrum theory
   show_ids: [empiricism-and-lean, lean-thinking]
   fold_ids: [transparency, inspection, adaptation]
-  fold_label: Show the 3 parts of empiricism
+  fold_label: Show the 3 elements of empiricism
 - id: values
   name: Scrum values
   show_ids: [five-values]

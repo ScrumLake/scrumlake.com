@@ -48,7 +48,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
           <div id="lake-panel-body" aria-live="polite">
             <h2 class="h4" id="lake-panel-title" tabindex="-1">Pick a part of the lake</h2>
             <p>Click, tap or tab to any outlined part of the picture. Its details open here without leaving the picture.</p>
-            <p class="mb-0 small text-muted">Each part is tagged <span class="badge badge-primary">Guide</span> when the idea comes from the Scrum Guide or <span class="badge badge-warning">Ours</span> when it does not.</p>
+            <p class="mb-0 small text-muted">Each element is tagged <span class="badge badge-primary">Guide</span> when the idea comes from the Scrum Guide or <span class="badge badge-warning">Ours</span> when it does not.</p>
           </div>
           <hr>
           <p class="small text-muted mb-0">This is the picture we explore together in a Deep Dive. Want to try it with your team? <a class="btn btn-sm btn-primary ml-1" href="/team">For your team</a></p>
@@ -94,7 +94,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         {% assign gparts = gparts | where_exp: "x", "x.id != g.heading_part" %}
         {% endif %}
         <details class="lake-more">
-          <summary>Show the {{ gparts.size }} {% if gparts.size == 1 %}part{% else %}parts{% endif %}</summary>
+          <summary>Show the {{ gparts.size }} {% if gparts.size == 1 %}element{% else %}elements{% endif %}</summary>
           <div class="row mt-3">
             {% for part in gparts %}{% include lake-part.html part=part %}{% endfor %}
           </div>
@@ -129,7 +129,7 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         </div>
         {% else %}
         <details class="lake-more">
-          <summary>Show the {{ sparts.size }} {% if sparts.size == 1 %}part{% else %}parts{% endif %}</summary>
+          <summary>Show the {{ sparts.size }} {% if sparts.size == 1 %}element{% else %}elements{% endif %}</summary>
           <div class="row mt-3">
             {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
           </div>
