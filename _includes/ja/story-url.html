@@ -1,0 +1,6 @@
+{%- comment -%}
+  URL of the Japanese version of a story (by English slug), or the English story until it exists.
+  Usage: href="{% include ja/story-url.html slug='values-as-bedrock' %}"
+{%- endcomment -%}
+{%- assign story_ja = site.posts_ja | where: "ja_slug", include.slug | first -%}
+{%- if story_ja -%}{{ story_ja.url }}{%- else -%}{%- assign story_en = site.posts | where: "slug", include.slug | first -%}{{ story_en.url }}{%- endif -%}

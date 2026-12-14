@@ -1,0 +1,40 @@
+---
+permalink: /ja/blog
+lang: ja
+layout: default
+title: ブログ
+description: "Scrum Lakeのワークショップから生まれた物語と絵。スクラムマスター、アジャイルコーチ、プロダクトオーナーに向けて、Johnが書いています。"
+seo_title: "Scrum Lakeのブログ：レイクからの物語"
+---
+
+<div class="container">
+
+  <h1 class="display-4">{{page.title}}</h1>
+
+  <h2 class="featurette-heading">レイクからの<span class="text-muted"> 物語</span></h2>
+
+  <p class="lead mb-4">Johnが書いています。Scrum Lakeのワークショップで見えてきたことを、レイクのメタファーを通して語ります。名前は出さず、何度も繰り返し出てくるパターンだけを書いています。</p>
+
+  <div class="blog-filter mb-3" id="blog-filter" data-status-one="[topic]についての物語を[n]件表示しています。" data-status-many="[topic]についての物語を[n]件表示しています。" hidden>
+    <p class="small text-muted mb-2" id="blog-filter-label">表示する物語のテーマ：</p>
+    <div class="d-flex flex-wrap" role="group" aria-labelledby="blog-filter-label">
+      <button type="button" class="btn btn-sm btn-outline-primary mr-2 mb-2" data-topic="all" aria-pressed="true">すべて <span class="blog-filter-count">{{ site.posts_ja.size }}</span></button>
+      {% for t in site.data.blog_topics %}{% assign n = site.posts_ja | where_exp: "p", "p.lake_topics contains t.name" | size %}{% if n > 0 %}
+      <button type="button" class="btn btn-sm btn-outline-primary mr-2 mb-2" data-topic="{{ t.slug }}" aria-pressed="false">{{ t.name_ja }} <span class="blog-filter-count">{{ n }}</span></button>
+      {% endif %}{% endfor %}
+    </div>
+    <p class="small text-muted mb-0" id="blog-filter-status" role="status" aria-live="polite"></p>
+  </div>
+
+  <div class="row" id="blog-list">
+    {% assign ja_posts = site.posts_ja | sort: "date" | reverse %}
+    {% for post in ja_posts %}
+    {% include ja/blog-card.html post=post %}
+    {% endfor %}
+  </div>
+
+  <script src="/js/blog-filter.js" defer></script>
+
+  {% include enquiry-strip.html line="こうした物語を、あなたのワークショップに持ち込みませんか？" href="/ja/team" button="チーム向け" %}
+
+</div>

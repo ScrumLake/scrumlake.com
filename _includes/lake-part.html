@@ -21,7 +21,7 @@
         {% endif %}
         {% if part.posts %}
         <dt>{{ ui.l_story }}</dt>
-        <dd class="mb-0">{% for slug in part.posts %}{% assign found = site.posts | where: "slug", slug | first %}{% if page.lang == 'ja' %}{% assign jafound = site.posts | where: "ja_slug", slug | first %}{% if jafound %}{% assign found = jafound %}{% endif %}{% endif %}{% if found %}<a href="{{ found.url }}"{% if page.lang == 'ja' and found.lang != 'ja' %} lang="en"{% endif %}>{{ found.title }}</a>{% if page.lang == 'ja' and found.lang != 'ja' %}（英語）{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</dd>
+        <dd class="mb-0">{% for slug in part.posts %}{% assign found = site.posts | where: "slug", slug | first %}{% if page.lang == 'ja' %}{% assign jafound = site.posts_ja | where: "ja_slug", slug | first %}{% if jafound %}{% assign found = jafound %}{% endif %}{% endif %}{% if found %}<a href="{{ found.url }}"{% if page.lang == 'ja' and found.lang != 'ja' %} lang="en"{% endif %}>{{ found.title }}</a>{% if page.lang == 'ja' and found.lang != 'ja' %}（英語）{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endif %}{% endfor %}</dd>
         {% endif %}
       </dl>
       {% unless part.boxes %}<p class="small text-muted mt-2 mb-0">{{ ui.l_not_drawn }}</p>{% endunless %}

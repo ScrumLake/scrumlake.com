@@ -20,12 +20,14 @@
 }
 </script>
 {% endif %}
-{% if page.layout == "post" %}
+{% if page.layout == "post" or page.layout == "post_ja" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": {{ page.title | jsonify }},
+  {% if page.lang == "ja" %}"inLanguage": "ja",
+  {% endif %}
   "description": {{ page.description | jsonify }},
   "image": "{{ page.share_image | default: page.image | default: '/images/share-default.jpg' | absolute_url }}",
   "datePublished": "{{ page.date | date_to_xmlschema }}",

@@ -1,0 +1,47 @@
+---
+layout: default
+---
+
+<div class="container">
+  <div class="row justify-content-center">
+    <article class="col-lg-8 blog-post">
+
+      <p class="mt-3 mb-2"><a href="/ja/blog">すべての物語</a></p>
+
+      <h1 class="display-4">{{ page.title }}</h1>
+
+      {% if page.lake_topics %}<p class="mb-2">{% for t in page.lake_topics %}{% assign td = site.data.blog_topics | where: "name", t | first %}<a href="/ja/blog#{{ td.slug }}" class="badge badge-light border blog-topic">{{ td.name_ja }}</a> {% endfor %}</p>{% endif %}
+
+      <p class="text-muted">セッション：{% if page.show_day %}{{ page.date | date: "%Y年%-m月%-d日" }}{% else %}{{ page.date | date: "%Y年%-m月" }}{% endif %}{% if page.author %} · {{ page.author }}{% endif %}</p>
+
+      {% if page.image %}
+      <img src="{{ page.image }}" alt="{{ page.image_alt | escape }}" class="img-fluid blog-post-image{% if page.image_large %} blog-post-image-large{% endif %} mb-4" width="{{ page.image_width }}" height="{{ page.image_height }}">
+      {% endif %}
+
+      {% if page.source %}
+      <p class="font-italic text-muted">{{ page.source }}</p>
+      {% endif %}
+
+      {{ content }}
+
+      {% if page.next_ja_slug %}
+      {% assign next_en = site.posts | where: "slug", page.next_ja_slug | first %}
+      {% assign next_ja = site.posts_ja | where: "ja_slug", page.next_ja_slug | first %}
+      {% if next_ja %}
+      <p class="next-story mt-5 mb-0"><span class="text-muted small d-block">次の物語</span>
+        <a href="{{ next_ja.url }}" class="h5">{{ next_ja.title }}</a></p>
+      {% elsif next_en %}
+      <p class="next-story mt-5 mb-0"><span class="text-muted small d-block">次の物語（英語）</span>
+        <a href="{{ next_en.url }}" class="h5" lang="en">{{ next_en.title }}</a></p>
+      {% endif %}
+      {% endif %}
+
+      <hr class="my-5">
+
+      {% include enquiry-strip.html %}
+
+      <p class="mb-5"><a href="/ja/blog">すべての物語に戻る</a></p>
+
+    </article>
+  </div>
+</div>

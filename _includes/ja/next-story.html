@@ -1,0 +1,3 @@
+{%- comment -%}Link to the next story: the Japanese one when it exists, otherwise the English one marked （英語）.{%- endcomment -%}
+{%- assign next_ja = site.posts_ja | where: "ja_slug", include.slug | first -%}
+{%- if next_ja -%}<a href="{{ next_ja.url }}">{{ include.title }}</a>{%- else -%}{%- assign next_en = site.posts | where: "slug", include.slug | first -%}<a href="{{ next_en.url }}">{{ include.title }}</a>（英語）{%- endif -%}

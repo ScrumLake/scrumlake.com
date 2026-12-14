@@ -1,8 +1,8 @@
 # The blog filter on /blog and the topic labels on posts. Same names as the lake page.
 # Each post sets lake_topics: [Events, Artefacts] in its front matter, using these names.
-- {name: Scrum Team, slug: scrum-team}
-- {name: Events, slug: events}
-- {name: Artefacts, slug: artefacts}
-- {name: Values, slug: values}
-- {name: Theory, slug: theory}
-- {name: About the lake, slug: about-the-lake}
+- {name: Scrum Team, name_ja: スクラムチーム, slug: scrum-team}
+- {name: Events, name_ja: イベント, slug: events}
+- {name: Artefacts, name_ja: 作成物, slug: artefacts}
+- {name: Values, name_ja: 価値基準, slug: values}
+- {name: Theory, name_ja: 理論, slug: theory}
+- {name: About the lake, name_ja: レイクについて, slug: about-the-lake}

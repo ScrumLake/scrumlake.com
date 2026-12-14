@@ -1,0 +1,18 @@
+{% assign post = include.post %}
+{% capture topic_slugs %}{% for t in post.lake_topics %}{% assign td = site.data.blog_topics | where: "name", t | first %}{{ td.slug }}{{ ' ' }}{% endfor %}{% endcapture %}
+<div class="col-md-6 col-lg-4 mb-4 blog-item" data-topics="{{ topic_slugs }}">
+  <article class="card h-100 blog-card">
+    {% if post.image %}
+    <a href="{{ post.url }}" class="blog-card-image" tabindex="-1" aria-hidden="true">
+      <img src="{{ post.image }}" alt="" loading="lazy" width="{{ post.image_width }}" height="{{ post.image_height }}">
+    </a>
+    {% endif %}
+    <div class="card-body d-flex flex-column">
+      <p class="small text-muted mb-2">セッション：{% if post.show_day %}{{ post.date | date: "%Y年%-m月%-d日" }}{% else %}{{ post.date | date: "%Y年%-m月" }}{% endif %}{% if post.author %} · {{ post.author }}{% endif %}</p>
+      {% if post.lake_topics %}<p class="mb-2">{% for t in post.lake_topics %}{% assign td = site.data.blog_topics | where: "name", t | first %}<span class="badge badge-light border blog-topic">{{ td.name_ja }}</span> {% endfor %}</p>{% endif %}
+      <h3 class="h5 card-title"><a href="{{ post.url }}" class="stretched-link">{{ post.title }}</a></h3>
+      <p class="card-text">{{ post.description }}</p>
+      <p class="mt-auto mb-0 small font-weight-bold">物語を読む</p>
+    </div>
+  </article>
+</div>

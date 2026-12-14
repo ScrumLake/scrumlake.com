@@ -26,7 +26,12 @@
       b.setAttribute('aria-pressed', b.getAttribute('data-topic') === topic ? 'true' : 'false');
       b.classList.toggle('active', b.getAttribute('data-topic') === topic);
     });
-    status.textContent = topic === 'all' ? '' : 'Showing ' + shown + (shown === 1 ? ' story' : ' stories') + ' about ' + known[topic] + '.';
+    var tmpl = shown === 1 ? bar.getAttribute('data-status-one') : bar.getAttribute('data-status-many');
+    if (tmpl) {
+      status.textContent = topic === 'all' ? '' : tmpl.replace('[n]', shown).replace('[topic]', known[topic]);
+    } else {
+      status.textContent = topic === 'all' ? '' : 'Showing ' + shown + (shown === 1 ? ' story' : ' stories') + ' about ' + known[topic] + '.';
+    }
   }
 
   Array.prototype.forEach.call(buttons, function (b) {
