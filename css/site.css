@@ -462,6 +462,6 @@ code {
 .testimonial-photo{flex:0 0 56px;width:56px;height:56px;object-fit:cover}
 
 /* Section pictures */
-.lake-section-figure { margin: 0 0 1rem; max-width: 960px; }
+.lake-section-figure { margin: 0 auto 1rem; max-width: 960px; }
 .lake-section-figure img.lake-figure-values { display: block; margin: 0 auto; max-width: 560px; width: 100%; height: auto; }
 .lake-section-figure img.lake-figure-values + figcaption { text-align: center; }
