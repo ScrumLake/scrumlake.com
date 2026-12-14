@@ -1,0 +1,44 @@
+# Fixed text used by the layout and includes (Japanese). DRAFT: John's Japanese reader checks it.
+home_url: /ja/
+book_url: /ja/book
+team_url: /ja/team
+story_url: /ja/thestory
+skip_link: メインコンテンツへスキップ
+logo_alt: Scrum Lakeのホーム
+toggle_nav: ナビゲーションを切り替える
+navigation:
+  - title: 体験の内容
+    url: /ja/expect
+  - title: レイクを探検
+    url: /ja/lake
+  - title: 私たちの物語
+    url: /ja/thestory
+  - title: ファシリテーター
+    url: /ja/facilitators
+  - title: チーム向け
+    url: /ja/team
+  - title: ブログ
+    url: /ja/blog
+  - title: お申し込み
+    url: /ja/book
+footer_navigate: ナビゲーション
+footer_legal: 法的情報
+footer_legal_note: （法的情報のページは英語です）
+footer_connect: つながる
+footer_linkedin: LinkedInで最新情報
+footer_box_office: Ticket Tailorのチケット販売
+footer_story: Scrum Lakeの物語
+footer_cookie_settings: Cookieの設定
+footer_sold_by: Scrum Lakeのワークショップの販売元：
+footer_run_since_pre: Scrum Lakeのワークショップは
+footer_run_since_link: 2020年から
+footer_run_since_post: 開催しています。
+footer_not_endorsed: Scrum LakeはScrum.orgが作成したものでも、承認したものでもありません。
+trustpilot_label: 素晴らしい
+trustpilot_aria: Trustpilotのレビュー[reviews]件で、5点満点中[score]点
+trustpilot_text: Trustpilotのレビュー[reviews]件、5点満点中[score]点
+strip_aria: Scrum Lakeのワークショップに参加する
+strip_line: 身に覚えがありますか？ ワークショップに持ち寄ってみましょう。
+strip_button: 参加方法を見る
+strip_team_pre: チームで参加しますか？
+strip_team_link: 貸切ワークショップを見る

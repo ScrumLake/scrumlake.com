@@ -1,0 +1,29 @@
+# Fixed text used by the layout and includes (English). The Japanese version is ja.yml.
+home_url: /
+book_url: /book
+team_url: /team
+story_url: /thestory
+skip_link: Skip to the main content
+logo_alt: Scrum Lake home
+toggle_nav: Toggle navigation
+footer_navigate: Navigate
+footer_legal: Legal
+footer_legal_note: ""
+footer_connect: Connect with Us
+footer_linkedin: LinkedIn Updates
+footer_box_office: Ticket Tailor box office
+footer_story: The Scrum Lake Story
+footer_cookie_settings: Cookie settings
+footer_sold_by: Scrum Lake workshops are sold by
+footer_run_since_pre: Scrum Lake workshops,
+footer_run_since_link: run since 2020
+footer_run_since_post: "."
+footer_not_endorsed: Scrum Lake is not created, nor endorsed by Scrum.org.
+trustpilot_label: ""
+trustpilot_aria: Rated [score] out of 5 from [reviews] reviews on Trustpilot
+trustpilot_text: "[score]/5 from [reviews] reviews on Trustpilot"
+strip_aria: Join a Scrum Lake workshop
+strip_line: Recognise this? Bring it to a workshop.
+strip_button: See how to join
+strip_team_pre: Bringing a team?
+strip_team_link: See the private workshop

@@ -25,6 +25,16 @@
   {% else %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% endif %}
+  {% include lang-alt.html %}
+  {% if alt_both_indexable %}
+  {% if lang == 'ja' %}
+  <link rel="alternate" hreflang="en" href="{{ alt_target | absolute_url }}">
+  <link rel="alternate" hreflang="ja" href="{{ page.url | absolute_url }}">
+  {% else %}
+  <link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="ja" href="{{ alt_target | absolute_url }}">
+  {% endif %}
+  {% endif %}
   {% feed_meta %}
   {% include structured-data.html %}
 
@@ -54,7 +64,8 @@
 
 <body>
 
-  <a class="sr-only sr-only-focusable skip-link" href="#main">Skip to the main content</a>
+  {% assign t = site.data[lang] %}
+  <a class="sr-only sr-only-focusable skip-link" href="#main">{{ t.skip_link }}</a>
 
   {% include topnav.html %}
 

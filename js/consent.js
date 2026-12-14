@@ -50,6 +50,21 @@
     }
   });
 
+  // Japanese wording for the cookie bar (the library has no Japanese language file).
+  // The consent logic is untouched: only visible text changes.
+  function setText(el, text) { if (el) { el.textContent = text; } }
+  function translateBar(bar) {
+    setText(document.getElementById('cookie-bar-main-privacy-link'), 'プライバシーポリシー（英語）');
+    setText(document.getElementById('cookie-bar-button-no'), '許可しない');
+    setText(document.getElementById('cookie-bar-button'), '許可する');
+    setText(document.getElementById('cookie-bar-button-customize'), '選ぶ');
+    setText(document.querySelector('label[for="cookiebar-technical"]'), '技術的なクッキー（必須）');
+    setText(document.querySelector('label[for="cookiebar-third-party"]'), 'サードパーティのクッキー');
+    setText(document.querySelector('label[for="cookiebar-tracking"]'), 'トラッキング用のクッキー');
+    setText(document.getElementById('cookiebar-save-customized'), '設定を保存する');
+    bar.setAttribute('aria-label', 'クッキー');
+  }
+
   // Friendlier cookie bar. The bar builds its own text, so once it appears we swap in our wording,
   // and make "Details" a plain link to the cookie policy. The Privacy policy link is set in the layout.
   function tidyBar() {
@@ -59,15 +74,19 @@
     bar.setAttribute('data-tidy', '1');
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Cookies');
+    var ja = document.documentElement.lang === 'ja';
     var msg = bar.querySelector('p');
     if (msg && msg.firstChild && msg.firstChild.nodeType === 3) {
-      msg.firstChild.nodeValue = 'A few cookies help us see which parts of the lake get visited. They only switch on if you say yes. ';
+      msg.firstChild.nodeValue = ja
+        ? '一部のクッキーは、レイクのどこがよく見られているかを知るために使います。「許可する」を選んだときだけ有効になります。 '
+        : 'A few cookies help us see which parts of the lake get visited. They only switch on if you say yes. ';
     }
     var link = details.cloneNode(false);
     link.id = 'cookie-bar-details-link';
     link.href = '/legal/cookies';
-    link.textContent = 'Details';
+    link.textContent = ja ? '詳細（英語）' : 'Details';
     details.parentNode.replaceChild(link, details);
+    if (ja) { translateBar(bar); }
     return true;
   }
   if (!tidyBar() && window.MutationObserver) {

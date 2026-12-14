@@ -2,13 +2,13 @@
   Structured data (JSON-LD) for search engines: the organisation on the home page,
   BlogPosting on blog posts, and an Event when next_workshop.start is filled in _config.yml.
 {% endcomment %}
-{% if page.url == "/" %}
+{% if page.url == "/" or page.url == "/ja/" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Scrum Lake",
-  "url": "{{ site.url }}/",
+  "url": "{{ page.url | absolute_url }}",
   "logo": "{{ '/images/scrumlaketitle.png' | absolute_url }}",
   "description": {{ page.description | default: site.description | jsonify }},
   "email": "{{ site.contact_email }}",

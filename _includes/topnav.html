@@ -1,12 +1,12 @@
 <nav class="navbar navbar-expand-lg navbar-light static-top" style="background-color: #e3f2fd;">
     <div class="container">
 
-        <a class="navbar-brand" href="/">
-            <img src="/images/scrumlakewidetitle.png" alt="Scrum Lake home" width="170" height="30">
+        <a class="navbar-brand" href="{{ t.home_url }}">
+            <img src="/images/scrumlakewidetitle.png" alt="{{ t.logo_alt }}" width="170" height="30">
         </a>
 
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
-            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="{{ t.toggle_nav }}">
             <span class="navbar-toggler-icon"></span>
         </button>
 
@@ -14,17 +14,18 @@
 
             <ul class="navbar-nav ml-auto">
 
-{% for item in site.navigation %}
+{% if lang == 'ja' %}{% assign nav = t.navigation %}{% else %}{% assign nav = site.navigation %}{% endif %}
+{% for item in nav %}
 
-    {% if item.url == '/book' %}
+    {% if item.url == t.book_url %}
                 <li class="nav-item nav-book">
-                    <a class="btn btn-primary" href="{{ item.url }}"{% if page.url contains '/book' %} aria-current="page"{% endif %}>{{ item.title | strip }}</a>
+                    <a class="btn btn-primary" href="{{ item.url }}"{% if page.url contains t.book_url %} aria-current="page"{% endif %}>{{ item.title | strip }}</a>
                 </li>
-    {% elsif item.url == '/' and page.url == '/' %}
+    {% elsif item.url == t.home_url and page.url == t.home_url %}
                 <li class="nav-item active parent">
                     <a class="nav-link" href="{{ item.url }}" aria-current="page">{{ item.title }}</a>
                 </li>
-    {% elsif item.url != '/' and (page.url contains item.url) %}     
+    {% elsif item.url != t.home_url and (page.url contains item.url) %}     
                 <li class="nav-item active">
                     <a class="nav-link" href="{{ item.url }}" aria-current="page">{{ item.title }}</a>
                 </li>
@@ -35,6 +36,10 @@
     {% endif %}
 
 {% endfor %}
+
+                <li class="nav-item nav-lang">
+                    <a class="nav-link" href="{% if alt_found %}{{ alt_target }}{% else %}{{ alt_home }}{% endif %}" hreflang="{{ alt_lang }}" lang="{{ alt_lang }}">{{ alt_label }}</a>
+                </li>
 
             </ul>
         </div>
