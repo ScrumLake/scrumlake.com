@@ -619,3 +619,34 @@ parts:
   fits: "It wraps round the chest and the Sprint, and steals the value."
   ours_note: "Technical debt is our picture, not the Guide's. The octopus gains an arm every time something less than Done is passed off as Done, so each Sprint the chest is harder to open."
   posts: [the-octopus-that-steals-the-treasure]
+ui:
+  lead: Scrum as a lake. Click any part of the picture to see what the Scrum Guide says, the picture we use and why it fits.
+  svg_title: The Scrum Lake picture
+  svg_desc: "John Albrecht's drawing of Scrum Lake as a cross-section. Across the top are the words Accountabilities, Events and Artefacts, with Commitments to under Artefacts, and the Scrum Lake logo in the top right corner. On the left a yellow submarine and three divers swim in the water. In the middle a large ship sits on the surface with its anchor below, and two smaller ships circle a ship's wheel. On the right are a scroll with a wax seal, a treasure map marked with an X, a shoal of fish labelled Rules, and a treasure chest with a padlock. Under the lake bed are layers of sediment labelled Transparency, Empiricism and Lean Thinking, Inspection and Adaptation. The bedrock below holds the five values, each with a drawing: a flag carrying the Scrum Lake logo for Commitment, diving tanks and a snorkel for Courage, a pickaxe for Focus, a globe for Respect and a cave for Openness. The words come to life and building trust curve along the sides. Each drawn part is a link to its description."
+  spot_ours: " (ours, not the Guide's)"
+  figure_caption: "The Scrum Lake drawing: Scrum as a lake. The Guide badge means the idea is in the Scrum Guide. Every picture, and anything under Our picture, is ours."
+  panel_back: Back to the picture
+  panel_pick: Pick a part of the lake
+  panel_pick_text: Click, tap or tab to any outlined part of the picture. Its details open here without leaving the picture.
+  panel_tags: 'Each element is tagged <span class="badge badge-primary">Guide</span> when the idea comes from the Scrum Guide or <span class="badge badge-warning">Ours</span> when it does not.'
+  panel_cta: 'This is the picture we explore together in a Deep Dive. Want to try it with your team? <a class="btn btn-sm btn-primary ml-1" href="/team">For your team</a>'
+  practices: Practices
+  practices_intro: 'What the team does and makes together: three accountabilities, five events and three artefacts, each artefact with its commitment. <a href="https://scrumguides.org/scrum-guide.html" target="_blank" rel="noopener">Read the 2020 Scrum Guide</a>.'
+  with: with
+  show_elements: "Show the [n] elements"
+  show_element: "Show the 1 element"
+  depths_heading: How deep does your Scrum go?
+  depths_intro: The depth levels, surface to bedrock, are our own idea, not in the Scrum Guide.
+  read_more_in: Read more in
+  back_to_picture: Back to the picture
+  licence_note: 'The lines on what the Scrum Guide says are our own short paraphrase of <a href="https://scrumguides.org/scrum-guide.html">The 2020 Scrum Guide</a> by Ken Schwaber and Jeff Sutherland, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The Guide''s own words, one line at a time, are in the <a href="/slicedscrumguide">Sliced Scrum Guide</a>.'
+  badge_ours: Ours
+  badge_guide: Guide
+  l_picture: The lake picture
+  l_guide: What the Scrum Guide says
+  l_read_guide: Read it in the Guide
+  l_fits: Why it fits
+  l_ours: Our picture
+  l_story: Read the story
+  l_not_drawn: Not drawn on the picture.
+  l_commitment_for: "The commitment for the [name]"
