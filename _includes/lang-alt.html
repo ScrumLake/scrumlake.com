@@ -22,6 +22,11 @@
   {%- if p.url == alt_target -%}{%- assign alt_found = true -%}{%- if p.noindex -%}{%- assign alt_noindex = true -%}{%- endif -%}{%- break -%}{%- endif -%}
 {%- endfor -%}
 {%- unless alt_found -%}
+  {%- for p in site.posts_ja -%}
+    {%- if p.url == alt_target -%}{%- assign alt_found = true -%}{%- if p.noindex -%}{%- assign alt_noindex = true -%}{%- endif -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endunless -%}
+{%- unless alt_found -%}
   {%- for p in site.posts -%}
     {%- if p.url == alt_target -%}{%- assign alt_found = true -%}{%- if p.noindex -%}{%- assign alt_noindex = true -%}{%- endif -%}{%- break -%}{%- endif -%}
   {%- endfor -%}
