@@ -1,0 +1,29 @@
+<div class="card-deck mb-3">
+
+  {% if site.public_workshops_listed %}
+    <div class="card mb-4 box-shadow">
+      <div class="card-body">
+
+        <div class="tt-widget">
+          <div class="tt-widget-fallback">
+            <p>
+              <a href="https://www.tickettailor.com/all-tickets/scrumlake/rtne/1/?ref=website_widget"
+                target="_blank">こちらからチケットを購入（英語）</a>
+              <br />
+              <small>
+                <a href="https://www.tickettailor.com?rf=wdg" class="tt-widget-powered">Sell tickets online with Ticket
+                  Tailor</a></small>
+            </p>
+          </div>
+          <script src="https://www.tickettailor.com/js/widgets/min/widget.js"
+            data-url="https://www.tickettailor.com/all-tickets/scrumlake/rtne/1/?ref=website_widget"
+            data-type="inline" data-inline-minimal="false" data-inline-show-logo="true"
+            data-inline-bg-fill="false"></script>
+        </div>
+        <p class="small text-muted mt-2 mb-0">{% include ja/vat-price-note.html %}</p>
+
+      </div>
+    </div>
+  {% endif %}
+
+  </div>
