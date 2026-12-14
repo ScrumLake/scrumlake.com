@@ -25,10 +25,6 @@
   {% else %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% endif %}
-  {% if page.hreflang_en and page.hreflang_ja %}
-  <link rel="alternate" hreflang="en" href="{{ page.hreflang_en | absolute_url }}">
-  <link rel="alternate" hreflang="ja" href="{{ page.hreflang_ja | absolute_url }}">
-  {% endif %}
   {% feed_meta %}
   {% include structured-data.html %}
 
