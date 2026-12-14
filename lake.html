@@ -108,17 +108,22 @@ share_image_alt: The Scrum Lake picture, with the ship, the submarine and the tr
         {% if s.summary %}<p>{{ s.summary }}{% assign sp = site.posts | where: "slug", s.post | first %}{% if sp %} Read more in <a href="{{ sp.url }}">{{ sp.title }}</a>.{% endif %}</p>{% endif %}
         {% if s.image %}
         <figure class="lake-section-figure">
-          <img class="img-fluid" src="{{ s.image.src }}" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="{{ s.image.alt }}" loading="lazy" decoding="async">
+          <img class="img-fluid{% if s.image.class %} {{ s.image.class }}{% endif %}" src="{{ s.image.src }}" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="{{ s.image.alt }}" loading="lazy" decoding="async">
           <figcaption class="small text-muted mt-1">{{ s.image.caption }}</figcaption>
         </figure>
         {% endif %}
-        {% if s.order %}
-        <ul class="lake-bubbles list-inline" aria-label="The five values">
-          {% for id in s.order %}{% assign bv = P | where: "id", id | first %}<li class="list-inline-item"><a href="#{{ bv.id }}" class="lake-link lake-bubble" data-part="{{ bv.id }}">{{ bv.name }}</a></li>{% endfor %}
-        </ul>
-        {% endif %}
         {% assign sparts = P | where: "section", s.id %}
-        {% if s.show_parts %}
+        {% if s.show_ids %}
+        <div class="row mt-3">
+          {% for id in s.show_ids %}{% assign part = P | where: "id", id | first %}{% include lake-part.html part=part %}{% endfor %}
+        </div>
+        <details class="lake-more">
+          <summary>{{ s.fold_label }}</summary>
+          <div class="row mt-3">
+            {% for id in s.fold_ids %}{% assign part = P | where: "id", id | first %}{% include lake-part.html part=part %}{% endfor %}
+          </div>
+        </details>
+        {% elsif s.show_parts %}
         <div class="row mt-3">
           {% for part in sparts %}{% include lake-part.html part=part %}{% endfor %}
         </div>

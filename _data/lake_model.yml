@@ -40,17 +40,23 @@ depths:
 - {id: the-depths, name: The Depths, summary: 'A breakdown per value, worked through just above the bedrock.'}
 - {id: bedrock, name: Bedrock, summary: The values. What everything else in the lake rests on.}
 sections:
-- {id: theory, name: Scrum theory, show_parts: true}
+- id: theory
+  name: Scrum theory
+  show_ids: [empiricism-and-lean, lean-thinking]
+  fold_ids: [transparency, inspection, adaptation]
+  fold_label: Show the 3 parts of empiricism
 - id: values
   name: Scrum values
-  show_parts: true
+  show_ids: [five-values]
+  fold_ids: [commitment, courage, focus, openness, respect]
+  fold_label: Show the 5 values
   image:
-    src: /images/lake/values-poster.webp
-    width: 1000
-    height: 1000
-    alt: "The five Scrum values drawn around bubbles that carry transparency, inspection and adaptation: Courage as diving tanks and a snorkel, Commitment as a flag, Focus as a pickaxe, Openness as a cave and Respect as a globe"
-    caption: "The Scrum Values picture, shared under Creative Commons CC BY-SA, with the credit as drawn on the picture. The values are the Guide's."
-  order: [commitment, courage, focus, openness, respect]
+    src: /images/lake/values-bedrock.webp
+    width: 800
+    height: 778
+    class: lake-figure-values
+    alt: "The five Scrum Values around the edge, Courage, Commitment, Focus, Respect and Openness, with bubbles rising to Transparency, Inspection and Adaptation, which come to life and build trust."
+    caption: "The five Scrum Values as bedrock."
 - {id: other-elements, name: Other elements, ours: true}
 parts:
 - id: scrum-team
@@ -371,12 +377,20 @@ parts:
   name: Empiricism
   section: theory
   picture: Sediment
-  guide: Scrum is founded on empiricism and lean thinking. Empiricism rests on three pillars, transparency, inspection and adaptation. Lean thinking is the other side, and it cuts waste.
+  guide: "Empiricism asserts that knowledge comes from experience and making decisions based on what is observed. Transparency, inspection and adaptation are its three pillars, the empirical Scrum pillars."
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-theory
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
   posts: [scrum-is-a-mirror, digging-the-hole-deeper]
   boxes:
   - [36.65, 66.04, 29.95, 5.24]
+- id: lean-thinking
+  name: Lean thinking
+  section: theory
+  picture: Across the sediment layers, with empiricism
+  guide: Lean thinking reduces waste and focuses on the essentials.
+  guide_url: https://scrumguides.org/scrum-guide.html#scrum-theory
+  fits: It sits across the layers with empiricism.
+  posts: [scrum-is-a-mirror]
 - id: transparency
   name: Transparency
   section: theory
@@ -427,7 +441,7 @@ parts:
   boxes:
   - [60.4, 72.89, 10.7, 5.33]
 - id: five-values
-  name: The five values
+  name: Scrum values
   section: values
   picture: Bedrock
   icon:
@@ -435,7 +449,7 @@ parts:
     width: 320
     height: 98
     wide: true
-    alt: "The bedrock of the lake with the five values carved into it, the five values"
+    alt: "The bedrock of the lake with the Scrum values carved into it"
     original: "repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)"
   guide: Commitment, Focus, Openness, Respect, Courage.
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
@@ -587,3 +601,19 @@ parts:
   guide: The Scrum Master is accountable for "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-master
   ours_note: The Scrum Master creates the conditions where impediments surface and are dealt with, at any point in the Sprint. The Daily Scrum is the regular time the Developers identify them. An impediment is resolved, or the team steers clear of it.
+- id: octopus
+  name: Technical debt
+  section: other-elements
+  ours: true
+  picture: The octopus
+  icon:
+    src: /images/lake/parts/octopus.webp
+    width: 160
+    height: 175
+    alt: "A purple octopus, the Scrum Lake picture of technical debt"
+    original: "repo images/blog/octopus.webp (John's own drawing)"
+  guide: "The Guide never says \"technical debt\". It ties quality to the Definition of Done: the Developers conform to it, quality does not decrease during a Sprint, and work that does not meet it is not part of the Increment."
+  guide_url: https://scrumguides.org/scrum-guide.html#increment
+  fits: "It wraps round the chest and the Sprint, and steals the value."
+  ours_note: "Technical debt is our picture, not the Guide's. The octopus gains an arm every time something less than Done is passed off as Done, so each Sprint the chest is harder to open."
+  posts: [the-octopus-that-steals-the-treasure]
