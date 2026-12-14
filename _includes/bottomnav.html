@@ -70,12 +70,13 @@
                     <ul class="list-unstyled text-small">
 
 {% for item in site.legal %}
+{% assign item_title = item.title %}{% if lang == 'ja' %}{% assign item_title = t.legal_titles[forloop.index0] %}{% endif %}
 
                     <li>
 {% if page.url contains item.url %}     
-                        {{ item.title }}
+                        {{ item_title }}
 {% else %}
-                        <a class="text-muted" href="{{ item.url }}">{{ item.title }}</a>
+                        <a class="text-muted" href="{{ item.url }}">{{ item_title }}</a>
 {% endif %}
                     </li>
 

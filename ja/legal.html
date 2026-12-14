@@ -11,7 +11,7 @@ seo_title: "法的情報について（英語のページの案内） | Scrum La
   <h1 class="display-4">{{ t.legal_summary_title }}</h1>
   <p>{{ t.legal_summary_ja }}</p>
   <ul>
-    {% for line in t.legal_summary_ja_items %}<li><a href="{{ site.legal[forloop.index0].url }}" lang="en">{{ site.legal[forloop.index0].title }}</a>：{{ line }}</li>{% endfor %}
+    {% for line in t.legal_summary_ja_items %}<li><a href="{{ site.legal[forloop.index0].url }}">{{ t.legal_titles[forloop.index0] }}</a>：{{ line }}</li>{% endfor %}
   </ul>
   <div lang="en" class="mt-5">
     <h2 class="h4">{{ t.legal_summary_en_title }}</h2>
