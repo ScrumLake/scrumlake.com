@@ -30,4 +30,4 @@ Scrum Lakeでは、[確約](/ja/lake#commitment)は、[岩盤]({% include ja/sto
 
 **チームは、一緒に旗を立てていますか。それとも、確約させられていますか？**
 
-*次の物語：価値基準はあなたにとって何のようか、{% include ja/next-story.html slug='courage-is-like-what' title='勇気は何のよう？' %}*
+*次の物語：あなたにとって価値基準は何のよう？、{% include ja/next-story.html slug='courage-is-like-what' title='勇気は何のよう？' %}*

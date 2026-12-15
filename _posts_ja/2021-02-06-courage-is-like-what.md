@@ -4,7 +4,7 @@ ja_slug: courage-is-like-what
 author: John Albrecht
 date: 2021-02-06 12:00:00 +0000
 title: 勇気は何のよう？
-description: スクラムガイドにある5つの言葉と、ひとりひとりに、それぞれの言葉の自分だけの絵を描かせる、ひとつの問い。
+description: スクラムガイドにある5つの言葉と、ひとりひとりに、それぞれの言葉の自分だけの絵を描いてもらう、ひとつの問い。
 source: "Scrum Lakeのワークショップ（2020年から開催）より。"
 image: /images/blog/courage-kit.webp
 image_width: 670
