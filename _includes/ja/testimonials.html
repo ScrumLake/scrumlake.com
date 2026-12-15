@@ -18,7 +18,7 @@
             <figcaption class="card-footer bg-transparent text-muted small testimonial-footer d-flex align-items-center">
                 {% if item.photo %}<img class="testimonial-photo rounded-circle mr-3" src="{{ item.photo }}" width="56" height="56" alt="{{ item.name }}" loading="lazy" decoding="async">{% endif %}
                 <span>
-                {% if item.profile_url %}<a href="{{ item.profile_url }}" rel="nofollow noopener">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}{% if item.place %}, {{ item.place }}{% endif %}。{% if item.role %} <span lang="en">{{ item.role }}</span>{% endif %}{% if item.date %} レビューの日付：<span lang="en">{{ item.date }}</span>。{% endif %}
+                {% if item.profile_url %}<a href="{{ item.profile_url }}" rel="nofollow noopener">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}{% if item.place %}, {{ item.place }}{% endif %}。{% if item.role %} <span lang="en">{{ item.role }}</span>{% endif %}{% if item.date %}{% assign dp = item.date | split: " " %}{% assign mk = dp[0] %}{% assign mi = site.data.ja.months[mk] %} レビューの日付：{{ dp[1] }}年{{ mi }}月。{% endif %}
                 </span>
             </figcaption>
         </figure>

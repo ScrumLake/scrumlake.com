@@ -57,7 +57,7 @@
     setText(document.getElementById('cookie-bar-main-privacy-link'), 'プライバシーポリシー（英語）');
     setText(document.getElementById('cookie-bar-button-no'), '許可しない');
     setText(document.getElementById('cookie-bar-button'), '許可する');
-    setText(document.getElementById('cookie-bar-button-customize'), '選ぶ');
+    setText(document.getElementById('cookie-bar-button-customize'), '種類を選ぶ');
     setText(document.querySelector('label[for="cookiebar-technical"]'), '技術的なクッキー（必須）');
     setText(document.querySelector('label[for="cookiebar-third-party"]'), 'サードパーティのクッキー');
     setText(document.querySelector('label[for="cookiebar-tracking"]'), 'トラッキング用のクッキー');
