@@ -78,7 +78,7 @@
     var msg = bar.querySelector('p');
     if (msg && msg.firstChild && msg.firstChild.nodeType === 3) {
       msg.firstChild.nodeValue = ja
-        ? '一部のクッキーは、レイクのどこがよく見られているかを知るために使います。「許可する」を選んだときだけ有効になります。 '
+        ? '一部のクッキーは、湖のどこがよく見られているかを知るために使います。「許可する」を選んだときだけ有効になります。 '
         : 'A few cookies help us see which parts of the lake get visited. They only switch on if you say yes. ';
     }
     var link = details.cloneNode(false);

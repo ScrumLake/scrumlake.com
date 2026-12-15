@@ -47,7 +47,7 @@ depths:
   summary: 価値基準ごとの内訳を、岩盤のすぐ上で掘り下げます。
 - id: bedrock
   name: Bedrock
-  summary: 価値基準です。レイクのほかのすべてが、その上に乗っています。
+  summary: 価値基準です。湖のほかのすべてが、その上に乗っています。
 sections:
 - id: theory
   name: スクラムの理論
