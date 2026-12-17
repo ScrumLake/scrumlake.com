@@ -34,3 +34,14 @@ Read this before you change anything. It is not published on the site.
 
 ## The blog
 - Every post needs `lake_topics` in its front matter, using the names in `_data/blog_topics.yml` (Scrum Team, Events, Artefacts, Values, Theory, About the lake). A post may have more than one. The filter on /blog and the labels on posts come from it, so a new story only needs the field added.
+
+## Never again (re-check on every card)
+Each line is a fault that reached the live site before. Check every line against your change before you open a pull request. You may add a line with a dated note; removing one needs John.
+- Nothing private in code, commits, pull request text or comments: no client names, no money, tax or accountant details, no business notes, no links to Claude chats or sessions.
+- Every change must be visible to a visitor where the card says. Check the page it should appear on.
+- Lists that say "latest" or "newest" show the newest first, in English and Japanese.
+- Pictures and their captions sit in the middle of the content column at 1920, 1440 and 1280.
+- Every visible Japanese string has a Japanese version: headings, buttons, dates, alt text, the cookie bar and the 404 page.
+- Japanese Scrum terms come from the official Japanese 2020 Scrum Guide, and Guide quotes match it word for word.
+- In Japanese, "lake" is 湖 in sentences and レイク only inside names. Use the Japanese colon ： in Japanese text.
+- Legal pages are never translated. The Japanese side only has Japanese link titles and the summary page /ja/legal.
