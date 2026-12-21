@@ -9,12 +9,10 @@
 {% assign tp_percent = tp.score | times: 20 %}
 <a class="trustpilot-badge text-muted" href="{{ tp.url }}" rel="nofollow noopener"
     aria-label="{{ t.trustpilot_aria | replace: '[score]', tp.score | replace: '[reviews]', tp.reviews }}">
-    <img class="trustpilot-badge__icon" src="/img/trustpilot-star.svg" alt="" width="24" height="24">
-    <span class="trustpilot-badge__body">
-        <span class="trustpilot-badge__stars" aria-hidden="true">
-            <span class="trustpilot-badge__stars-empty">★★★★★</span>
-            <span class="trustpilot-badge__stars-full" style="width: {{ tp_percent }}%">★★★★★</span>
-        </span>
-        <span class="trustpilot-badge__text"><strong>{{ tp_label }}</strong> {{ t.trustpilot_text | replace: '[score]', tp.score | replace: '[reviews]', tp.reviews }}</span>
+    <img src="/img/trustpilot-logo.svg" alt="" width="98" height="24" class="trustpilot-badge__logo">
+    <span class="trustpilot-badge__stars" aria-hidden="true">
+        <span class="trustpilot-badge__stars-empty">★★★★★</span>
+        <span class="trustpilot-badge__stars-full" style="width: {{ tp_percent }}%">★★★★★</span>
     </span>
+    <span class="trustpilot-badge__text"><strong>{{ tp_label }}</strong> {{ t.trustpilot_text | replace: '[score]', tp.score | replace: '[reviews]', tp.reviews }}</span>
 </a>

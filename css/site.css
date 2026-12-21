@@ -146,29 +146,22 @@ body {
   height: auto;
 }
 
-/* Static Trustpilot rating, in the footer only (_includes/trustpilot-badge.html): star icon on the left, stars and text on the right */
+/* Static Trustpilot rating, in the footer only (_includes/trustpilot-badge.html): full Trustpilot logo on top, stars and text below, left aligned */
 .trustpilot-badge {
   display: inline-flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 0.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
   margin-top: 0.5rem;
   font-size: 0.875rem;
   line-height: 1.3;
 }
 
-.trustpilot-badge__icon {
-  flex: 0 0 auto;
-  width: 24px;
+.trustpilot-badge__logo {
+  display: block;
   height: 24px;
-}
-
-.trustpilot-badge__body {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.25rem;
-  min-width: 0;
+  width: auto;
+  max-width: 100%;
 }
 
 .trustpilot-badge__stars {
