@@ -3,7 +3,7 @@ layout: post_ja
 ja_slug: one-sprint-behind-and-code-complete
 author: John Albrecht
 date: 2024-07-02 10:00:00 +0000
-title: "レイクからの物語：1スプリント遅れとコード完了"
+title: "1スプリント遅れとコード完了"
 description: 開発はあるスプリントで、テストは次のスプリントで。そして、コード完了のインクリメント。濁った水は何を語り、どこから始めればよいのでしょう。
 source: "Scrum Lakeのワークショップ（2020年から開催）より。"
 image: /images/blog/chest-lock.webp
@@ -14,7 +14,6 @@ seo_title: "1スプリント遅れとコード完了：完成の定義 | Scrum L
 share_image: /images/blog/share-chest-lock.jpg
 lake_topics: [Scrum Team, Artefacts]
 next_in_text: true
-show_day: true
 ---
 
 スクラムガイドによると、スクラムチームは、各スプリントで価値を生み出すために必要なすべてのスキルを備えています。また、<q>プロダクトバックログアイテムが完成の定義を満たしたときにインクリメントが誕生する。</q>そして、<q>プロダクトバックログアイテムが完成の定義を満たしていない場合、リリースすることはできない。</q>スプリントレビューでも提示できず、将来の検討のために、プロダクトバックログに戻ります。

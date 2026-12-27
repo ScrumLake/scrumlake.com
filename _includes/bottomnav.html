@@ -120,12 +120,14 @@
                 <small class="d-block mb-3 text-muted text-center">
 
 {% if lang == 'ja' %}
-                    <span class="d-block mb-2">© <a href="https://allagile.co.uk/">All Agile Limited</a> 2020 - {{ "now" | date: "%Y" }} および Shawbrook Solutions Limited 2020 - {{ "now" | date: "%Y" }}。無断転載を禁じます。ウェブサイト制作：<a href="https://allagile.co.uk/">All Agile Limited</a></span>
+                    <span class="d-block mb-2">© <a href="https://allagile.co.uk/">All Agile Limited</a> 2020 - {{ "now" | date: "%Y" }} および Shawbrook Solutions Limited 2020 - {{ "now" | date: "%Y" }}。無断転載を禁じます。</span>
+                    <span class="d-block mb-2">ウェブサイト制作：<a href="https://allagile.co.uk/">All Agile Limited</a>。</span>
 {% else %}
                     <span class="d-block mb-2">© <a href="https://allagile.co.uk/">
                     All Agile Limited</a> 2020 - {{ "now" | date: "%Y" }} 
                     and Shawbrook Solutions Limited 2020 - {{ "now" | date: "%Y" }}. 
-                    All Rights Reserved. Website created by <a href="https://allagile.co.uk/">All Agile Limited</a></span>
+                    All Rights Reserved.</span>
+                    <span class="d-block mb-2">Website created by <a href="https://allagile.co.uk/">All Agile Limited</a>.</span>
 {% endif %}
                     <span class="d-block mb-2">{{ t.footer_sold_by }} {% include company-details.html %}</span>
                     <span class="d-block mb-2">{{ site.partner.name }}, registered in England and Wales, company number {{ site.partner.number }}, registered office {{ site.partner.registered_office }}.</span>
