@@ -8,9 +8,10 @@
 # ours: true marks a part whose idea is not in the Scrum Guide. Today only the depth levels
 #   (in depths) are ours; the fish and the oxygen picture Guide ideas.
 # posts: post slugs from _posts (without the date). The first one is the main post.
-# icon: the small picture on the part's card and panel, a 160 px WebP copy of John's own
-#   drawing. original names the Drive file it came from (folder/file). To swap a picture,
-#   replace the WebP and set width and height to the new size. No icon = no picture.
+# icon: the small picture on the part's card and panel, a WebP copy of John's own drawing.
+#   The file is twice the width and height given here, so it stays sharp on phones.
+#   original names the Drive file it came from (folder/file). To swap a picture, replace
+#   the WebP and set width and height to half the new file's size. No icon = no picture.
 image: /images/lake/WideScreenLake.webp
 image_png: /images/lake/WideScreenLake.png
 image_width: 3840
