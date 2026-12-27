@@ -15,7 +15,7 @@ lake_topics: [Artefacts]
 next_in_text: true
 ---
 
-In Scrum Lake, the Product Backlog is a living scroll at the top of the lake. The Product Goal is the seal on it. That is close to how the Scrum Guide puts it: the Product Goal sits inside the Product Backlog, and the rest of the scroll emerges to say what will fulfil it. A scroll like that is never finished. It is rewritten as you learn.
+In Scrum Lake, the Product Backlog is a living scroll at the top of the lake. The Product Goal is the seal on it. That is close to how the Scrum Guide puts it: the Product Goal sits inside the Product Backlog, and the rest of the scroll emerges to say what will fulfil it. In our view, a scroll like that is never finished. It is rewritten as you learn.
 
 The scroll is ordered, and one person answers for it. The Product Owner is one person, not a committee. They may ask others to help, but they stay accountable. If you want to know what matters on a team, read the order.
 
@@ -23,7 +23,7 @@ Now the stakeholders. The Guide gives them no picture, so this one is ours, an e
 
 What the hippo does next depends on the water. In a clear lake, a hippo that jumps in can see the scroll and the goal, and can join in without churning anything up. In a muddy pond nobody can see anything, so the loudest opinion steers and the water gets muddier.
 
-The Guide gives anyone who wants to change the scroll one route: convince the Product Owner. The Sprint Review is a natural place to do it. The Scrum Team presents the results of its work to key stakeholders, and the team should show only what is Done. Then everyone talks about what has changed and what to do next, and the scroll may be adjusted.
+The Guide gives anyone who wants to change the scroll one route: convince the Product Owner. The Sprint Review is a natural place to do it. The Scrum Team presents the results of its work to key stakeholders, and an item that does not meet the Definition of Done cannot be presented. Then everyone talks about what has changed and what to do next, and the scroll may be adjusted.
 
 Hippos are not the problem. Murky water is. **How readable is your Product Backlog to someone who has never been in the room?**
 

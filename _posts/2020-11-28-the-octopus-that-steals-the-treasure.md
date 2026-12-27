@@ -29,7 +29,7 @@ It only gets a grip where undone work is passed off as Done. The Guide says work
 
 In our view the honest line is the one the Definition of Done already draws. Done is done. If it is not done, it does not count, and the team may not reach its goal. That is all right, because it can do something different next Sprint. What it should not do is compromise on quality to get there. Teams under time pressure, or pressure from the organisation, tend to reach for quick and dirty workarounds just to deliver something. Each workaround is another arm on the chest.
 
-What does the Guide offer? Quality is a line you hold, and the Definition of Done is where you draw it. Work that doesn't meet it goes back to the Product Backlog. A shortcut that gets past the lock has only moved the cost somewhere you can't see it.
+What does the Guide offer? In our words, quality is a line you hold, and the Definition of Done is where you draw it. Work that doesn't meet it goes back to the Product Backlog. A shortcut that gets past the lock has only moved the cost somewhere you can't see it.
 
 So what do you do about an octopus that is already wrapped round the chest? Be honest about how many arms there are. Put the work of unwrapping them on the Product Backlog where everyone can see it, and let the Product Owner weigh it against the new treasure. In our view the Definition of Done should grow stronger each time the team learns something, so that fewer new arms get past it.
 

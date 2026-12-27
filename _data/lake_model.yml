@@ -70,7 +70,7 @@ parts:
     height: 121
     alt: "The yellow submarine, the Scrum Team"
     original: "Scrum Team 3 Accountabilities/Scrum_Team.png"
-  guide: One small team, typically ten or fewer, cross-functional and self-managing. No sub-teams, no hierarchy.
+  guide: 'The fundamental unit of Scrum is a small team of people, a Scrum Team.<br>The Scrum Team consists of one Scrum Master, one Product Owner, and Developers.<br>Within a Scrum Team, there are no sub-teams or hierarchies.<br>Scrum Teams are cross-functional, meaning the members have all the skills necessary to create value each Sprint.<br>They are also self-managing, meaning they internally decide who does what, when, and how.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-team
   fits: One submarine, one crew, working under the surface together.
   posts: [wetsuits-and-one-yellow-submarine]
@@ -88,7 +88,7 @@ parts:
     wide: true
     alt: "Three divers in a triangle: the Product Owner in green and the Developer in red on top, the Scrum Master in purple beneath"
     original: "Scrum Lake three divers triangle.png (id 1I556fdWzTfSb9NXDdDUUSvEc1DpG9lkJ)"
-  guide: 'The Guide names three accountabilities: Developers, Product Owner, Scrum Master.'
+  guide: 'Scrum defines three specific accountabilities within the Scrum Team: the Developers, the Product Owner, and the Scrum Master.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-team
   fits: You wear it. You are not the suit.
   posts: [wetsuits-and-one-yellow-submarine]
@@ -105,7 +105,7 @@ parts:
     height: 123
     alt: "A diver in a red wetsuit, one of the Developers"
     original: "Scrum Team 3 Accountabilities/Developer.png"
-  guide: Own the plan for the Sprint, hold to the Definition of Done, adapt the plan daily, hold each other accountable.
+  guide: 'Developers are the people in the Scrum Team that are committed to creating any aspect of a usable Increment each Sprint.<br>However, the Developers are always accountable for:<br>Creating a plan for the Sprint, the Sprint Backlog<br>Instilling quality by adhering to a Definition of Done<br>Adapting their plan each day toward the Sprint Goal<br>Holding each other accountable as professionals.'
   guide_url: https://scrumguides.org/scrum-guide.html#developers
   fits: The crew steers and does the work.
   posts: [wetsuits-and-one-yellow-submarine, the-octopus-that-steals-the-treasure]
@@ -122,7 +122,7 @@ parts:
     height: 160
     alt: "A diver in a green wetsuit, the Product Owner"
     original: "Scrum Team 3 Accountabilities/Product_Owner.png"
-  guide: One person, not a committee. Maximises value and manages the Product Backlog. Others change the Backlog by convincing them.
+  guide: 'The Product Owner is accountable for maximizing the value of the product resulting from the work of the Scrum Team.<br>The Product Owner is one person, not a committee.<br>Those wanting to change the Product Backlog can do so by trying to convince the Product Owner.'
   guide_url: https://scrumguides.org/scrum-guide.html#product-owner
   fits: The keeper of the scroll.
   posts: [wetsuits-and-one-yellow-submarine, the-scroll-and-the-hippos]
@@ -139,7 +139,7 @@ parts:
     height: 133
     alt: "A diver in a purple wetsuit, the Scrum Master"
     original: "Scrum Team 3 Accountabilities/Scrum_Master.png"
-  guide: Accountable for establishing Scrum as the Guide defines it, and for the team's effectiveness. Serves the team, the Product Owner and the organisation.
+  guide: 'The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide.<br>The Scrum Master is accountable for the Scrum Team''s effectiveness.<br>Scrum Masters are true leaders who serve the Scrum Team and the larger organization.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-master
   fits: This suit is worn for the others. It keeps the water clear enough for the crew to see.
   posts: [wetsuits-and-one-yellow-submarine]
@@ -156,7 +156,7 @@ parts:
     height: 160
     alt: "The ship under full sail, the Sprint"
     original: "5 events/Sprint.png"
-  guide: "The Guide names five events. The Sprint is the container for all the others: Sprint Planning, the Daily Scrum, the Sprint Review and the Sprint Retrospective."
+  guide: 'The Sprint is a container for all other events.<br>Each event in Scrum is a formal opportunity to inspect and adapt Scrum artifacts.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-events
   fits: One voyage, and four stops on it. The Sprint is the hull that holds them all.
   posts: [dropping-anchor, the-daily-scrum-is-the-helm, the-increment-nobody-had-seen]
@@ -173,7 +173,7 @@ parts:
     height: 160
     alt: "The ship under full sail, the Sprint"
     original: "5 events/Sprint.png"
-  guide: A container of one month or less for all events. A new Sprint starts straight after the last.
+  guide: 'Sprints are the heartbeat of Scrum, where ideas are turned into value.<br>They are fixed length events of one month or less to create consistency.<br>A new Sprint starts immediately after the conclusion of the previous Sprint.<br>All the work necessary to achieve the Product Goal, including Sprint Planning, Daily Scrums, Sprint Review, and Sprint Retrospective, happen within Sprints.'
   guide_url: https://scrumguides.org/scrum-guide.html#the-sprint
   fits: The hull holds the events. The voyage is the time passing.
   posts: [dropping-anchor, the-octopus-that-steals-the-treasure]
@@ -190,7 +190,7 @@ parts:
     height: 160
     alt: "The ship raising its sails to leave port, Sprint Planning"
     original: "5 events/Sprint_Planning.png"
-  guide: 'Three topics: why this Sprint is valuable, what can be done, how the work gets done. The whole team crafts the Sprint Goal.'
+  guide: 'Sprint Planning initiates the Sprint by laying out the work to be performed for the Sprint.<br>This resulting plan is created by the collaborative work of the entire Scrum Team.<br>The whole Scrum Team then collaborates to define a Sprint Goal that communicates why the Sprint is valuable to stakeholders.<br>Topic One: Why is this Sprint valuable?<br>Topic Two: What can be Done this Sprint?<br>Topic Three: How will the chosen work get done?'
   guide_url: https://scrumguides.org/scrum-guide.html#sprint-planning
   fits: You choose a destination and a route together before you leave.
   posts: [dropping-anchor, the-treasure-map]
@@ -207,7 +207,7 @@ parts:
     height: 160
     alt: "The helm of the ship, the Daily Scrum"
     original: "5 events/Daily_Scrum.png"
-  guide: 15 minutes, same time and place, for the Developers. Inspects progress toward the Sprint Goal and adapts the Sprint Backlog.
+  guide: 'The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work.<br>The Daily Scrum is a 15-minute event for the Developers of the Scrum Team.<br>To reduce complexity, it is held at the same time and place every working day of the Sprint.'
   guide_url: https://scrumguides.org/scrum-guide.html#daily-scrum
   fits: Whoever is at the wheel can turn it. It belongs to the people on the journey.
   posts: [the-daily-scrum-is-the-helm]
@@ -224,7 +224,7 @@ parts:
     height: 160
     alt: "The ship arriving back at port, the Sprint Review"
     original: "5 events/Sprint_Review.png"
-  guide: A working session with stakeholders. The team should show only what is Done, which means it meets the Definition of Done, the Increment's commitment. Work that is not Done goes back to the Product Backlog. Inspects the outcome and what to do next. The Backlog may change.
+  guide: 'The purpose of the Sprint Review is to inspect the outcome of the Sprint and determine future adaptations.<br>The Scrum Team presents the results of their work to key stakeholders and progress toward the Product Goal is discussed.<br>The Sprint Review is a working session and the Scrum Team should avoid limiting it to a presentation.<br>If a Product Backlog item does not meet the Definition of Done, it cannot be released or even presented at the Sprint Review.<br>Instead, it returns to the Product Backlog for future consideration.'
   guide_url: https://scrumguides.org/scrum-guide.html#sprint-review
   ours_note: In our view the team can still talk about what was not Done and what to do about it, because that is part of deciding what comes next. It just doesn't present that work as if it were finished.
   fits: You bring what is Done to the people who care and hear what it is worth.
@@ -242,7 +242,7 @@ parts:
     height: 160
     alt: "An anchor dropping on its rope, the Sprint Retrospective"
     original: "5 events/Sprint_Retrospective.png"
-  guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. The most impactful improvements are addressed as soon as possible. They may even be added to the Sprint Backlog for the next Sprint.
+  guide: 'The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness.<br>The Scrum Team inspects how the last Sprint went with regards to individuals, interactions, processes, tools, and their Definition of Done.<br>The Scrum Team identifies the most helpful changes to improve its effectiveness.<br>The most impactful improvements are addressed as soon as possible.<br>They may even be added to the Sprint Backlog for the next Sprint.'
   guide_url: https://scrumguides.org/scrum-guide.html#sprint-retrospective
   fits: A pause to look at the ship and the crew. If the anchor is not working, change the anchor.
   ours_note: A team without an anchor drifts. If your anchor is not working, change its size or kind, don't drop it. You can't force a team to change its anchor, only create the conditions, like a gardener.
@@ -261,7 +261,7 @@ parts:
     wide: true
     alt: "The three Scrum artefacts, each with its commitment: Product Backlog with the Product Goal, Sprint Backlog with the Sprint Goal, Increment with the Definition of Done"
     original: "ContainsACommitment.png (id 1CcxDkmIQX6JTxRxTwDaB_XQVbYHPGe7w), left half"
-  guide: The Guide names three artefacts, Product Backlog, Sprint Backlog and Increment. Each contains a commitment to it, the Product Goal, the Sprint Goal and the Definition of Done.
+  guide: 'Scrum''s artifacts represent work or value.<br>Each artifact contains a commitment to ensure it provides information that enhances transparency and focus against which progress can be measured:<br>For the Product Backlog it is the Product Goal.<br>For the Sprint Backlog it is the Sprint Goal.<br>For the Increment it is the Definition of Done.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-artifacts
   fits: Three things on the lake, and each one comes with a promise.
   posts: [the-treasure-map]
@@ -278,7 +278,7 @@ parts:
     height: 156
     alt: "A written scroll with a wax seal, the Product Backlog"
     original: "Drawings/Scroll.png"
-  guide: An emergent, ordered list of what is needed to improve the product. The single source of work.
+  guide: 'The Product Backlog is an emergent, ordered list of what is needed to improve the product.<br>It is the single source of work undertaken by the Scrum Team.'
   guide_url: https://scrumguides.org/scrum-guide.html#product-backlog
   fits: Rewritten as you learn. Never finished.
   posts: [the-scroll-and-the-hippos]
@@ -296,7 +296,7 @@ parts:
     height: 93
     alt: "A wax seal and signature, the Product Goal"
     original: "Drawings/Product Goal.png"
-  guide: The long-term objective. It sits in the Product Backlog. One at a time.
+  guide: 'The Product Goal describes a future state of the product which can serve as a target for the Scrum Team to plan against.<br>The Product Goal is in the Product Backlog.<br>The Product Goal is the long-term objective for the Scrum Team.<br>They must fulfill (or abandon) one objective before taking on the next.'
   guide_url: https://scrumguides.org/scrum-guide.html#product-backlog
   fits: The seal says what the scroll is for.
   posts: [the-flag-we-plant-together, the-map-with-no-room-for-the-sea]
@@ -313,7 +313,7 @@ parts:
     height: 104
     alt: "A treasure map with an X on the island, the Sprint Backlog"
     original: "Drawings/Artifacts2.png"
-  guide: Sprint Goal (why), chosen items (what), plan (how). A plan by and for the Developers.
+  guide: 'The Sprint Backlog is composed of the Sprint Goal (why), the set of Product Backlog items selected for the Sprint (what), as well as an actionable plan for delivering the Increment (how).<br>The Sprint Backlog is a plan by and for the Developers.'
   guide_url: https://scrumguides.org/scrum-guide.html#sprint-backlog
   fits: The map is theirs and it can be redrawn.
   ours_note: Items pulled from the scroll onto the treasure map are islands of different shapes and types.
@@ -332,7 +332,7 @@ parts:
     height: 160
     alt: "A red X that marks the spot, the Sprint Goal"
     original: "Sprint_Goal.png (id 1ECTb31TdkLQgDazT4Wo3_WAqll7l1REr)"
-  guide: One objective, crafted in Planning. Flexible in the exact work.
+  guide: 'The Sprint Goal is the single objective for the Sprint.<br>Although the Sprint Goal is a commitment by the Developers, it provides flexibility in terms of the exact work needed to achieve it.'
   guide_url: https://scrumguides.org/scrum-guide.html#sprint-backlog
   fits: The X stays fixed while the route changes.
   posts: [the-treasure-map, the-flag-we-plant-together]
@@ -349,7 +349,7 @@ parts:
     height: 111
     alt: "A locked treasure chest, the Increment"
     original: "Drawings/ChestImage.png"
-  guide: A usable step toward the Product Goal. Born the moment an item meets the Definition of Done. Several can arrive in one Sprint.
+  guide: 'An Increment is a concrete stepping stone toward the Product Goal.<br>Each Increment is additive to all prior Increments and thoroughly verified, ensuring that all Increments work together.<br>In order to provide value, the Increment must be usable.<br>Multiple Increments may be created within a Sprint.'
   guide_url: https://scrumguides.org/scrum-guide.html#increment
   fits: The chest fills during the voyage, item by item.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure]
@@ -367,7 +367,7 @@ parts:
     height: 160
     alt: "A yellow padlock, the Definition of Done"
     original: "Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)"
-  guide: A formal description of the state of the Increment when it meets the quality measures required for the product. Anything not Done returns to the Product Backlog.
+  guide: 'The Definition of Done is a formal description of the state of the Increment when it meets the quality measures required for the product.<br>The moment a Product Backlog item meets the Definition of Done, an Increment is born.<br>The Developers are required to conform to the Definition of Done.'
   guide_url: https://scrumguides.org/scrum-guide.html#increment
   fits: The lock and the key together are the Definition of Done, the standard and what meets it. A weak lock cannot be trusted to hold anything.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure, the-flag-we-plant-together]
@@ -377,7 +377,7 @@ parts:
   name: Empiricism
   section: theory
   picture: Sediment
-  guide: "Empiricism asserts that knowledge comes from experience and making decisions based on what is observed. Transparency, inspection and adaptation are its three pillars, the empirical Scrum pillars."
+  guide: 'Empiricism asserts that knowledge comes from experience and making decisions based on what is observed.<br>These events work because they implement the empirical Scrum pillars of transparency, inspection, and adaptation.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-theory
   fits: Settles over time on the bedrock. Used as a command, it stays shallow.
   posts: [scrum-is-a-mirror, digging-the-hole-deeper]
@@ -387,7 +387,7 @@ parts:
   name: Lean thinking
   section: theory
   picture: Across the sediment layers, with empiricism
-  guide: Lean thinking reduces waste and focuses on the essentials.
+  guide: 'Lean thinking reduces waste and focuses on the essentials.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-theory
   fits: It sits across the layers with empiricism.
   posts: [scrum-is-a-mirror]
@@ -401,7 +401,7 @@ parts:
     height: 84
     alt: "A soft grey scribble standing for glass, transparency"
     original: "Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)"
-  guide: The emergent process and work must be visible to those performing the work as well as those receiving the work.
+  guide: 'The emergent process and work must be visible to those performing the work as well as those receiving the work.<br>Transparency enables inspection.<br>Inspection without transparency is misleading and wasteful.'
   guide_url: https://scrumguides.org/scrum-guide.html#transparency
   fits: Transparency is glass. On its own, glass is just what it is. It is only useful once it sits inside the diving mask.
   ours_note: Glass everywhere is dangerous. That is our own note, not the Guide's.
@@ -418,7 +418,7 @@ parts:
     height: 104
     alt: "A diving mask for looking down through the water, inspection"
     original: "Drawings/Mask.png"
-  guide: Frequent, diligent checking of the artefacts and progress toward goals. Without transparency it misleads.
+  guide: 'The Scrum artifacts and the progress toward agreed goals must be inspected frequently and diligently to detect potentially undesirable variances or problems.<br>Inspection enables adaptation.<br>Inspection without adaptation is considered pointless.'
   guide_url: https://scrumguides.org/scrum-guide.html#inspection
   fits: The glass of transparency sits inside the diving mask. You embody it and look. Inspection enables adaptation.
   posts: [scrum-is-a-mirror]
@@ -435,7 +435,7 @@ parts:
     height: 160
     alt: "A diver's hand wearing a diving watch, adaptation"
     original: "Adaption.png (id 1ZMXlJvmhFdS8nD3y9rT5VvfuZEH6ftSz)"
-  guide: The adjustment must be made as soon as possible to minimize further deviation. Inspection without adaptation is considered pointless.
+  guide: 'The adjustment must be made as soon as possible to minimize further deviation.<br>A Scrum Team is expected to adapt the moment it learns anything new through inspection.'
   guide_url: https://scrumguides.org/scrum-guide.html#adaptation
   fits: The watch is the nod to as soon as possible. Seeing the problem is no use unless you act on it. The wheel stays with the Daily Scrum.
   posts: [scrum-is-a-mirror, the-daily-scrum-is-the-helm]
@@ -452,7 +452,7 @@ parts:
     wide: true
     alt: "The bedrock of the lake with the Scrum values carved into it"
     original: "repo images/blog/values-bedrock.webp (picture on the Values as bedrock post)"
-  guide: Commitment, Focus, Openness, Respect, Courage.
+  guide: 'Successful use of Scrum depends on people becoming more proficient in living five values:<br>Commitment, Focus, Openness, Respect, and Courage'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: What everything rests on. A value that is not lived is a hole.
   posts: [values-as-bedrock, courage-is-like-what, digging-the-hole-deeper]
@@ -466,7 +466,7 @@ parts:
     height: 160
     alt: "A Scrum Lake flag on a pole, commitment"
     original: "5 values/Commitment.png"
-  guide: The team commits to its goals and to supporting each other. Each artefact also has a commitment. The Product Backlog has the Product Goal, the Sprint Backlog has the Sprint Goal and the Increment has the Definition of Done.
+  guide: 'The Scrum Team commits to achieving its goals and to supporting each other.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Planted together, not handed down. The flag means the value only.
   ours_note: The flag is too big to plant alone, so you commit to each other, to the Product Goal and to the Sprint Goal, and you hold to the Definition of Done together. The seal, the X and the lock are the three artefact commitments.
@@ -483,7 +483,7 @@ parts:
     height: 160
     alt: "Diving tanks and a snorkel, courage"
     original: "5 values/Courage.png"
-  guide: Courage is one of the five Scrum values. The Scrum Team has the courage to do the right thing and to work on tough problems.
+  guide: 'The Scrum Team members have the courage to do the right thing, to work on tough problems.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Nobody starts with a full set of gear.
   ours_note: Start with a snorkel and move to sturdier gear as confidence grows. Courage grows with community, so you dive deeper with people who support you.
@@ -500,7 +500,7 @@ parts:
     height: 159
     alt: "A pickaxe, focus"
     original: "5 values/Focus.png"
-  guide: The Scrum Team's primary focus is on the work of the Sprint, to make the best possible progress toward its goals.
+  guide: 'The Scrum Team commits to achieving its goals and to supporting each other.<br>Their primary focus is on the work of the Sprint to make the best possible progress toward these goals.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Sharpened to a point. Focus means saying no.
   posts: [values-as-bedrock]
@@ -516,7 +516,7 @@ parts:
     height: 132
     alt: "The mouth of a cave opening onto the lake, openness"
     original: "5 values/Openness.png"
-  guide: Openness is one of the five Scrum values. The Scrum Team and its stakeholders are open about the work and the challenges.
+  guide: 'The Scrum Team and its stakeholders are open about the work and the challenges.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: A cave is low transparency. Shadows on the wall are agile theatre.
   ours_note: The cave has teeth. It is a boundary, so know your own edge as well as being willing to leave the cave and be open to people who disagree.
@@ -533,7 +533,7 @@ parts:
     height: 160
     alt: "The world, respect"
     original: "5 values/Respect.png"
-  guide: People are respected as capable, independent people.
+  guide: 'Scrum Team members respect each other to be capable, independent people, and are respected as such by the people with whom they work.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: You see others as capable, and are seen that way.
   posts: [values-as-bedrock]
@@ -549,7 +549,7 @@ parts:
     height: 141
     alt: "Rising oxygen bubbles, trust"
     original: "other/Trust.png"
-  guide: The Guide says that when the values are embodied, the pillars come to life, building trust.
+  guide: 'When these values are embodied by the Scrum Team and the people they work with, the empirical Scrum pillars of transparency, inspection, and adaptation come to life building trust.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Without it the team gasps. Not a sixth value.
   posts: [values-as-bedrock, digging-the-hole-deeper]
@@ -566,7 +566,7 @@ parts:
     height: 160
     alt: "Green water plants growing from the lakebed"
     original: "other/grows.png"
-  guide: The Guide says that when the values are embodied, the pillars of transparency, inspection and adaptation come to life.
+  guide: 'When these values are embodied by the Scrum Team and the people they work with, the empirical Scrum pillars of transparency, inspection, and adaptation come to life building trust.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: The plants on the lakebed are our picture of it.
   posts: [values-as-bedrock]
@@ -584,7 +584,7 @@ parts:
     height: 95
     alt: "A small orange fish, the rules of Scrum"
     original: "other/Rule.png"
-  guide: The Guide says the rules guide the relationships and interactions, and that leaving elements out covers up problems.
+  guide: 'Changing the core design or ideas of Scrum, leaving out elements, or not following the rules of Scrum, covers up problems and limits the benefits of Scrum, potentially even rendering it useless.<br>Rather than provide people with detailed instructions, the rules of Scrum guide their relationships and interactions.'
   guide_url: https://scrumguides.org/scrum-guide.html#purpose-of-the-scrum-guide
   fits: They swim across the whole of Scrum.
   posts: [scrum-is-a-mirror, digging-the-hole-deeper]
@@ -599,7 +599,7 @@ parts:
     width: 192
     height: 125
     alt: "A shark, the impediments"
-  guide: The Scrum Master serves the Scrum Team by "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
+  guide: 'The Scrum Master serves the Scrum Team in several ways, including:<br>Causing the removal of impediments to the Scrum Team''s progress<br>Daily Scrums improve communications, identify impediments, promote quick decision-making, and consequently eliminate the need for other meetings.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-master
   fits: A shark circling the submarine. We never kill or hunt sharks.
   ours_note: The Scrum Master creates the conditions where impediments surface and are dealt with, at any point in the Sprint. The Daily Scrum is the regular time the Developers identify them. An impediment is resolved, or the team steers clear of it.
@@ -614,10 +614,10 @@ parts:
     height: 175
     alt: "A purple octopus, the Scrum Lake picture of technical debt"
     original: "repo images/blog/octopus.webp (John's own drawing)"
-  guide: "The Guide never says \"technical debt\". It ties quality to the Definition of Done: the Developers conform to it, quality does not decrease during a Sprint, and work that does not meet it is not part of the Increment."
+  guide: 'Instilling quality by adhering to a Definition of Done<br>Quality does not decrease<br>Work cannot be considered part of an Increment unless it meets the Definition of Done.'
   guide_url: https://scrumguides.org/scrum-guide.html#increment
   fits: "It wraps round the chest and the Sprint, and steals the value."
-  ours_note: "Technical debt is our picture, not the Guide's. The octopus gains an arm every time something less than Done is passed off as Done, so each Sprint the chest is harder to open."
+  ours_note: "The Guide never says \"technical debt\". Technical debt is our picture, not the Guide's. The octopus gains an arm every time something less than Done is passed off as Done, so each Sprint the chest is harder to open."
   posts: [the-octopus-that-steals-the-treasure]
 ui:
   lead: Scrum as a lake. Click any part of the picture to see what the Scrum Guide says, the picture we use and why it fits.
@@ -639,7 +639,7 @@ ui:
   depths_intro: The depth levels, surface to bedrock, are our own idea, not in the Scrum Guide.
   read_more_in: Read more in
   back_to_picture: Back to the picture
-  licence_note: 'The lines on what the Scrum Guide says are our own short paraphrase of <a href="https://scrumguides.org/scrum-guide.html">The 2020 Scrum Guide</a> by Ken Schwaber and Jeff Sutherland, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The Guide''s own words, one line at a time, are in the <a href="/slicedscrumguide">Sliced Scrum Guide</a>.'
+  licence_note: 'The lines on what the Scrum Guide says are quoted word for word from <a href="https://scrumguides.org/scrum-guide.html">The 2020 Scrum Guide</a> by Ken Schwaber and Jeff Sutherland, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The Guide''s own words, one line at a time, are in the <a href="/slicedscrumguide">Sliced Scrum Guide</a>.'
   badge_ours: Ours
   badge_guide: Guide
   l_picture: The lake picture
