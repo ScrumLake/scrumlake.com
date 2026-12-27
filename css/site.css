@@ -413,6 +413,65 @@ mark.placeholder {
   background: #e3f2fd !important;
 }
 
+/* Phones: the two choices sit at the top right and the message wraps round
+   them, so the bar stays under 70px and clear of the main button. Each choice
+   is 44px high and the same width. Wider screens keep the bar as it was.
+   "body" lifts these rules above the bar's own stylesheet, which loads later. */
+@media (max-width: 575.98px) {
+  body #cookie-bar {
+    padding: 3px 8px;
+    font-size: 12px;
+  }
+  /* Holds the space the two choices take, so the message flows round it. */
+  body #cookie-bar::before {
+    content: "";
+    float: right;
+    width: 140px;
+    height: 44px;
+  }
+  body #cookie-bar p {
+    float: none;
+    margin: 0;
+    line-height: 1.25;
+  }
+  body #cookie-bar p a {
+    padding: 0 8px 0 0;
+    line-height: 1.25;
+  }
+  body #cookie-bar #cookie-bar-button,
+  body #cookie-bar #cookie-bar-button-no {
+    position: absolute;
+    top: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 64px;
+    height: 44px;
+    margin: 0;
+    padding: 2px;
+    line-height: 1.2;
+    text-align: center;
+  }
+  body #cookie-bar #cookie-bar-button-no {
+    right: 8px;
+  }
+  body #cookie-bar #cookie-bar-button {
+    right: 78px;
+  }
+  /* Japanese: a little wider, so neither label breaks mid-word. */
+  html[lang="ja"] body #cookie-bar::before {
+    width: 152px;
+  }
+  html[lang="ja"] body #cookie-bar #cookie-bar-button,
+  html[lang="ja"] body #cookie-bar #cookie-bar-button-no {
+    width: 70px;
+  }
+  html[lang="ja"] body #cookie-bar #cookie-bar-button {
+    right: 84px;
+  }
+}
+
 /* Contrast: Bootstrap's muted grey (#6c757d) is 4.1:1 on the pale blue booking box. */
 #private .text-muted { color: #5a6268 !important; }
 
