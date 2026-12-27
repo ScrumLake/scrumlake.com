@@ -98,7 +98,9 @@
 
                     <ul class="list-unstyled text-small">
                         <li><a class="text-muted" href="https://www.linkedin.com/company/scrumlake/">{% include icon.html name="linkedin" %}{{ t.footer_linkedin }}</a></li>
+{%- if site.public_workshops_listed %}
                         <li><a class="text-muted" href="https://www.tickettailor.com/events/scrumlake">{% include icon.html name="calendar" %}{{ t.footer_box_office }}</a></li>
+{%- endif %}
                         <li><a class="text-muted" href="mailto:{{ site.contact_email }}">{% include icon.html name="envelope" %}{{ site.contact_email }}</a></li>
                     </ul>
 

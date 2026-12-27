@@ -32,6 +32,6 @@
         <a class="btn btn-primary"
             href="mailto:{{ site.contact_email }}?subject=Notify%20me%20of%20the%20next%20Scrum%20Lake%20workshop">次のワークショップのお知らせを受け取る</a>
         {% endif %}
-        <p class="mt-3 mb-0"><a href="{{ site.box_office_url }}">Ticket Tailorのチケット販売ページ</a>（英語）もご確認ください。</p>
+        {% if site.public_workshops_listed %}<p class="mt-3 mb-0"><a href="{{ site.box_office_url }}">Ticket Tailorのチケット販売ページ</a>（英語）もご確認ください。</p>{% endif %}
     </div>
 </div>
