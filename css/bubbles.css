@@ -1,7 +1,7 @@
-/* Clip the rising bubbles to the top of the page. Their sideways drift
-   otherwise widens the document on a narrow viewport. */
+/* Keep the rising bubbles on the screen as the visitor scrolls. Clip their
+   sideways drift so a narrow viewport does not scroll sideways. */
 .bubbles {
-  position: absolute;
+  position: fixed;
   left: 0;
   top: 0;
   width: 100%;
