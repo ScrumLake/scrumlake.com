@@ -22,7 +22,7 @@ The Scrum Guide describes the Scrum Team as one small unit. It has one Scrum Mas
 
 In Scrum Lake, that team is a yellow submarine. One submarine, one crew, exploring together.
 
-The Guide gives the team three accountabilities: the Developers, the Product Owner and the Scrum Master. In the lake they are wetsuits, the diving suits people wear inside the submarine. That picture matters because of the verb. You wear an accountability. You are not the suit. People can swap suits as the team learns. The Guide still says one Product Owner and one Scrum Master, so each of those suits has a single wearer at any time.
+The Guide gives the team three accountabilities: the Developers, the Product Owner and the Scrum Master. In the lake they are wetsuits, the diving suits people wear inside the submarine. That picture matters because of the verb. You wear an accountability. You are not the suit. In our view, people can swap suits as the team learns. The Guide still says one Product Owner and one Scrum Master, so each of those suits has a single wearer at any time.
 
 When the accountabilities get muddled, the water turns rough. One story comes up in different forms in the workshops. A technical lead who knows the roadmap well pre-plans the Sprint. The Product Owner signs it off, and the Sprint Goal turns out to be every item added together. Nobody did anything wrong. The lead is trying to help.
 
