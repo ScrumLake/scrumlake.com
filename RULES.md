@@ -51,3 +51,4 @@ Each line is a fault that reached the live site before. Check every line against
 - In Japanese, "lake" is 湖 in sentences and レイク only inside names. Use the Japanese colon ： in Japanese text.
 - A change to an English content page is not finished until its Japanese page has the same change.
 - Legal pages are never translated. The Japanese side only has Japanese link titles and the summary page /ja/legal.
+- The cookie bar works by keyboard: Tab reaches "Allow cookies" and "Disallow cookies" in English and Japanese, the focus outline shows, and Enter and Space both work. (Added 27 December 2026.)

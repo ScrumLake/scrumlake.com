@@ -413,6 +413,9 @@ mark.placeholder {
   background: #e3f2fd !important;
 }
 
+/* Contrast: Bootstrap's muted grey (#6c757d) is 4.1:1 on the pale blue booking box. */
+#private .text-muted { color: #5a6268 !important; }
+
 /* Contrast: the solid blue button, the blue badge and inline code were under 4.5:1. */
 .btn-primary,
 .badge-primary {
