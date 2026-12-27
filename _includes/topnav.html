@@ -2,7 +2,7 @@
     <div class="container">
 
         <a class="navbar-brand" href="{{ t.home_url }}">
-            <img src="/images/scrumlakewidetitle.png" alt="{{ t.logo_alt }}" width="170" height="30">
+            <img src="/images/{% if lang == 'ja' %}scrumlake-title-ja.svg{% else %}scrumlakewidetitle.png{% endif %}" alt="{{ t.logo_alt }}" width="170" height="30">
         </a>
 
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
