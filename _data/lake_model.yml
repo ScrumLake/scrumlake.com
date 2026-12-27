@@ -584,7 +584,7 @@ parts:
     height: 95
     alt: "A small orange fish, the rules of Scrum"
     original: "other/Rule.png"
-  guide: 'Rather than provide people with detailed instructions, the rules of Scrum guide their relationships and interactions.<br>Changing the core design or ideas of Scrum, leaving out elements, or not following the rules of Scrum, covers up problems and limits the benefits of Scrum, potentially even rendering it useless.'
+  guide: 'Changing the core design or ideas of Scrum, leaving out elements, or not following the rules of Scrum, covers up problems and limits the benefits of Scrum, potentially even rendering it useless.<br>Rather than provide people with detailed instructions, the rules of Scrum guide their relationships and interactions.'
   guide_url: https://scrumguides.org/scrum-guide.html#purpose-of-the-scrum-guide
   fits: They swim across the whole of Scrum.
   posts: [scrum-is-a-mirror, digging-the-hole-deeper]
