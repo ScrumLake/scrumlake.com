@@ -87,6 +87,20 @@
     link.textContent = ja ? '詳細（英語）' : 'Details';
     details.parentNode.replaceChild(link, details);
     if (ja) { translateBar(bar); }
+    // Allow and Disallow are links with no address, so the Tab key skips them.
+    // Make them real buttons for the keyboard: Enter or Space runs the bar's own click handling.
+    ['cookie-bar-button', 'cookie-bar-button-no'].forEach(function (id) {
+      var btn = document.getElementById(id);
+      if (!btn) { return; }
+      btn.setAttribute('role', 'button');
+      btn.setAttribute('tabindex', '0');
+      btn.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+          e.preventDefault();
+          btn.click();
+        }
+      });
+    });
     return true;
   }
   if (!tidyBar() && window.MutationObserver) {

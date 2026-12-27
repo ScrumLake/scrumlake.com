@@ -11,7 +11,7 @@
     <figure class="mt-4 mb-0">
         <blockquote class="blockquote mb-1" lang="en"><p class="mb-0 h6 font-weight-normal">“{{ q.quote }}”</p></blockquote>
         <p class="small mb-1"><span class="badge badge-light border">日本語訳</span> 「{{ q.quote_ja }}」</p>
-        <figcaption class="small text-muted">{{ q.name }}{% if q.place %}、{{ q.place }}{% endif %}、<span lang="en">{{ q.date }}</span>。<a href="{{ q.review_url }}" rel="nofollow noopener">レビューを読む（英語）</a></figcaption>
+        <figcaption class="small text-muted">{{ q.name }}{% if q.place %}、{{ q.place }}{% endif %}{% if q.date %}{% assign dp = q.date | split: " " %}{% assign mk = dp[0] %}{% assign mi = site.data.ja.months[mk] %}、{{ dp[1] }}年{{ mi }}月{% endif %}。<a href="{{ q.review_url }}" rel="nofollow noopener">レビューを読む（英語）</a></figcaption>
     </figure>
     {% endif %}
 </div>
