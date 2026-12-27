@@ -2,7 +2,7 @@
 layout: post
 author: John Albrecht
 date: 2024-04-24 12:00:00 +0000
-title: "Stories from the lake: the retro that changes nothing"
+title: "The retro that changes nothing"
 description: A team that will inspect but not adapt, because the organisation never backed the last change. What the lake says, and what people in the workshops suggested.
 source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/anchor.webp
@@ -17,7 +17,7 @@ lake_topics: [Events]
 next_in_text: true
 ---
 
-The Scrum Guide says the Sprint Retrospective exists to plan ways to increase quality and effectiveness. It concludes the Sprint, and the most helpful improvements can go straight into the next Sprint Backlog. In Scrum Lake it is the anchor: the pause where the crew looks at the ship and at themselves.
+The Scrum Guide says the Sprint Retrospective exists to plan ways to increase quality and effectiveness. It concludes the Sprint, and the most impactful improvements may even be added to the next Sprint Backlog. In Scrum Lake it is the anchor: the pause where the crew looks at the ship and at themselves.
 
 Now a story. A team comes out of an hour-long Retrospective. One of the Developers asks why they keep doing this when nothing ever changes. Another says they need to inspect their process, because the Scrum Guide says so.
 

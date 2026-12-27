@@ -242,7 +242,7 @@ parts:
     height: 160
     alt: "An anchor dropping on its rope, the Sprint Retrospective"
     original: "5 events/Sprint_Retrospective.png"
-  guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. Best improvements can go into the next Sprint Backlog.
+  guide: Concludes the Sprint. Looks at people, interactions, processes, tools and the Definition of Done. The most impactful improvements are addressed as soon as possible. They may even be added to the Sprint Backlog for the next Sprint.
   guide_url: https://scrumguides.org/scrum-guide.html#sprint-retrospective
   fits: A pause to look at the ship and the crew. If the anchor is not working, change the anchor.
   ours_note: A team without an anchor drifts. If your anchor is not working, change its size or kind, don't drop it. You can't force a team to change its anchor, only create the conditions, like a gardener.
@@ -367,7 +367,7 @@ parts:
     height: 160
     alt: "A yellow padlock, the Definition of Done"
     original: "Definition_Of_Done.png (id 1yJ1zexpZj2EH0A_wok8qx8eyC7BQsH_W)"
-  guide: The formal state an Increment must reach. Anything not Done returns to the Product Backlog.
+  guide: A formal description of the state of the Increment when it meets the quality measures required for the product. Anything not Done returns to the Product Backlog.
   guide_url: https://scrumguides.org/scrum-guide.html#increment
   fits: The lock and the key together are the Definition of Done, the standard and what meets it. A weak lock cannot be trusted to hold anything.
   posts: [the-treasure-map, one-sprint-behind-and-code-complete, the-octopus-that-steals-the-treasure, the-flag-we-plant-together]
@@ -401,7 +401,7 @@ parts:
     height: 84
     alt: "A soft grey scribble standing for glass, transparency"
     original: "Transparency.png (id 1Dqq-Sa9wje2RZMQDmuaLiOt_UEynJQzY)"
-  guide: The work and the process are visible to those doing it and those receiving it.
+  guide: The emergent process and work must be visible to those performing the work as well as those receiving the work.
   guide_url: https://scrumguides.org/scrum-guide.html#transparency
   fits: Transparency is glass. On its own, glass is just what it is. It is only useful once it sits inside the diving mask.
   ours_note: Glass everywhere is dangerous. That is our own note, not the Guide's.
@@ -500,7 +500,7 @@ parts:
     height: 159
     alt: "A pickaxe, focus"
     original: "5 values/Focus.png"
-  guide: Primary focus is the Sprint's work and the team's goals.
+  guide: The Scrum Team's primary focus is on the work of the Sprint, to make the best possible progress toward its goals.
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-values
   fits: Sharpened to a point. Focus means saying no.
   posts: [values-as-bedrock]
@@ -599,7 +599,7 @@ parts:
     width: 192
     height: 125
     alt: "A shark, the impediments"
-  guide: The Scrum Master is accountable for "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
+  guide: The Scrum Master serves the Scrum Team by "causing the removal of impediments to the Scrum Team's progress". The Daily Scrum identifies them.
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-master
   fits: A shark circling the submarine. We never kill or hunt sharks.
   ours_note: The Scrum Master creates the conditions where impediments surface and are dealt with, at any point in the Sprint. The Daily Scrum is the regular time the Developers identify them. An impediment is resolved, or the team steers clear of it.

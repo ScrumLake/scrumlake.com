@@ -14,7 +14,6 @@ seo_title: "スクラムは鏡：あなたのスクラムはどれくらい深�
 image_large: true
 share_image: /images/blog/share-mirror-depth.jpg
 lake_topics: [Theory]
-show_day: true
 ---
 
 スクラムは何も直してくれません。私はよくそう言いますが、人は少しがっかりした顔をします。スクラムガイドも同じ方向を指しています。<q>スクラムによって現在のマネジメント、環境、作業技術の相対的な有効性が可視化され、改善が可能になるのである。</q>そして、一部を省くと問題が隠蔽されます。スクラムは鏡で、チームと、そのまわりの組織に向けて掲げられています。改善するのは、チーム自身です。
@@ -29,4 +28,4 @@ show_day: true
 
 **あなたのスクラムはどれくらい深く、それをどうやって知りますか？**
 
-*次の物語：{% include ja/next-story.html slug='one-sprint-behind-and-code-complete' title='レイクからの物語：1スプリント遅れとコード完了' %}。*
+*次の物語：{% include ja/next-story.html slug='one-sprint-behind-and-code-complete' title='1スプリント遅れとコード完了' %}。*

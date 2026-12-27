@@ -14,7 +14,6 @@ image_large: true
 share_image: /images/blog/share-mirror-depth.jpg
 lake_topics: [Theory]
 next_in_text: true
-show_day: true
 ---
 
 Scrum doesn't fix anything. I say that often, and people tend to look a little let down. The Scrum Guide points the same way: Scrum makes visible how well your current management, environment and ways of working are doing, and leaving parts of it out covers up problems. It is a mirror, held up to the team and to the organisation around it. The improving is yours.
@@ -29,4 +28,4 @@ So how do you tell? Ask whether the team can say why they hold each event, and n
 
 **How deep does your Scrum go, and how would you know?**
 
-*Next: [Stories from the lake: one Sprint behind and code complete]({% post_url 2024-07-02-one-sprint-behind-and-code-complete %}).*
+*Next: [One Sprint behind and code complete]({% post_url 2024-07-02-one-sprint-behind-and-code-complete %}).*

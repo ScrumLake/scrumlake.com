@@ -2,7 +2,7 @@
 layout: post
 author: John Albrecht
 date: 2024-07-02 10:00:00 +0000
-title: "Stories from the lake: one Sprint behind and code complete"
+title: "One Sprint behind and code complete"
 description: "Development in one Sprint, testing in the next, and an Increment that is code complete. What the muddy water says, and where to start."
 source: "From the Scrum Lake workshops, run since 2020."
 image: /images/blog/chest-lock.webp
@@ -13,7 +13,6 @@ seo_title: "One Sprint behind and code complete: the Definition of Done | Scrum 
 share_image: /images/blog/share-chest-lock.jpg
 lake_topics: [Scrum Team, Artefacts]
 next_in_text: true
-show_day: true
 ---
 
 The Scrum Guide says a Scrum Team has all the skills it needs to create value each Sprint. It also says an Increment is born the moment an item meets the Definition of Done, and that work which isn't Done can't be released or even presented at the Sprint Review. It returns to the Product Backlog for future consideration.
