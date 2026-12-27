@@ -545,3 +545,15 @@ html:lang(ja) body { line-height: 1.8; }
 .navbar .nav-lang .nav-link { white-space: nowrap; }
 html:lang(ja) .navbar .nav-link,
 html:lang(ja) .navbar .btn { white-space: nowrap; }
+
+/* Built-in icons (LinkedIn, calendar, envelope) from _includes/icon.html. */
+.site-icon {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  vertical-align: -0.125em;
+}
+
+footer .site-icon {
+  margin-right: 0.4em;
+}

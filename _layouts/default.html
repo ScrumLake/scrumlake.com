@@ -16,7 +16,7 @@
   <meta property='og:image' content='{{ share_image }}'>
   <meta property='og:image:width' content='1200'>
   <meta property='og:image:height' content='630'>
-  <meta property='og:image:alt' content='{% if page.share_image %}{{ page.share_image_alt | default: page.title | escape }}{% else %}The Scrum Lake logo{% endif %}'>
+  <meta property='og:image:alt' content='{% if page.share_image %}{{ page.share_image_alt | default: page.title | escape }}{% elsif page.lang == 'ja' %}Scrum Lakeのロゴ{% else %}The Scrum Lake logo{% endif %}'>
   <meta property='og:description' content='{{ page.description | default: site.description | escape }}'>
   <meta property='og:url' content='{{ page.url | absolute_url }}'>
   <meta name="twitter:card" content="summary_large_image">
@@ -45,8 +45,6 @@
        the visitor accepts cookies: see /js/consent.js -->
   <script src="/js/consent.js"></script>
 
-  <script src="https://kit.fontawesome.com/60b6d0eb3a.js" crossorigin="anonymous" defer></script>
-
 
   <link rel="stylesheet" href="/css/bubbles.css">
   <link rel="stylesheet" href="/css/dialog.css">
@@ -58,7 +56,8 @@
 
 
 
-  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 </head>
 
