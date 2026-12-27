@@ -8,6 +8,9 @@
   height: 100vh;
   overflow: hidden;
   pointer-events: none;
+  /* Fixed positioning makes a stacking context. Keep the layer behind
+     ordinary content, as the bubbles were before. */
+  z-index: -1;
 }
 
 .bubble{
