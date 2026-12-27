@@ -97,12 +97,9 @@
                     <h2 class="h5">{{ t.footer_connect }}</h2>
 
                     <ul class="list-unstyled text-small">
-                        <li><a class="text-muted" href="https://www.linkedin.com/company/scrumlake/"><i
-                                    class="fab fa-linkedin-in">&nbsp;</i>{{ t.footer_linkedin }}</a></li>
-                        <li><a class="text-muted" href="https://www.tickettailor.com/events/scrumlake"><i
-                                    class="fas fa-calendar-alt">&nbsp;</i>{{ t.footer_box_office }}</a></li>
-                        <li><a class="text-muted" href="mailto:{{ site.contact_email }}"><i
-                                        class="far fa-envelope">&nbsp;</i>{{ site.contact_email }}</a></li>
+                        <li><a class="text-muted" href="https://www.linkedin.com/company/scrumlake/">{% include icon.html name="linkedin" %}{{ t.footer_linkedin }}</a></li>
+                        <li><a class="text-muted" href="https://www.tickettailor.com/events/scrumlake">{% include icon.html name="calendar" %}{{ t.footer_box_office }}</a></li>
+                        <li><a class="text-muted" href="mailto:{{ site.contact_email }}">{% include icon.html name="envelope" %}{{ site.contact_email }}</a></li>
                     </ul>
 
                     {% include trustpilot-badge.html %}
