@@ -472,6 +472,24 @@ mark.placeholder {
   }
 }
 
+/* Japanese, tablets and laptops: the message is longer than the English one,
+   so one choice used to drop to a second row. The message now leaves room for
+   both choices, which keeps them side by side, and the gaps are a little
+   tighter so the bar is one row at 1280. Phones and 1440 up stay as they were. */
+@media (min-width: 576px) and (max-width: 1439.98px) {
+  html[lang="ja"] body #cookie-bar p {
+    max-width: calc(100% - 210px);
+    margin-left: 10px;
+  }
+  html[lang="ja"] body #cookie-bar p a {
+    padding: 0 4px;
+  }
+  html[lang="ja"] body #cookie-bar #cookie-bar-button,
+  html[lang="ja"] body #cookie-bar #cookie-bar-button-no {
+    margin-right: 10px;
+  }
+}
+
 /* Contrast: Bootstrap's muted grey (#6c757d) is 4.1:1 on the pale blue booking box. */
 #private .text-muted { color: #5a6268 !important; }
 
