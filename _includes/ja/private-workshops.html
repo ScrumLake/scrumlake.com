@@ -6,7 +6,7 @@
         {% include price-private.html %}{% include ja/vat-plus.html %}。<a href="{% include ja/url.html path='/team' %}">仕組みを見る</a>。
         参加される方と、困っていることをお知らせください。できるだけ早く日程をお返事するよう努めます。
     </p>
-    {% include ja/enquiry-button.html %}
+    {% if site.enquiry_form_action %}{% include enquiry-form.html page="book" %}{% else %}{% include ja/enquiry-button.html %}{% endif %}
     {% if include.quote %}{% assign q = site.data.testimonials | first %}
     <figure class="mt-4 mb-0">
         <blockquote class="blockquote mb-1" lang="en"><p class="mb-0 h6 font-weight-normal">“{{ q.quote }}”</p></blockquote>

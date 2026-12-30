@@ -12,6 +12,11 @@ box_office_url: https://www.tickettailor.com/events/scrumlake
 # opens an email to contact_email instead.
 mailchimp_form_action:
 
+# Enquiry form for private workshops, on /team and /book. This is the address of the Cloudflare
+# Worker in worker/ that emails the enquiry to us. While it is empty, the pages show the
+# "Enquire" email button instead of the form.
+enquiry_form_action: https://scrumlake-enquiry.john-f29.workers.dev/
+
 # Set to true when a public workshop is on sale in Ticket Tailor. While it is false, the
 # booking box is hidden and visitors are asked to get notified or enquire about a private workshop.
 public_workshops_listed: false
@@ -109,3 +114,4 @@ feed:
 
 exclude:
   - RULES.md
+  - worker
