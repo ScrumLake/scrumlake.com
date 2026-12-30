@@ -330,10 +330,10 @@ parts:
   icon:
     src: /images/lake/parts/artefacts.webp
     width: 800
-    height: 410
+    height: 430
     wide: true
-    alt: 1本の点線の道でつながった巻物、宝の地図、宝箱：プロダクトバックログ、スプリントバックログ、インクリメント
-    original: Drawings/Scroll.png, Artifacts2.png and ChestImage.png, whole, joined by a dotted trail
+    alt: 1本の点線の道でつながった巻物、宝の地図、宝箱と、それぞれの確約：プロダクトバックログとプロダクトゴール（封蝋と署名）、スプリントバックログとスプリントゴール（赤いX）、インクリメントと完成の定義（南京錠）
+    original: Drawings/Scroll.png, Artifacts2.png and ChestImage.png, whole, joined by a dotted trail, with Product Goal.png, Sprint_Goal.png and Definition_Of_Done.png
   guide: スクラムの作成物は、作業や価値を表している。<br>各作成物には、透明性と集中を高める情報を提供する「確約(コミットメント)」が含まれている。<br>プロダクトバックログのためのプロダクトゴール<br>スプリントバックログのためのスプリントゴール<br>インクリメントのための完成の定義
   guide_url: /ja/slicedscrumguide#scrum-artifacts
   fits: 湖の上にある3つのもので、それぞれに確約がついてきます。
