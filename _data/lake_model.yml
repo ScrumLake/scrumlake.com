@@ -264,7 +264,7 @@ parts:
     original: "Drawings/Scroll.png, Artifacts2.png and ChestImage.png, whole, joined by a dotted trail, with Product Goal.png, Sprint_Goal.png and Definition_Of_Done.png"
   guide: 'Scrum''s artifacts represent work or value.<br>Each artifact contains a commitment to ensure it provides information that enhances transparency and focus against which progress can be measured:<br>For the Product Backlog it is the Product Goal.<br>For the Sprint Backlog it is the Sprint Goal.<br>For the Increment it is the Definition of Done.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-artifacts
-  fits: "At the top of the lake is the Product Backlog: a scroll, ever changing. Its seal is the Product Goal, the purpose and the why.<br><br>As we set sail we create a treasure map, the Sprint Backlog. X marks the spot: the Sprint Goal.<br><br>Like a lock and a key, work that meets the Definition of Done goes in the chest: the Increment.<br><br>Do these shallowly and you're in a muddy puddle. Or you can go deeper."
+  fits: "At the top of the lake is the Product Backlog, a scroll. Its seal is the Product Goal.<br><br>We set sail with a treasure map, the Sprint Backlog. X marks the Sprint Goal.<br><br>The Definition of Done is the lock on the treasure chest: the Increment.<br><br>As we deepen our practice, trust grows."
   posts: [the-treasure-map]
   boxes:
   - [72.2, 7.6, 7.8, 4.8]
