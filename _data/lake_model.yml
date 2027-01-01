@@ -264,7 +264,7 @@ parts:
     original: "Drawings/Scroll.png, Artifacts2.png and ChestImage.png, whole, joined by a dotted trail, with Product Goal.png, Sprint_Goal.png and Definition_Of_Done.png"
   guide: 'Scrum''s artifacts represent work or value.<br>Each artifact contains a commitment to ensure it provides information that enhances transparency and focus against which progress can be measured:<br>For the Product Backlog it is the Product Goal.<br>For the Sprint Backlog it is the Sprint Goal.<br>For the Increment it is the Definition of Done.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-artifacts
-  fits: Three things on the lake, and each one comes with a commitment.
+  fits: The scroll sits at the top of the lake and is never finished. The seal on it, the Product Goal, says why it exists. For each Sprint, the Developers draw a map from the scroll. The X, the Sprint Goal, is why the voyage is worth making. The route can be redrawn, but the X stays put. Treasure only goes into the chest once it opens the lock, the Definition of Done.<br><br>Each commitment shows everyone what they are aiming for and how close they are. Without it, the water turns muddy.
   posts: [the-treasure-map]
   boxes:
   - [72.2, 7.6, 7.8, 4.8]
