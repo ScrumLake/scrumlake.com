@@ -258,13 +258,13 @@ parts:
   icon:
     src: /images/lake/parts/artefacts.webp
     width: 800
-    height: 816
+    height: 430
     wide: true
-    alt: "The three Scrum artefacts, each with its commitment: Product Backlog with the Product Goal, Sprint Backlog with the Sprint Goal, Increment with the Definition of Done"
-    original: "ContainsACommitment.png (id 1CcxDkmIQX6JTxRxTwDaB_XQVbYHPGe7w), left half"
+    alt: "A scroll, a treasure map and a treasure chest joined by one dotted trail, each with its commitment beside it: the Product Backlog with the Product Goal (a seal and signature), the Sprint Backlog with the Sprint Goal (a red X), the Increment with the Definition of Done (a padlock)"
+    original: "Drawings/Scroll.png, Artifacts2.png and ChestImage.png, whole, joined by a dotted trail, with Product Goal.png, Sprint_Goal.png and Definition_Of_Done.png"
   guide: 'Scrum''s artifacts represent work or value.<br>Each artifact contains a commitment to ensure it provides information that enhances transparency and focus against which progress can be measured:<br>For the Product Backlog it is the Product Goal.<br>For the Sprint Backlog it is the Sprint Goal.<br>For the Increment it is the Definition of Done.'
   guide_url: https://scrumguides.org/scrum-guide.html#scrum-artifacts
-  fits: Three things on the lake, and each one comes with a promise.
+  fits: "At the top of the lake is the Product Backlog, a scroll. Its seal is the Product Goal.<br><br>We set sail with a treasure map, the Sprint Backlog. X marks the Sprint Goal.<br><br>The Definition of Done is the lock on the treasure chest: the Increment.<br><br>As we deepen our practice, trust grows."
   posts: [the-treasure-map]
   boxes:
   - [72.2, 7.6, 7.8, 4.8]
