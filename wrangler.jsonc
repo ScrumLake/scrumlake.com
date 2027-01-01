@@ -8,5 +8,7 @@
     "directory": "./_site",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  // Cloudflare needs this to build a preview of a branch. Empty: previews use the settings above.
+  "previews": {}
 }
