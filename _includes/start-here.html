@@ -1,0 +1,12 @@
+{% comment %}The three stories to read first, at the top of /blog and /ja/blog. Change the names here only.{% endcomment %}
+{% assign start_slugs = "why-a-lake,the-treasure-map,the-daily-scrum-is-the-helm" | split: "," %}
+<section class="blog-start card bg-light mb-4" aria-labelledby="blog-start-heading">
+  <div class="card-body">
+    <h3 class="h5 card-title" id="blog-start-heading">{{ include.heading }}</h3>
+    <p class="card-text mb-2">{{ include.line }}</p>
+    <ol class="mb-0 pl-4">
+      {% for s in start_slugs %}{% if page.lang == "ja" %}{% assign post = site.posts_ja | where: "ja_slug", s | first %}{% else %}{% assign post = site.posts | where: "slug", s | first %}{% endif %}
+      <li><a href="{{ post.url }}">{{ post.title }}</a></li>{% endfor %}
+    </ol>
+  </div>
+</section>
