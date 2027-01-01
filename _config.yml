@@ -107,5 +107,18 @@ feed:
   path: /feed.xml
   posts_limit: 30
 
+# GitHub Pages publishes future-dated posts; keep that the same elsewhere.
+future: true
+
+# Files that run the site but are not pages of it.
 exclude:
   - RULES.md
+  - Gemfile
+  - Gemfile.lock
+  - wrangler.jsonc
+  - worker
+  - vendor
+
+# Cloudflare reads this file of response headers. Jekyll skips names starting "_" unless listed.
+include:
+  - _headers

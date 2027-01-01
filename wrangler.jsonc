@@ -1,0 +1,12 @@
+// The website on Cloudflare: Jekyll builds into _site, which is served as static files.
+// (worker/, if present, is separate and has its own settings.)
+{
+  "name": "scrumlake",
+  "compatibility_date": "2026-12-31",
+  "build": { "command": "JEKYLL_ENV=production bundle exec jekyll build" },
+  "assets": {
+    "directory": "./_site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
