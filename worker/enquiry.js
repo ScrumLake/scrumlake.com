@@ -5,8 +5,9 @@
 const SITE = "https://scrumlake.com";
 const PAGES = { team: "/team", book: "/book" };
 const LIMITS = { name: 100, email: 254, people: 40, when: 100, explore: 3000 };
-const MAX_BODY = 20000;
-const EMAIL_SHAPE = /^[^\s@<>"',;:\\]+@[^\s@<>"',;:\\]+\.[^\s@<>"',;:\\]+$/;
+// Room for every field filled to its limit in Japanese, which takes 9 bytes a character when posted.
+const MAX_BODY = 40000;
+const EMAIL_SHAPE = /^[^\s@<>",;:\\]+@[^\s@<>",;:\\]+\.[^\s@<>",;:\\]+$/;
 
 // One line of text: no line breaks or control characters, so nothing typed can add to the email's headings.
 const oneLine = (value) => String(value ?? "").replace(/[\u0000-\u001f\u007f\u2028\u2029]+/g, " ").trim();
@@ -75,7 +76,8 @@ export default {
         from: env.FORM_FROM,
         to: env.FORM_TO,
         replyTo: email,
-        subject: `Private Scrum Lake workshop: ${name}`,
+        // Cloudflare keeps subjects for a while, so nothing a visitor typed goes in it.
+        subject: "Private Scrum Lake workshop enquiry",
         text,
       });
     } catch {

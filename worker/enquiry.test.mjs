@@ -104,3 +104,34 @@ test("opening the address in a browser goes to the site", async () => {
   assert.equal(res.status, 302);
   assert.equal(res.headers.get("Location"), `${SITE}/team`);
 });
+
+test("every field filled to its limit in Japanese gets through", async () => {
+  const { env, sent } = setup();
+  const full = { ...good, lang: "ja", name: "あ".repeat(100), people: "あ".repeat(40), when: "あ".repeat(100), explore: "あ".repeat(3000) };
+  const body = new URLSearchParams(full).toString();
+  assert.ok(body.length > 20000);
+  const res = await worker.fetch(
+    new Request("https://worker.example/", {
+      method: "POST",
+      body,
+      headers: { Origin: SITE, "Content-Type": "application/x-www-form-urlencoded", "Content-Length": String(body.length) },
+    }),
+    env,
+  );
+  assert.equal(res.headers.get("Location"), `${SITE}/ja/team#enquiry-sent`);
+  assert.equal(sent.length, 1);
+  assert.ok(sent[0].text.includes("あ".repeat(3000)));
+});
+
+test("an email address with an apostrophe is accepted", async () => {
+  const { env, sent } = setup();
+  const res = await worker.fetch(post({ ...good, email: "o'brien@example.com" }), env);
+  assert.equal(res.headers.get("Location"), `${SITE}/team#enquiry-sent`);
+  assert.equal(sent[0].replyTo, "o'brien@example.com");
+});
+
+test("nothing a visitor typed reaches the subject", async () => {
+  const { env, sent } = setup();
+  await worker.fetch(post({ ...good, name: "Zed Unique", people: "zed-people", when: "zed-when", explore: "zed-explore" }), env);
+  assert.equal(sent[0].subject, "Private Scrum Lake workshop enquiry");
+});

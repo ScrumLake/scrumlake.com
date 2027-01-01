@@ -13,26 +13,26 @@
         <div class="form-row">
             <div class="form-group col-md-6">
                 <label for="enquiry-name">{{ t.enquiry_name }}</label>
-                <input type="text" class="form-control" id="enquiry-name" name="name" required maxlength="100" autocomplete="name">
+                <input type="text" class="form-control" id="enquiry-name" data-hj-suppress name="name" required maxlength="100" autocomplete="name">
             </div>
             <div class="form-group col-md-6">
                 <label for="enquiry-email">{{ t.enquiry_email }}</label>
-                <input type="email" class="form-control" id="enquiry-email" name="email" required maxlength="254" autocomplete="email">
+                <input type="email" class="form-control" id="enquiry-email" data-hj-suppress name="email" required maxlength="254" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" autocomplete="email">
             </div>
         </div>
         <div class="form-row">
             <div class="form-group col-md-6">
                 <label for="enquiry-people">{{ t.enquiry_people }}</label>
-                <input type="text" class="form-control" id="enquiry-people" name="people" maxlength="40" inputmode="numeric">
+                <input type="text" class="form-control" id="enquiry-people" data-hj-suppress name="people" maxlength="40" inputmode="numeric">
             </div>
             <div class="form-group col-md-6">
                 <label for="enquiry-when">{{ t.enquiry_when }}</label>
-                <input type="text" class="form-control" id="enquiry-when" name="when" maxlength="100">
+                <input type="text" class="form-control" id="enquiry-when" data-hj-suppress name="when" maxlength="100">
             </div>
         </div>
         <div class="form-group">
             <label for="enquiry-explore">{{ t.enquiry_explore }}</label>
-            <textarea class="form-control" id="enquiry-explore" name="explore" rows="4" maxlength="3000"></textarea>
+            <textarea class="form-control" id="enquiry-explore" data-hj-suppress name="explore" rows="4" maxlength="3000"></textarea>
         </div>
         {% comment %} Anti-spam field: real people never see it, robots fill it in. {% endcomment %}
         <div class="enquiry-trap" aria-hidden="true">

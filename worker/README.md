@@ -2,7 +2,7 @@
 
 A small Cloudflare Worker that sends the private workshop enquiry form on /team and /book to our email. Jekyll does not publish this folder (`exclude` in `_config.yml`).
 
-- It stores nothing and logs nothing a visitor typed.
+- It stores nothing and logs nothing a visitor typed. Cloudflare keeps each email's sender, recipient and subject for 31 days, so the subject is always the same.
 - The email is plain text. Whatever a visitor types arrives as text, never as code.
 - It only accepts the form from https://scrumlake.com, has a rate limit, and has a hidden field that catches robots.
 - After sending, it returns the visitor to the page they came from, at `#enquiry-sent` or `#enquiry-failed`.
