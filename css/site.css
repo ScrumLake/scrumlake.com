@@ -490,6 +490,15 @@ mark.placeholder {
   }
 }
 
+/* English, tablets and small laptops: near 992 wide one choice used to drop
+   to a second row. As for Japanese above, the message leaves room for both
+   choices, so they stay side by side. Phones and 1440 up stay as they were. */
+@media (min-width: 576px) and (max-width: 1439.98px) {
+  html:not([lang="ja"]) body #cookie-bar p {
+    max-width: calc(100% - 320px);
+  }
+}
+
 /* Contrast: Bootstrap's muted grey (#6c757d) is 4.1:1 on the pale blue booking box. */
 #private .text-muted { color: #5a6268 !important; }
 
