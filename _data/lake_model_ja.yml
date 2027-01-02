@@ -798,7 +798,8 @@ parts:
   posts:
   - the-octopus-that-steals-the-treasure
 ui:
-  lead: 湖としてのスクラム。絵のどの部分でもクリックすると、スクラムガイドの内容、私たちが使っている絵、そしてなぜそれが合うのかを見られます。
+  lead: 湖としてのスクラム。絵のどの部分でもクリックすると、スクラムガイドの内容、私たちが使っている絵、そしてなぜそれが合うのかを見られます。スクラムが初めての方は、まず黄色い潜水艦をタップしてください。
+  phone_hint: 絵をタップするか、下の一覧から選んでください。
   svg_title: Scrum Lakeの絵
   svg_desc: John Albrechtが描いた、断面図のScrum Lake。上部には、Accountabilities、Events、Artefactsという言葉が並び、Artefactsの下にはCommitments toと書かれ、右上にはScrum Lakeのロゴがあります。左では、黄色い潜水艦と3人のダイバーが水中を泳いでいます。中央では、大きな船が水面に浮かび、その下に錨があり、2隻の小さな船が舵輪のまわりを回っています。右には、封蝋のついた巻物、Xの印がついた宝の地図、Rulesと書かれた魚の群れ、南京錠のついた宝箱があります。湖底の下には、Transparency、Empiricism and Lean Thinking、Inspection、Adaptationと書かれた堆積物の層があります。その下の岩盤には5つの価値基準があり、それぞれに絵があります。Commitmentにはロゴ入りの旗、Courageにはダイビングタンクとシュノーケル、Focusにはつるはし、Respectには地球儀、Opennessには洞窟です。come to lifeとbuilding trustという言葉が、両側に沿って曲線を描いています。描かれた各部分は、その説明へのリンクです。絵の中の言葉は英語のままです。
   spot_ours: （私たちのもので、スクラムガイドのものではありません）
@@ -809,6 +810,7 @@ ui:
   panel_tags: それぞれの要素には、スクラムガイドにあるアイデアなら<span class="badge badge-primary">ガイド</span>、そうでなければ<span class="badge badge-warning">独自</span>というタグがついています。
   panel_cta: これは、Deep Diveで一緒に探検する絵です。チームで試してみませんか？ <a class="btn btn-sm btn-primary ml-1" href="/ja/team">チーム向け</a>
   practices: プラクティス
+  practices_full: プラクティスの詳細
   practices_intro: チームが一緒に行い、つくり出すもの：3つの責任、5つのイベント、3つの作成物で、それぞれの作成物に確約があります。<a href="/ja/slicedscrumguide" >スクラムガイド2020の日本語訳（スライス版）を読む</a>。
   with: と
   show_elements: '[n]個の要素を表示'
