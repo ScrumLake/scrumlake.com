@@ -51,7 +51,7 @@ legal_titles:
   - クッキーポリシー（英語）
   - 著作権・ライセンス・免責事項（英語）
 legal_summary_ja_items:
-  - 集める情報と、その理由。
+  - 集める情報と、その理由。お問い合わせフォームの内容は、最後にご連絡をいただいてから最長2年間、メールに保管します。ご希望があれば、それより早く削除します。
   - お申し込みの条件。
   - 使っているクッキー。
   - コンテンツのライセンス。
@@ -75,3 +75,16 @@ months:
   October: 10
   November: 11
   December: 12
+enquiry_name: お名前
+enquiry_email: メールアドレス
+enquiry_people: 参加人数
+enquiry_when: おおよその時期
+enquiry_explore: 探りたいこと
+enquiry_button: 貸切ワークショップについて問い合わせる
+enquiry_sent: ありがとうございます。お問い合わせを送信しました。できるだけ早くお返事するよう努めます。
+enquiry_failed: 申し訳ありません。送信できませんでした。お手数ですが、メールでお送りください：
+enquiry_or_email: メールでも受け付けています：
+enquiry_privacy_pre: ご入力の内容は、ご返信のためだけに使います。最後にご連絡をいただいてから最長2年間、メールに保管します。ご希望があれば、それより早く削除します。
+enquiry_privacy_link: プライバシーポリシー
+enquiry_privacy_post: （英語）をご覧ください。
+enquiry_trap: この欄は空のままにしてください

@@ -27,3 +27,16 @@ strip_line: Recognise this? Bring it to a workshop.
 strip_button: See how to join
 strip_team_pre: Bringing a team?
 strip_team_link: See the private workshop
+enquiry_name: Your name
+enquiry_email: Your email
+enquiry_people: How many people are coming
+enquiry_when: About when
+enquiry_explore: What you would like to explore
+enquiry_button: Enquire about a private workshop
+enquiry_sent: Thank you. Your enquiry is on its way to us. We aim to reply promptly.
+enquiry_failed: "Sorry, that did not send. Please email us instead:"
+enquiry_or_email: "Or email us:"
+enquiry_privacy_pre: "We only use your details to answer you. See our "
+enquiry_privacy_link: privacy policy
+enquiry_privacy_post: .
+enquiry_trap: Leave this box empty

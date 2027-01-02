@@ -1,0 +1,45 @@
+{% comment %}
+  The private workshop enquiry form, in English or Japanese by page.lang.
+  Usage: {% include enquiry-form.html page="team" %}  (page is "team" or "book")
+  It posts to the Worker in worker/, which emails us and returns the visitor here,
+  at #enquiry-sent or #enquiry-failed. Those two notes only show when the address points at them.
+{% endcomment %}{% assign lang = page.lang | default: 'en' %}{% assign t = site.data[lang] %}
+<div class="enquiry" id="enquire">
+    <p class="enquiry-note alert alert-success" id="enquiry-sent" role="status">{{ t.enquiry_sent }}</p>
+    <p class="enquiry-note alert alert-warning" id="enquiry-failed" role="alert">{{ t.enquiry_failed }} <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+    <form class="enquiry-form" action="{{ site.enquiry_form_action | escape }}" method="post">
+        <input type="hidden" name="page" value="{{ include.page | default: 'team' }}">
+        <input type="hidden" name="lang" value="{{ lang }}">
+        <div class="form-row">
+            <div class="form-group col-md-6">
+                <label for="enquiry-name">{{ t.enquiry_name }}</label>
+                <input type="text" class="form-control" id="enquiry-name" data-hj-suppress name="name" required maxlength="100" autocomplete="name">
+            </div>
+            <div class="form-group col-md-6">
+                <label for="enquiry-email">{{ t.enquiry_email }}</label>
+                <input type="email" class="form-control" id="enquiry-email" data-hj-suppress name="email" required maxlength="254" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" autocomplete="email">
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group col-md-6">
+                <label for="enquiry-people">{{ t.enquiry_people }}</label>
+                <input type="text" class="form-control" id="enquiry-people" data-hj-suppress name="people" maxlength="40" inputmode="numeric">
+            </div>
+            <div class="form-group col-md-6">
+                <label for="enquiry-when">{{ t.enquiry_when }}</label>
+                <input type="text" class="form-control" id="enquiry-when" data-hj-suppress name="when" maxlength="100">
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="enquiry-explore">{{ t.enquiry_explore }}</label>
+            <textarea class="form-control" id="enquiry-explore" data-hj-suppress name="explore" rows="4" maxlength="3000"></textarea>
+        </div>
+        {% comment %} Anti-spam field: real people never see it, robots fill it in. {% endcomment %}
+        <div class="enquiry-trap" aria-hidden="true">
+            <label for="enquiry-website">{{ t.enquiry_trap }}</label>
+            <input type="text" id="enquiry-website" name="website" tabindex="-1" autocomplete="off" value="">
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">{{ t.enquiry_button }}</button>
+        <p class="small text-muted mt-3 mb-0">{{ t.enquiry_or_email }} <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a><br>{{ t.enquiry_privacy_pre }}<a href="/legal/privacy">{{ t.enquiry_privacy_link }}</a>{{ t.enquiry_privacy_post }}</p>
+    </form>
+</div>

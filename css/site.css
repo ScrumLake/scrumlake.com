@@ -584,3 +584,10 @@ html:lang(ja) .navbar .btn { white-space: nowrap; }
 footer .site-icon {
   margin-right: 0.4em;
 }
+
+/* Private workshop enquiry form. The two notes only show after the form is sent,
+   when the page address ends in #enquiry-sent or #enquiry-failed. */
+.enquiry { clear: both; max-width: 40rem; scroll-margin-top: 1rem; }
+.enquiry-note { display: none; scroll-margin-top: 1rem; }
+.enquiry-note:target { display: block; }
+.enquiry-trap { position: absolute; left: -5000px; }

@@ -1,0 +1,16 @@
+{
+  // The Worker that sends the private workshop enquiry form. See README.md in this folder.
+  "name": "scrumlake-enquiry",
+  "main": "enquiry.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Nothing a visitor typed is logged.
+  "observability": { "enabled": false },
+  // FORM_TO and FORM_FROM are set in Cloudflare, so a deploy must not wipe them.
+  "keep_vars": true,
+  "send_email": [{ "name": "EMAIL" }],
+  "ratelimits": [
+    { "name": "FORM_LIMIT", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+  ]
+}

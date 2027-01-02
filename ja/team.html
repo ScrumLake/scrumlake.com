@@ -19,7 +19,7 @@ seo_title: "チームのためのScrum Lake：2時間の貸切ワークショッ
       <p class="lead">すでにスクラムを知っていて、もっとうまく実践したいチーム、または開発者、スクラムマスター、プロダクトオーナー、コーチのグループ向けです。</p>
       <p class="lead">2時間、オンラインで行います。日本では、Scrum Lakeのライセンスを持つファシリテーター、<a href="{% include ja/url.html path='/facilitators#jon-jorgensen' %}">Jon Jorgensen</a>（ジョン・ジョーゲンセン）が日本語で進行します。</p>
       <p>
-        {% include ja/enquiry-button.html %}
+        {% if site.enquiry_form_action %}<a class="btn btn-primary btn-lg" href="#enquire">貸切ワークショップについて問い合わせる</a>{% else %}{% include ja/enquiry-button.html %}{% endif %}
         <a class="btn btn-outline-primary btn-lg ml-lg-2 mt-2 mt-lg-0" href="{% include ja/url.html path='/lake' %}">レイクを探検</a>
       </p>
     </div>
@@ -106,10 +106,11 @@ seo_title: "チームのためのScrum Lake：2時間の貸切ワークショッ
         <figcaption class="small text-muted">{{ q.name }}{% if q.place %}、{{ q.place }}{% endif %}{% if q.date %}{% assign dp = q.date | split: " " %}{% assign mk = dp[0] %}{% assign mi = site.data.ja.months[mk] %}、{{ dp[1] }}年{{ mi }}月{% endif %}。<a href="{{ q.review_url }}" rel="nofollow noopener">レビューを読む（英語）</a></figcaption>
       </figure>
 
-      <p class="mb-0">
+      {% if site.enquiry_form_action %}<p class="mb-2">参加される方と、困っていることをお知らせください。できるだけ早くお返事するよう努めます。</p>
+      {% include enquiry-form.html page="team" %}{% else %}<p class="mb-0">
         {% include ja/enquiry-button.html %}
         <span class="d-block small text-muted mt-2">参加される方と、困っていることをお知らせください。できるだけ早くお返事するよう努めます。</span>
-      </p>
+      </p>{% endif %}
     </div>
     <div class="col-lg-5 mt-4 mt-lg-0">
       <img src="/images/attendees.png" width="1400" height="475" class="img-fluid" alt="泡の中から笑顔を見せる、過去のScrum Lakeの参加者たち" loading="lazy">
