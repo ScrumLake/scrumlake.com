@@ -29,6 +29,12 @@ Scrum Lake is a separate public brand, run with Ryan Brook. Write "we". It links
 ## Promises
 - Never promise a reply time. Say "We aim to reply promptly."
 
+## Every language
+- Scrum terms follow the official translation of the Scrum Guide in that language (scrumguides.org). Never re-translate a Scrum term.
+- Every line copied from the Guide is checked character for character against the official text.
+- Every line we write ourselves (the lake pictures, "Why it fits", the stories, page text) is checked by a native reader of that language before it goes live. A first draft can be machine or Claude assisted. Nothing goes live on the draft alone.
+- Our own ideas stay marked as ours in every language, as on the English site.
+
 ## Public repository
 - This repository is public. Keep private business information out of pull requests, comments, commits and code.
 

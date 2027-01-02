@@ -15,6 +15,7 @@
   <div class="row lake-picture-row">
 
     <div class="col-lg-8 mb-3">
+      <p class="lake-phone-hint d-md-none mb-2">{{ ui.phone_hint }}</p>
       <figure class="lake-figure mb-0" id="lake-figure">
         <svg class="lake-svg" viewBox="0 0 {{ iw }} {{ ih }}" role="group" aria-labelledby="lake-title lake-desc" xmlns="http://www.w3.org/2000/svg">
           <title id="lake-title">{{ ui.svg_title }}</title>
@@ -76,7 +77,7 @@
     <div class="col-12 lake-list">
 
       <section class="lake-section" id="framework" aria-labelledby="framework-list-title">
-        <h2 class="featurette-heading mt-4" id="framework-list-title">{{ ui.practices }}</h2>
+        <h2 class="featurette-heading mt-4" id="framework-list-title">{{ ui.practices_full }}</h2>
         {% for g in m.groups %}
         <h3 class="h4 mt-3">{{ g.name }}</h3>
         {% assign gparts = P | where: "group", g.id %}

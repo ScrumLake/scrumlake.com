@@ -37,3 +37,18 @@ for (const [page, prefix] of [["blog.html", ""], ["ja/blog.html", "/ja"]]) {
 test("RULES.md is not published", () => {
   assert.ok(!existsSync(join(site, "RULES.md")));
 });
+
+for (const [page, start, hint, practices, full] of [
+  ["lake.html", "New to Scrum? Start by tapping the yellow submarine.", "Tap the picture, or pick from the list below.", "Practices", "The practices in full"],
+  ["ja/lake.html", "スクラムが初めての方は、まず黄色い潜水艦をタップしてください。", "絵をタップするか、下の一覧から選んでください。", "プラクティス", "プラクティスの詳細"],
+]) {
+  test(`${page} tells a newcomer where to start`, () => {
+    const html = read(page);
+    const lead = html.match(/<p class="lead">([\s\S]*?)<\/p>/)[1];
+    assert.ok(lead.endsWith(start), "the first line is missing");
+    assert.ok(html.includes(`<p class="lake-phone-hint d-md-none mb-2">${hint}</p>`), "the phone line is missing");
+    assert.ok(html.indexOf(hint) < html.indexOf('id="lake-figure"'), "the phone line is not above the picture");
+    assert.ok(html.includes(`id="framework-title">${practices}</h2>`));
+    assert.ok(html.includes(`id="framework-list-title">${full}</h2>`));
+  });
+}
